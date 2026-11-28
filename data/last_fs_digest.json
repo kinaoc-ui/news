@@ -1,20 +1,11 @@
 {
-  "title": "FS新聞 11-28 13:52",
-  "list_name": "FirstScreen_2026-11-28_135221_comma.txt",
-  "created_at": "2026-11-28T13:52:28.879553+00:00",
+  "title": "FS新聞 11-28 18:01",
+  "list_name": "FirstScreen_2026-11-28_180125_comma.txt",
+  "created_at": "2026-11-28T18:01:31.935552+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "CRSP",
-      "short": "CRSP — CRISPR Therapeutics AG $CRSP Shares Sold by State Street Corp - MarketBeat",
-      "detail": "CRSP\n重點：新聞\n標題：CRISPR Therapeutics AG $CRSP Shares Sold by State Street Corp - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNX25ndmxIOUk0MU5aV25pTTUyQmtxMmJVYUlZQnJCQ1NBSldwVmhvRVY5TTVVLWctbmR3Yl9fTHFvc2w5TnMtanFqdndNVF9OdFhiVU03LTRIOUN2b3VjZ3ZLa3FUQXdNc2VFMGY0QXFMbXZkejA0dEtIZTFHcVZ1YktTNVdIaDJBRGZPWlJEQkktNi0xLWJHTFlTdF9XTjF1aERfUmdqSml5c…\n來源：Google News:CRSP\n其他：CRISPR Therapeutics AG (NASDAQ:CRSP) Stock Rated \"Moderate …",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX25ndmxIOUk0MU5aV25pTTUyQmtxMmJVYUlZQnJCQ1NBSldwVmhvRVY5TTVVLWctbmR3Yl9fTHFvc2w5TnMtanFqdndNVF9OdFhiVU03LTRIOUN2b3VjZ3ZLa3FUQXdNc2VFMGY0QXFMbXZkejA0dEtIZTFHcVZ1YktTNVdIaDJBRGZPWlJEQkktNi0xLWJHTFlTdF9XTjF1aERfUmdqSml5ckpMX3Y2MjlZQzdRUUJjZFRLbUd3?oc=5",
-      "source": "Google News:CRSP",
-      "kind": "news"
-    },
-    {
-      "n": 2,
       "symbol": "INTU",
       "short": "INTU — Intuit Inc. $INTU Position Trimmed by Worldquant Millennium Advisors LLC - MarketBeat",
       "detail": "INTU\n重點：新聞\n標題：Intuit Inc. $INTU Position Trimmed by Worldquant Millennium Advisors LLC - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNamdfSEZXRHI2aVc3Wm54NW93d0JNaHRpUHhsZ3dqeU1MQVlZN2FCN0lTTFU4QVJWd0o1NUF1Z3NpcDIwY3hwb2FOVzk3WVZVNWUtNi1NQ1pTcUk0V1p1UXlqT1JoSW9nMU1pdTEtcTlyU2NSeVlPaDFYU2dnVHNidnNwOGxBWFBWWXRLT0dFZ3RRTFRmeDNzNlhmLTIyVGxsNUJ1Uld2VGZpV…\n來源：Google News:INTU\n其他：Intuit Inc. $INTU Stock Position Cut by Unisphere Establish…",
@@ -23,7 +14,7 @@
       "kind": "news"
     },
     {
-      "n": 3,
+      "n": 2,
       "symbol": "ANET",
       "short": "ANET — Worldquant Millennium Advisors LLC Sells 204,335 Shares of Arista Networks, Inc. $ANET …",
       "detail": "ANET\n重點：新聞\n標題：Worldquant Millennium Advisors LLC Sells 204,335 Shares of Arista Networks, Inc. $ANET - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUV9VbW9la2RVc1k4QkJxS2FNQ0Joa0EzZWhwbmttZFhYekhWcFl1bDNHekEtMHZ5YUFDWXZleFk4aEowQ1F0djltTGhfMGw0TUlzb3VWV29WX21rdm12c2FZZkhfdE8wTXFRLTdtV3VBYk1abWlyT2d0YXRWLUNMUjlGOE9NdlFkZVhnZU9JRnl4emdDNjF2TlQzRnZtLVAzOTFDVUNMMjlRd…\n來源：Google News:ANET",
@@ -32,7 +23,7 @@
       "kind": "news"
     },
     {
-      "n": 4,
+      "n": 3,
       "symbol": "BHP",
       "short": "BHP — BHP Group (NYSE:BHP) Stock Moved Up to Moderate Buy by Royal Bank Of Canada - MarketBeat",
       "detail": "BHP\n重點：新聞\n標題：BHP Group (NYSE:BHP) Stock Moved Up to Moderate Buy by Royal Bank Of Canada - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUFdYc1dhM21jRHNFZS1zUnRMT05ISjlsVUdsU3FReUtuTkpKcHJRc3Uzb0ZVM1czT0M3dENveEVSTHdCR2pvVFlJZjhzclptdHMwcDdQdF9rdnJubWJtU1RNUXBYci1GTlViRDh6bk1pd0luMUpkOWFZVHg0VGRyZ2UtR3dieGc4Ml9BeE1TejBKNjZLdWhwYm1ZUHN3eElzNGF3aGdoM0NfU…\n來源：Google News:BHP",
@@ -41,34 +32,7 @@
       "kind": "news"
     },
     {
-      "n": 5,
-      "symbol": "BNY",
-      "short": "BNY — Bank of New York Mellon Corporation $BNY Shares Sold by Goldman Sachs Group Inc. - Mark…",
-      "detail": "BNY\n重點：新聞\n標題：Bank of New York Mellon Corporation $BNY Shares Sold by Goldman Sachs Group Inc. - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV2ZiNHQ4TEVvbnRFRWg3TWJkUXNlZk15NDlDeXlSWEhWT05ITUNxa21OamFlSm54RzlFZWd5bkVmRHlTRlUtV3lRbFFwenRWazVGMDBiYV82UVpwSExDckt2UG91WVNHSUhNbFRxQm42eWVjMEpPa3QtY2xQZmhnN3ZyYkhwaXR5NXNMUHhiTnBXOUZpblEtY2JTejVOME8zOXMtTnd5ejlaW…\n來源：Google News:BNY",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV2ZiNHQ4TEVvbnRFRWg3TWJkUXNlZk15NDlDeXlSWEhWT05ITUNxa21OamFlSm54RzlFZWd5bkVmRHlTRlUtV3lRbFFwenRWazVGMDBiYV82UVpwSExDckt2UG91WVNHSUhNbFRxQm42eWVjMEpPa3QtY2xQZmhnN3ZyYkhwaXR5NXNMUHhiTnBXOUZpblEtY2JTejVOME8zOXMtTnd5ejlaWTllMjllYUZWLXVPcjJsVUlHSG51bTJ1eG8xajRPX0R2SDFmN2tKQ2VFOFJ3?oc=5",
-      "source": "Google News:BNY",
-      "kind": "news"
-    },
-    {
-      "n": 6,
-      "symbol": "BXSL",
-      "short": "BXSL — Blackstone Secured Lending Fund (NYSE:BXSL) Stock Rated \"Hold\" by Sell-Side Analysts - …",
-      "detail": "BXSL\n重點：新聞\n標題：Blackstone Secured Lending Fund (NYSE:BXSL) Stock Rated \"Hold\" by Sell-Side Analysts - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbXRPYzVBR2RhUkl1ODdubnY4cV95VWw0MkJuR19aTE5qZUkxaUdKRWZGMHFtUmJHRWZMUi0za0xROWhQZl90YjgybkhxX1pYYjFGalhJVElzaG1BVUVZR3BxWXkzemRUS2I1SVVWdDZDdktFV2FGakJWWDhycmMwLTdQZU1KVElEMU9PcW93aVRkY2lVTkVoSms4bENDQ1FxU25TSUZKbTdrT…\n來源：Google News:BXSL",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbXRPYzVBR2RhUkl1ODdubnY4cV95VWw0MkJuR19aTE5qZUkxaUdKRWZGMHFtUmJHRWZMUi0za0xROWhQZl90YjgybkhxX1pYYjFGalhJVElzaG1BVUVZR3BxWXkzemRUS2I1SVVWdDZDdktFV2FGakJWWDhycmMwLTdQZU1KVElEMU9PcW93aVRkY2lVTkVoSms4bENDQ1FxU25TSUZKbTdrTURKS1NGMG5EbGVnSVFFS2gyQjcyNjkyQXY1M0dabmVGbUxHZ2FISFFGVVRVQlBDbUsy?oc=5",
-      "source": "Google News:BXSL",
-      "kind": "news"
-    },
-    {
-      "n": 7,
-      "symbol": "CARG",
-      "short": "CARG — CarGurus (NASDAQ:CARG) Stock Crosses Above 200 Day Moving Average - Here's What Happene…",
-      "detail": "CARG\n重點：新聞\n標題：CarGurus (NASDAQ:CARG) Stock Crosses Above 200 Day Moving Average - Here's What Happened - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxOREFfTXB0Qy1EQ054UUJYaVlVN25GaEJyRkJEUWczOEF2aV9pbWpIdnhCUmc4UkFzM25ydE5yTTZDUXlLcDdoS1Q5eEVnRlBOV0twX1lGZXlEWkVTRXJtakRIRzhlRFN6RUlZbXNObVo2Vkx6THZtN2NTMlhwSEp1ZXBfaUZMTFl4RGJZSzVNRVJiSVZ2SzM0djAzcEFaY3FOTktkcHhQdnowZ…\n來源：Google News:CARG",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOREFfTXB0Qy1EQ054UUJYaVlVN25GaEJyRkJEUWczOEF2aV9pbWpIdnhCUmc4UkFzM25ydE5yTTZDUXlLcDdoS1Q5eEVnRlBOV0twX1lGZXlEWkVTRXJtakRIRzhlRFN6RUlZbXNObVo2Vkx6THZtN2NTMlhwSEp1ZXBfaUZMTFl4RGJZSzVNRVJiSVZ2SzM0djAzcEFaY3FOTktkcHhQdnowZ0tMTFB0NVc1U1RaMDVSUTRVcGFJNkZrMWlkV3BYN29odjhfb0QwdTFFM1FxUHdKY1E?oc=5",
-      "source": "Google News:CARG",
-      "kind": "news"
-    },
-    {
-      "n": 8,
+      "n": 4,
       "symbol": "CRM",
       "short": "CRM — Keel Point LLC Acquires 5,699 Shares of Salesforce Inc. $CRM - MarketBeat",
       "detail": "CRM\n重點：新聞\n標題：Keel Point LLC Acquires 5,699 Shares of Salesforce Inc. $CRM - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPa3RucnBrUmViakNfUmRTWDVEZ2k5MmRIX0NpYWVabEVmaXlpWHhsR1V2a0x4dFJCeHQ3MWFLcnNzR3Q4aTFHYUV4Y2x0YTdTWk84R1ZKdDdqTnFkYm96am5fOVl0dVJ0ZFVfZ2JuQUI1VXVpVm1UTUZEcmlZVWVmbWF6MDZXSnFzdm9zVnhmaGdRTXFIWmhqTjJkT1o2U3RpcHVibjFNSkc2T…\n來源：Google News:CRM",
@@ -77,39 +41,30 @@
       "kind": "news"
     },
     {
-      "n": 9,
-      "symbol": "EL",
-      "short": "EL — The Estee Lauder Companies Inc. $EL Stock: Worldquant Millennium Advisors LLC Raises Po…",
-      "detail": "EL\n重點：新聞\n標題：The Estee Lauder Companies Inc. $EL Stock: Worldquant Millennium Advisors LLC Raises Position - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZTR5STlrak5qZ1k2S2M0RFFrbU1ISVJjVVVkM0JsZnNQREZjMFR0ZmZORUtLWUlNX2xIRGx0ckIyc0JpVzRjTEFGSkgtQzBic2RLSm82a1l0ZEVvaTVRczF3c2dLS0xVMEpNWWh6LVM3Ymt0WkdRLXhMbUdDZk90b0NVeE5GcFh4OU5xQ0hVNGZyVVk3YXdYTGo1VEhQSklWSkxCTDI5akE4M…\n來源：Google News:EL",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZTR5STlrak5qZ1k2S2M0RFFrbU1ISVJjVVVkM0JsZnNQREZjMFR0ZmZORUtLWUlNX2xIRGx0ckIyc0JpVzRjTEFGSkgtQzBic2RLSm82a1l0ZEVvaTVRczF3c2dLS0xVMEpNWWh6LVM3Ymt0WkdRLXhMbUdDZk90b0NVeE5GcFh4OU5xQ0hVNGZyVVk3YXdYTGo1VEhQSklWSkxCTDI5akE4Ml9aVlhpTUREcnR6Rl93VEtTdGdva2IwbEstbVpuTTl4TlJ3Tjc5c3dGU0NSWG0tWUdpa0piYzF0a0l4dw?oc=5",
-      "source": "Google News:EL",
+      "n": 5,
+      "symbol": "JD",
+      "short": "JD — JD.com, Inc. $JD Stake Boosted by Marshall Wace LLP - MarketBeat",
+      "detail": "JD\n重點：新聞\n標題：JD.com, Inc. $JD Stake Boosted by Marshall Wace LLP - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxORjF2R1Z2aFdxa2FfSjlld2JfMjZqdzM1dGgtSzlBSnhiZkJJOGQzUlgzMHZVXzBySGZLc1ZkdVNkT0NRcWhWQlg1MnF4bmg4cXRiczhUS0tKa2lnMWdadWJPalp1TkF4VmNFeGhERlFvNmlpMVpqdnZrVkY2ai1DS1RJdUlWM0dUbGhaUm15TXNRd1ZFM0hmMnFqclV1ZG5mMHBlZldDeDZKc…\n來源：Google News:JD",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORjF2R1Z2aFdxa2FfSjlld2JfMjZqdzM1dGgtSzlBSnhiZkJJOGQzUlgzMHZVXzBySGZLc1ZkdVNkT0NRcWhWQlg1MnF4bmg4cXRiczhUS0tKa2lnMWdadWJPalp1TkF4VmNFeGhERlFvNmlpMVpqdnZrVkY2ai1DS1RJdUlWM0dUbGhaUm15TXNRd1ZFM0hmMnFqclV1ZG5mMHBlZldDeDZKc21f?oc=5",
+      "source": "Google News:JD",
       "kind": "news"
     },
     {
-      "n": 10,
-      "symbol": "FTNT",
-      "short": "FTNT — 151,978 Fortinet, Inc. $FTNT Shares Sold by Worldquant Millennium Advisors LLC - Market…",
-      "detail": "FTNT\n重點：新聞\n標題：151,978 Fortinet, Inc. $FTNT Shares Sold by Worldquant Millennium Advisors LLC - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSjBIcDFveGFrZk4tMGpTaTZHTjUzNF8zYjBUWk15MXIwTWt4VVlVZ0xaaGpXWGgxZHdmWDNjM2dWZl9aREpLSnNPbFNVbXVNUXhJSkJkQUdpRFlIdVlCX2FtMk1TX29jUFdwNWNyUF9HRllOLU56d283b1QyWUhRcjlmcV9leHdmSC1neWtQQkZmZUlXSEhwN3RCTm1FZjM3TE5wSjIyWi1qR…\n來源：Google News:FTNT",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSjBIcDFveGFrZk4tMGpTaTZHTjUzNF8zYjBUWk15MXIwTWt4VVlVZ0xaaGpXWGgxZHdmWDNjM2dWZl9aREpLSnNPbFNVbXVNUXhJSkJkQUdpRFlIdVlCX2FtMk1TX29jUFdwNWNyUF9HRllOLU56d283b1QyWUhRcjlmcV9leHdmSC1neWtQQkZmZUlXSEhwN3RCTm1FZjM3TE5wSjIyWi1qRTk1MVcwbkZRX2lNVDEwQXJBdGkzSTU3RFdzY2Z5NzkwRlpHWF9x?oc=5",
-      "source": "Google News:FTNT",
+      "n": 6,
+      "symbol": "MRK",
+      "short": "MRK — Merck & Co., Inc. $MRK Stock Position Boosted by Worldquant Millennium Advisors LLC - M…",
+      "detail": "MRK\n重點：新聞\n標題：Merck & Co., Inc. $MRK Stock Position Boosted by Worldquant Millennium Advisors LLC - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVmdFTUZFM2I5U19MdzJFVklYcjZ5ckU4UFozV2V6ejNROGFmaUdyc3NQWE92dm9QVE8tUzNjWHQtNTA2aDNWUHFrOWJ4eFhiVmlvSmlXWko4REswa1picnNkTy02MzhzNjl5cHU3cGx1dFBKdUZZaGNSV0Uwa1gwajFiTVMxM1JYRzVqQUUtSkxtZERrQ1hJbFhXajhIajY1OHViaGxpOTFaV…\n來源：Google News:MRK",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVmdFTUZFM2I5U19MdzJFVklYcjZ5ckU4UFozV2V6ejNROGFmaUdyc3NQWE92dm9QVE8tUzNjWHQtNTA2aDNWUHFrOWJ4eFhiVmlvSmlXWko4REswa1picnNkTy02MzhzNjl5cHU3cGx1dFBKdUZZaGNSV0Uwa1gwajFiTVMxM1JYRzVqQUUtSkxtZERrQ1hJbFhXajhIajY1OHViaGxpOTFaV0xtb0N3Y3JrbzNZXzlYOEtKLXB3dFRneXF5SktlZXBUUnlvRUJfNkhiTw?oc=5",
+      "source": "Google News:MRK",
       "kind": "news"
     },
     {
-      "n": 11,
-      "symbol": "FUTU",
-      "short": "FUTU — Futu (NASDAQ:FUTU) Stock Rating Lowered by Wall Street Zen - MarketBeat",
-      "detail": "FUTU\n重點：新聞\n標題：Futu (NASDAQ:FUTU) Stock Rating Lowered by Wall Street Zen - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQcEFoNlNtLVE5RFpwLXN5VG1vYnN4eUQzbUtKZWZwOUFxcjc5TkFwMEFfa0hQT25kYlBfbGFmYjcxenRpNWZ2VDhyajR5bUlZWkFWb0U4ODRnWUZFaWdxSlN4ZGpfOFFPb0s5WXRHTW9rUFdLYTA3M2pzX2tKMjdkd3d2dG1PVUZPVHNNZzdXM1hXcnd3ZXVTRVpmNEtmUEJ3b2JQaE1IQkRwd…\n來源：Google News:FUTU",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcEFoNlNtLVE5RFpwLXN5VG1vYnN4eUQzbUtKZWZwOUFxcjc5TkFwMEFfa0hQT25kYlBfbGFmYjcxenRpNWZ2VDhyajR5bUlZWkFWb0U4ODRnWUZFaWdxSlN4ZGpfOFFPb0s5WXRHTW9rUFdLYTA3M2pzX2tKMjdkd3d2dG1PVUZPVHNNZzdXM1hXcnd3ZXVTRVpmNEtmUEJ3b2JQaE1IQkRwdXVwVFRBWjQ1OC1rWnZvc1E?oc=5",
-      "source": "Google News:FUTU",
-      "kind": "news"
-    },
-    {
-      "n": 12,
-      "symbol": "GGB",
-      "short": "GGB — Gerdau (NYSE:GGB) Stock Crosses Above Two Hundred Day Moving Average - Here's What Happ…",
-      "detail": "GGB\n重點：新聞\n標題：Gerdau (NYSE:GGB) Stock Crosses Above Two Hundred Day Moving Average - Here's What Happened - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ1JjTkhGZU1ES2FDQzBMNkRoUkxPQnZqQkgyZExYbkJjZTN2RjdxUjZLckdtQXpyZmRXbHhGMjRVeE5ZV25OMXlpNXBkb3E2SzMybUFLb0VXNDVRSHEweWRSOEhJLVo0aGFiNlIzeDRnN0NsVmhsN0QyZEx3VDVDQmRKelJzeXN2WGwyTXh0NElXX3dXdnZVVEFfb0FjZEVNRGhMVE13aXJ3Y…\n來源：Google News:GGB",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ1JjTkhGZU1ES2FDQzBMNkRoUkxPQnZqQkgyZExYbkJjZTN2RjdxUjZLckdtQXpyZmRXbHhGMjRVeE5ZV25OMXlpNXBkb3E2SzMybUFLb0VXNDVRSHEweWRSOEhJLVo0aGFiNlIzeDRnN0NsVmhsN0QyZEx3VDVDQmRKelJzeXN2WGwyTXh0NElXX3dXdnZVVEFfb0FjZEVNRGhMVE13aXJ3YmxqdTgzLXBwa2dvR3MwVHoyaTNOQ1JTRmdhOVZuQ0daSTZWME9JcVFGdGVvZ3FaMFB2SDdn?oc=5",
-      "source": "Google News:GGB",
+      "n": 7,
+      "symbol": "NWS",
+      "short": "NWS — News Corporation $NWS Shares Sold by State Street Corp - MarketBeat",
+      "detail": "NWS\n重點：新聞\n標題：News Corporation $NWS Shares Sold by State Street Corp - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkJpRnhaa0FnYWpvRk5OWkx1ZVVnY3FjZXJzOHR0VXRBd2x1NnJmbGp3MUdqamxHNWJGRW5KdUI1RnBtSGJTZU15V2xIbVBQeklkeEF5RVExV1VMUUpnNHNMdFZUNXZTdm5lRDhxcHM4MFFjSU8tVTdGd0NXazRKMk0wbGkyejVKLU02V3dveDBCTC1qSGppQjFEdTMtY2RxaHNPUVowRk14U…\n來源：Google News:NWS",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkJpRnhaa0FnYWpvRk5OWkx1ZVVnY3FjZXJzOHR0VXRBd2x1NnJmbGp3MUdqamxHNWJGRW5KdUI1RnBtSGJTZU15V2xIbVBQeklkeEF5RVExV1VMUUpnNHNMdFZUNXZTdm5lRDhxcHM4MFFjSU8tVTdGd0NXazRKMk0wbGkyejVKLU02V3dveDBCTC1qSGppQjFEdTMtY2RxaHNPUVowRk14UXRBNi1NMWcwWGo?oc=5",
+      "source": "Google News:NWS",
       "kind": "news"
     }
   ]
