@@ -1,70 +1,25 @@
 {
-  "title": "FS新聞 11-28 18:01",
-  "list_name": "FirstScreen_2026-11-28_180125_comma.txt",
-  "created_at": "2026-11-28T18:01:31.935552+00:00",
+  "title": "FS新聞 11-29 07:45",
+  "list_name": "FirstScreen_2026-11-29_074546_comma.txt",
+  "created_at": "2026-11-29T07:45:53.294646+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "INTU",
-      "short": "INTU — Intuit Inc. $INTU Position Trimmed by Worldquant Millennium Advisors LLC - MarketBeat",
-      "detail": "INTU\n重點：新聞\n標題：Intuit Inc. $INTU Position Trimmed by Worldquant Millennium Advisors LLC - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNamdfSEZXRHI2aVc3Wm54NW93d0JNaHRpUHhsZ3dqeU1MQVlZN2FCN0lTTFU4QVJWd0o1NUF1Z3NpcDIwY3hwb2FOVzk3WVZVNWUtNi1NQ1pTcUk0V1p1UXlqT1JoSW9nMU1pdTEtcTlyU2NSeVlPaDFYU2dnVHNidnNwOGxBWFBWWXRLT0dFZ3RRTFRmeDNzNlhmLTIyVGxsNUJ1Uld2VGZpV…\n來源：Google News:INTU\n其他：Intuit Inc. $INTU Stock Position Cut by Unisphere Establish…",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNamdfSEZXRHI2aVc3Wm54NW93d0JNaHRpUHhsZ3dqeU1MQVlZN2FCN0lTTFU4QVJWd0o1NUF1Z3NpcDIwY3hwb2FOVzk3WVZVNWUtNi1NQ1pTcUk0V1p1UXlqT1JoSW9nMU1pdTEtcTlyU2NSeVlPaDFYU2dnVHNidnNwOGxBWFBWWXRLT0dFZ3RRTFRmeDNzNlhmLTIyVGxsNUJ1Uld2VGZpVmpfR3JPc2Q2TEY1R21Fd3dGSFZiYXlKOUl3YVgwNjktOA?oc=5",
-      "source": "Google News:INTU",
+      "symbol": "ALSN",
+      "short": "ALSN — Allison Transmission (NYSE:ALSN) Stock Rating Lowered by Wall Street Zen - MarketBeat",
+      "detail": "ALSN\n重點：新聞\n標題：Allison Transmission (NYSE:ALSN) Stock Rating Lowered by Wall Street Zen - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNcWZEUnhhdnE3V0RBS2lPS1VRSWY4M2FUWG01a1Fudm9tZFFYUnRMaDFENDVfeExDbkRZY1NxcWUzaUZ2TWNBckRNSVZaM1VjVHc5bVdNQ3o5RjM1bEJfZHoybUZUMUZnRG1VT2JQcDIxNnRhY1Qtc1QxZ1VYdXBrOV9vUll0YkxjUXZEczFXSG1Tdk9fRnlsaDkxc1hHaG5PUG9ESkd5a0pyZ…\n來源：Google News:ALSN",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcWZEUnhhdnE3V0RBS2lPS1VRSWY4M2FUWG01a1Fudm9tZFFYUnRMaDFENDVfeExDbkRZY1NxcWUzaUZ2TWNBckRNSVZaM1VjVHc5bVdNQ3o5RjM1bEJfZHoybUZUMUZnRG1VT2JQcDIxNnRhY1Qtc1QxZ1VYdXBrOV9vUll0YkxjUXZEczFXSG1Tdk9fRnlsaDkxc1hHaG5PUG9ESkd5a0pyZVB1QnlsY2VkS2FTNnV2cDVRSnJ3ems2YkZHNnFtNmNVX2E?oc=5",
+      "source": "Google News:ALSN",
       "kind": "news"
     },
     {
       "n": 2,
-      "symbol": "ANET",
-      "short": "ANET — Worldquant Millennium Advisors LLC Sells 204,335 Shares of Arista Networks, Inc. $ANET …",
-      "detail": "ANET\n重點：新聞\n標題：Worldquant Millennium Advisors LLC Sells 204,335 Shares of Arista Networks, Inc. $ANET - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUV9VbW9la2RVc1k4QkJxS2FNQ0Joa0EzZWhwbmttZFhYekhWcFl1bDNHekEtMHZ5YUFDWXZleFk4aEowQ1F0djltTGhfMGw0TUlzb3VWV29WX21rdm12c2FZZkhfdE8wTXFRLTdtV3VBYk1abWlyT2d0YXRWLUNMUjlGOE9NdlFkZVhnZU9JRnl4emdDNjF2TlQzRnZtLVAzOTFDVUNMMjlRd…\n來源：Google News:ANET",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUV9VbW9la2RVc1k4QkJxS2FNQ0Joa0EzZWhwbmttZFhYekhWcFl1bDNHekEtMHZ5YUFDWXZleFk4aEowQ1F0djltTGhfMGw0TUlzb3VWV29WX21rdm12c2FZZkhfdE8wTXFRLTdtV3VBYk1abWlyT2d0YXRWLUNMUjlGOE9NdlFkZVhnZU9JRnl4emdDNjF2TlQzRnZtLVAzOTFDVUNMMjlRdjlhM2ZvMGFWbFRTdmZOeDNYbWZDRm1LOGxfSjBreTk5MUtoNXBfVWM5NTloblREMGs?oc=5",
-      "source": "Google News:ANET",
-      "kind": "news"
-    },
-    {
-      "n": 3,
-      "symbol": "BHP",
-      "short": "BHP — BHP Group (NYSE:BHP) Stock Moved Up to Moderate Buy by Royal Bank Of Canada - MarketBeat",
-      "detail": "BHP\n重點：新聞\n標題：BHP Group (NYSE:BHP) Stock Moved Up to Moderate Buy by Royal Bank Of Canada - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUFdYc1dhM21jRHNFZS1zUnRMT05ISjlsVUdsU3FReUtuTkpKcHJRc3Uzb0ZVM1czT0M3dENveEVSTHdCR2pvVFlJZjhzclptdHMwcDdQdF9rdnJubWJtU1RNUXBYci1GTlViRDh6bk1pd0luMUpkOWFZVHg0VGRyZ2UtR3dieGc4Ml9BeE1TejBKNjZLdWhwYm1ZUHN3eElzNGF3aGdoM0NfU…\n來源：Google News:BHP",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUFdYc1dhM21jRHNFZS1zUnRMT05ISjlsVUdsU3FReUtuTkpKcHJRc3Uzb0ZVM1czT0M3dENveEVSTHdCR2pvVFlJZjhzclptdHMwcDdQdF9rdnJubWJtU1RNUXBYci1GTlViRDh6bk1pd0luMUpkOWFZVHg0VGRyZ2UtR3dieGc4Ml9BeE1TejBKNjZLdWhwYm1ZUHN3eElzNGF3aGdoM0NfUDNXd0JCbHFUclQ0bDNVRC1vb1RBNDlPRlFWUm1yV0ZGQ3Nydjcx?oc=5",
-      "source": "Google News:BHP",
-      "kind": "news"
-    },
-    {
-      "n": 4,
-      "symbol": "CRM",
-      "short": "CRM — Keel Point LLC Acquires 5,699 Shares of Salesforce Inc. $CRM - MarketBeat",
-      "detail": "CRM\n重點：新聞\n標題：Keel Point LLC Acquires 5,699 Shares of Salesforce Inc. $CRM - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPa3RucnBrUmViakNfUmRTWDVEZ2k5MmRIX0NpYWVabEVmaXlpWHhsR1V2a0x4dFJCeHQ3MWFLcnNzR3Q4aTFHYUV4Y2x0YTdTWk84R1ZKdDdqTnFkYm96am5fOVl0dVJ0ZFVfZ2JuQUI1VXVpVm1UTUZEcmlZVWVmbWF6MDZXSnFzdm9zVnhmaGdRTXFIWmhqTjJkT1o2U3RpcHVibjFNSkc2T…\n來源：Google News:CRM",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa3RucnBrUmViakNfUmRTWDVEZ2k5MmRIX0NpYWVabEVmaXlpWHhsR1V2a0x4dFJCeHQ3MWFLcnNzR3Q4aTFHYUV4Y2x0YTdTWk84R1ZKdDdqTnFkYm96am5fOVl0dVJ0ZFVfZ2JuQUI1VXVpVm1UTUZEcmlZVWVmbWF6MDZXSnFzdm9zVnhmaGdRTXFIWmhqTjJkT1o2U3RpcHVibjFNSkc2TkRtUHl2amx0THBRSnBMWXc?oc=5",
-      "source": "Google News:CRM",
-      "kind": "news"
-    },
-    {
-      "n": 5,
-      "symbol": "JD",
-      "short": "JD — JD.com, Inc. $JD Stake Boosted by Marshall Wace LLP - MarketBeat",
-      "detail": "JD\n重點：新聞\n標題：JD.com, Inc. $JD Stake Boosted by Marshall Wace LLP - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxORjF2R1Z2aFdxa2FfSjlld2JfMjZqdzM1dGgtSzlBSnhiZkJJOGQzUlgzMHZVXzBySGZLc1ZkdVNkT0NRcWhWQlg1MnF4bmg4cXRiczhUS0tKa2lnMWdadWJPalp1TkF4VmNFeGhERlFvNmlpMVpqdnZrVkY2ai1DS1RJdUlWM0dUbGhaUm15TXNRd1ZFM0hmMnFqclV1ZG5mMHBlZldDeDZKc…\n來源：Google News:JD",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORjF2R1Z2aFdxa2FfSjlld2JfMjZqdzM1dGgtSzlBSnhiZkJJOGQzUlgzMHZVXzBySGZLc1ZkdVNkT0NRcWhWQlg1MnF4bmg4cXRiczhUS0tKa2lnMWdadWJPalp1TkF4VmNFeGhERlFvNmlpMVpqdnZrVkY2ai1DS1RJdUlWM0dUbGhaUm15TXNRd1ZFM0hmMnFqclV1ZG5mMHBlZldDeDZKc21f?oc=5",
-      "source": "Google News:JD",
-      "kind": "news"
-    },
-    {
-      "n": 6,
-      "symbol": "MRK",
-      "short": "MRK — Merck & Co., Inc. $MRK Stock Position Boosted by Worldquant Millennium Advisors LLC - M…",
-      "detail": "MRK\n重點：新聞\n標題：Merck & Co., Inc. $MRK Stock Position Boosted by Worldquant Millennium Advisors LLC - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVmdFTUZFM2I5U19MdzJFVklYcjZ5ckU4UFozV2V6ejNROGFmaUdyc3NQWE92dm9QVE8tUzNjWHQtNTA2aDNWUHFrOWJ4eFhiVmlvSmlXWko4REswa1picnNkTy02MzhzNjl5cHU3cGx1dFBKdUZZaGNSV0Uwa1gwajFiTVMxM1JYRzVqQUUtSkxtZERrQ1hJbFhXajhIajY1OHViaGxpOTFaV…\n來源：Google News:MRK",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVmdFTUZFM2I5U19MdzJFVklYcjZ5ckU4UFozV2V6ejNROGFmaUdyc3NQWE92dm9QVE8tUzNjWHQtNTA2aDNWUHFrOWJ4eFhiVmlvSmlXWko4REswa1picnNkTy02MzhzNjl5cHU3cGx1dFBKdUZZaGNSV0Uwa1gwajFiTVMxM1JYRzVqQUUtSkxtZERrQ1hJbFhXajhIajY1OHViaGxpOTFaV0xtb0N3Y3JrbzNZXzlYOEtKLXB3dFRneXF5SktlZXBUUnlvRUJfNkhiTw?oc=5",
-      "source": "Google News:MRK",
-      "kind": "news"
-    },
-    {
-      "n": 7,
-      "symbol": "NWS",
-      "short": "NWS — News Corporation $NWS Shares Sold by State Street Corp - MarketBeat",
-      "detail": "NWS\n重點：新聞\n標題：News Corporation $NWS Shares Sold by State Street Corp - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkJpRnhaa0FnYWpvRk5OWkx1ZVVnY3FjZXJzOHR0VXRBd2x1NnJmbGp3MUdqamxHNWJGRW5KdUI1RnBtSGJTZU15V2xIbVBQeklkeEF5RVExV1VMUUpnNHNMdFZUNXZTdm5lRDhxcHM4MFFjSU8tVTdGd0NXazRKMk0wbGkyejVKLU02V3dveDBCTC1qSGppQjFEdTMtY2RxaHNPUVowRk14U…\n來源：Google News:NWS",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkJpRnhaa0FnYWpvRk5OWkx1ZVVnY3FjZXJzOHR0VXRBd2x1NnJmbGp3MUdqamxHNWJGRW5KdUI1RnBtSGJTZU15V2xIbVBQeklkeEF5RVExV1VMUUpnNHNMdFZUNXZTdm5lRDhxcHM4MFFjSU8tVTdGd0NXazRKMk0wbGkyejVKLU02V3dveDBCTC1qSGppQjFEdTMtY2RxaHNPUVowRk14UXRBNi1NMWcwWGo?oc=5",
-      "source": "Google News:NWS",
+      "symbol": "MDT",
+      "short": "MDT — Medtronic PLC (NYSE:MDT) Stock Rated \"Moderate Buy\" by Sell-Side Brokerages - MarketBeat",
+      "detail": "MDT\n重點：新聞\n標題：Medtronic PLC (NYSE:MDT) Stock Rated \"Moderate Buy\" by Sell-Side Brokerages - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSXNGS2xfRHdPb3pnTHJ4YllyakdodFVKVzFLcTRYVENhOE1mYjRDMlJRWTN1Y0ItUHRCWm1EZnlONDc3cnYyQTk2MC1oVjRMYm5CdnFjMEpSRUtKd1Y5clJVNkRHQ3l6QmRPTnFuVFJNa2lsMHNCYk9faWgwXzIyYi1aVmswbW9qai1iSF85WTdFNnZzTTlON2F3MW1JUXlwRVRBdWMyZ2E4Z…\n來源：Google News:MDT",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSXNGS2xfRHdPb3pnTHJ4YllyakdodFVKVzFLcTRYVENhOE1mYjRDMlJRWTN1Y0ItUHRCWm1EZnlONDc3cnYyQTk2MC1oVjRMYm5CdnFjMEpSRUtKd1Y5clJVNkRHQ3l6QmRPTnFuVFJNa2lsMHNCYk9faWgwXzIyYi1aVmswbW9qai1iSF85WTdFNnZzTTlON2F3MW1JUXlwRVRBdWMyZ2E4ZjRlSUJvLVk4VF9ncDRMZ3FYR2JyWnltazhfZFdPQk15ZEtyeUJL?oc=5",
+      "source": "Google News:MDT",
       "kind": "news"
     }
   ]
