@@ -1,11 +1,56 @@
 {
-  "title": "FS新聞 11-29 07:45",
-  "list_name": "FirstScreen_2026-11-29_074546_comma.txt",
-  "created_at": "2026-11-29T07:45:53.294646+00:00",
+  "title": "FS新聞 11-29 13:56",
+  "list_name": "FirstScreen_2026-11-29_135647_comma.txt",
+  "created_at": "2026-11-29T13:56:55.112099+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
+      "symbol": "COF",
+      "short": "COF — Capital One Financial Corporation $COF Stock: PointState Capital LP Decreases Stake - M…",
+      "detail": "COF\n重點：新聞\n標題：Capital One Financial Corporation $COF Stock: PointState Capital LP Decreases Stake - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRGxzajViYnFFbldYb0w2NFFaMGljeDV6Z00zQlA0Rk1IRnA2d3B5bmNHd1Nld3RzMDBvOFlhWUZ6NXRqR3VuTTZKb29WQW53YVJkcDA0R0tlTURHVjJ2bDNnQzFYSHNURV9ZRThKRndjcHRjYzMxZ3cyOHlWeTN0YXh4UlE1SDc0WWJ2b2VwcktZd2NOQ3RHcHpFcmk2TGhjbkNvUDRHUHFEM…\n來源：Google News:COF\n其他：Capital One Financial Corporation $COF Stock Sold by Worldq…; Capital One Financial (COF) Could Be 36% Below Fair Value A…",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRGxzajViYnFFbldYb0w2NFFaMGljeDV6Z00zQlA0Rk1IRnA2d3B5bmNHd1Nld3RzMDBvOFlhWUZ6NXRqR3VuTTZKb29WQW53YVJkcDA0R0tlTURHVjJ2bDNnQzFYSHNURV9ZRThKRndjcHRjYzMxZ3cyOHlWeTN0YXh4UlE1SDc0WWJ2b2VwcktZd2NOQ3RHcHpFcmk2TGhjbkNvUDRHUHFEM29sME9ldlRyZUFMZ1JpN2dyS3dqVEZfZm1heURVTHNkaXBKeFBaLUFtRGpkQmpHZw?oc=5",
+      "source": "Google News:COF",
+      "kind": "news"
+    },
+    {
+      "n": 2,
+      "symbol": "MDT",
+      "short": "MDT — Medtronic (MDT) Completed The First Restoria Pacemaker Implant At A UK Hospital",
+      "detail": "MDT\n重點：新聞\n標題：Medtronic (MDT) Completed The First Restoria Pacemaker Implant At A UK Hospital\n摘要：Medtronic (NYSE:MDT) reported the first implantation of its Restoria conduction system pacing pacemaker at a UK hospital. The procedure marks the initial clinical use of Restoria for physiologic pacing in a real-world hospital setting. The implantation expands Medtronic's cardia…\n來源：Yahoo Finance:MDT\n其他：1,193,800 Medtronic PLC $MDT Shares Sold by Healthcare of O…; Medtronic PLC (NYSE:MDT) Stock Rated \"Moderate Buy\" by Sell…",
+      "url": "https://finance.yahoo.com/healthcare/articles/medtronic-mdt-completed-first-restoria-130633772.html?.tsrc=rss",
+      "source": "Yahoo Finance:MDT",
+      "kind": "news"
+    },
+    {
+      "n": 3,
+      "symbol": "ANET",
+      "short": "ANET — Arista Networks, Inc. $ANET Stock Acquired by Anomaly Capital Management LP - MarketBeat",
+      "detail": "ANET\n重點：新聞\n標題：Arista Networks, Inc. $ANET Stock Acquired by Anomaly Capital Management LP - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQUUU1bkgxX01MMGFIT1doRHpVelMzb3M2YkNvUU1pS3VZYVMzY2p6dFFNb3NVLUM0ejNDWUR6YUhubU93S1YtMm50UVluTWktVmR4eVFvZllMZTF0OTd1UGw5WHB1WWRjZmE4NEszczV3SFRTQ3UwYjZEcGkwRXFoSDRIaUIzS0lrVzhtRk4wLVl1ek9YZXhLdkJyU3p6aXJic1BFTTJaeVRZe…\n來源：Google News:ANET\n其他：145,435 Shares in Arista Networks, Inc. $ANET Purchased by …",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUUU1bkgxX01MMGFIT1doRHpVelMzb3M2YkNvUU1pS3VZYVMzY2p6dFFNb3NVLUM0ejNDWUR6YUhubU93S1YtMm50UVluTWktVmR4eVFvZllMZTF0OTd1UGw5WHB1WWRjZmE4NEszczV3SFRTQ3UwYjZEcGkwRXFoSDRIaUIzS0lrVzhtRk4wLVl1ek9YZXhLdkJyU3p6aXJic1BFTTJaeVRZeE5QRnptX3l4TmtCT19yNWJpNVhsVEZ5YmZ2MU9YTTllUkZHUQ?oc=5",
+      "source": "Google News:ANET",
+      "kind": "news"
+    },
+    {
+      "n": 4,
+      "symbol": "CRM",
+      "short": "CRM — Sandler Capital Management Makes New Investment in Salesforce Inc. $CRM - MarketBeat",
+      "detail": "CRM\n重點：新聞\n標題：Sandler Capital Management Makes New Investment in Salesforce Inc. $CRM - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPaG5TbVFraFdBU21PbC1ySHhRc0tzU3d6UTU1U2xFWURJTThPbTQ4dHNOZ01Ga25uRTR3akJOWmxqeml0eEo3UXhya19qUkF6VHRhbFVJalBMbmplYWRqR0gtTmpiRF8wdC1uYmF2N1JfWktRb182VldRRlJMUENIam14aU1qWFRoMm85dmhDRF85WG5oaml6a1NMTWk2STBKdUVfc1VfNWJzQ…\n來源：Google News:CRM\n其他：Salesforce Inc. $CRM Shares Sold by Prana Capital Managemen…",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaG5TbVFraFdBU21PbC1ySHhRc0tzU3d6UTU1U2xFWURJTThPbTQ4dHNOZ01Ga25uRTR3akJOWmxqeml0eEo3UXhya19qUkF6VHRhbFVJalBMbmplYWRqR0gtTmpiRF8wdC1uYmF2N1JfWktRb182VldRRlJMUENIam14aU1qWFRoMm85dmhDRF85WG5oaml6a1NMTWk2STBKdUVfc1VfNWJzQWZHTUdxNXltYk42VUdkeG4ta2d5UW92ZzNBVFl0ZmFn?oc=5",
+      "source": "Google News:CRM",
+      "kind": "news"
+    },
+    {
+      "n": 5,
+      "symbol": "HCA",
+      "short": "HCA — HCA Healthcare, Inc. $HCA Shares Newly Purchased by Prescott General Partners LLC - Mar…",
+      "detail": "HCA\n重點：新聞\n標題：HCA Healthcare, Inc. $HCA Shares Newly Purchased by Prescott General Partners LLC - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUEYtNG9DY0RuS3ZVb0wwcVM0aW9OZDNaYVNub05yamllU200R2Y3ZHVBRHIxeWdTb1RJX3dRSmdFVlhoN3pXWWNTeFdRTWtyOERyQUlobmFlOGJ6TUwwUnpFaXJrUnBtTUhSUkNkZWZ1N3ZvN19PWGcxd2RoNkFqanQyLUdweHNRM21TaDdJYWhoc0w1SXpXeExjcWxvMTVIbG1ROUpqYzR2Y…\n來源：Google News:HCA\n其他：HCA Healthcare, Inc. $HCA Stock Sold by First Trust Advisor…",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUEYtNG9DY0RuS3ZVb0wwcVM0aW9OZDNaYVNub05yamllU200R2Y3ZHVBRHIxeWdTb1RJX3dRSmdFVlhoN3pXWWNTeFdRTWtyOERyQUlobmFlOGJ6TUwwUnpFaXJrUnBtTUhSUkNkZWZ1N3ZvN19PWGcxd2RoNkFqanQyLUdweHNRM21TaDdJYWhoc0w1SXpXeExjcWxvMTVIbG1ROUpqYzR2Y0FRcmVjeXFmU2JQdi1zVVE0ZVZlZ1J0WU9UMlhOQkdJX3NjUWN4WURNQnRn?oc=5",
+      "source": "Google News:HCA",
+      "kind": "news"
+    },
+    {
+      "n": 6,
       "symbol": "ALSN",
       "short": "ALSN — Allison Transmission (NYSE:ALSN) Stock Rating Lowered by Wall Street Zen - MarketBeat",
       "detail": "ALSN\n重點：新聞\n標題：Allison Transmission (NYSE:ALSN) Stock Rating Lowered by Wall Street Zen - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNcWZEUnhhdnE3V0RBS2lPS1VRSWY4M2FUWG01a1Fudm9tZFFYUnRMaDFENDVfeExDbkRZY1NxcWUzaUZ2TWNBckRNSVZaM1VjVHc5bVdNQ3o5RjM1bEJfZHoybUZUMUZnRG1VT2JQcDIxNnRhY1Qtc1QxZ1VYdXBrOV9vUll0YkxjUXZEczFXSG1Tdk9fRnlsaDkxc1hHaG5PUG9ESkd5a0pyZ…\n來源：Google News:ALSN",
@@ -14,12 +59,57 @@
       "kind": "news"
     },
     {
-      "n": 2,
-      "symbol": "MDT",
-      "short": "MDT — Medtronic PLC (NYSE:MDT) Stock Rated \"Moderate Buy\" by Sell-Side Brokerages - MarketBeat",
-      "detail": "MDT\n重點：新聞\n標題：Medtronic PLC (NYSE:MDT) Stock Rated \"Moderate Buy\" by Sell-Side Brokerages - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSXNGS2xfRHdPb3pnTHJ4YllyakdodFVKVzFLcTRYVENhOE1mYjRDMlJRWTN1Y0ItUHRCWm1EZnlONDc3cnYyQTk2MC1oVjRMYm5CdnFjMEpSRUtKd1Y5clJVNkRHQ3l6QmRPTnFuVFJNa2lsMHNCYk9faWgwXzIyYi1aVmswbW9qai1iSF85WTdFNnZzTTlON2F3MW1JUXlwRVRBdWMyZ2E4Z…\n來源：Google News:MDT",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSXNGS2xfRHdPb3pnTHJ4YllyakdodFVKVzFLcTRYVENhOE1mYjRDMlJRWTN1Y0ItUHRCWm1EZnlONDc3cnYyQTk2MC1oVjRMYm5CdnFjMEpSRUtKd1Y5clJVNkRHQ3l6QmRPTnFuVFJNa2lsMHNCYk9faWgwXzIyYi1aVmswbW9qai1iSF85WTdFNnZzTTlON2F3MW1JUXlwRVRBdWMyZ2E4ZjRlSUJvLVk4VF9ncDRMZ3FYR2JyWnltazhfZFdPQk15ZEtyeUJL?oc=5",
-      "source": "Google News:MDT",
+      "n": 7,
+      "symbol": "BKNG",
+      "short": "BKNG — Booking Holdings Inc. $BKNG Stock Sold by Worldquant Millennium Advisors LLC - MarketBe…",
+      "detail": "BKNG\n重點：新聞\n標題：Booking Holdings Inc. $BKNG Stock Sold by Worldquant Millennium Advisors LLC - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS01taENUWGxFOWgxcllMeWdHeHZOM0ZaVVJ1N2lmOXVSLUd1V2lYMDhHUFlmWlNoOUdHSmpLd3IzZUlPRE10RmYybHRTVWNwMHBhX2VRTEl0QlAxY3FzZkl1X2RmcEdYODZOd3g2WEpBc1l3akNTUmN0eVFBcHhiNWpULW02QWlOMlpDNDQyT3hGblljaWxYS0kyWHpvWGNtM3NKbFRzQllNY…\n來源：Google News:BKNG",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS01taENUWGxFOWgxcllMeWdHeHZOM0ZaVVJ1N2lmOXVSLUd1V2lYMDhHUFlmWlNoOUdHSmpLd3IzZUlPRE10RmYybHRTVWNwMHBhX2VRTEl0QlAxY3FzZkl1X2RmcEdYODZOd3g2WEpBc1l3akNTUmN0eVFBcHhiNWpULW02QWlOMlpDNDQyT3hGblljaWxYS0kyWHpvWGNtM3NKbFRzQllNYjZwMUhvV2tJZHpHZ2NZOXk5YWV4NktwdjZRTlhqNFRDWC00UFNH?oc=5",
+      "source": "Google News:BKNG",
+      "kind": "news"
+    },
+    {
+      "n": 8,
+      "symbol": "BNY",
+      "short": "BNY — Bank of New York Mellon Corporation $BNY Stock: Worldquant Millennium Advisors LLC Incr…",
+      "detail": "BNY\n重點：新聞\n標題：Bank of New York Mellon Corporation $BNY Stock: Worldquant Millennium Advisors LLC Increases Position - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRHhyYkxZZFpxSURQOUMzNE9sNGRmVjFoMmVwdFVPcFUzdm5GNWdkanU1Z1lkanlrZ2sySnFrXzJ0dTBjZ3luZkFrNUh1SVhzVFVTNUNMTDBBLWtmcThMSTh2X2JOZ3NQaXNKcnFDLWdoX3hhY0JOQTFnQ0tZSkxjUlBNU3JBelN4bG5LcmhjbGdkWFVpdl83MkZGTTlLWmlucHZBbTJXMTJhT…\n來源：Google News:BNY",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRHhyYkxZZFpxSURQOUMzNE9sNGRmVjFoMmVwdFVPcFUzdm5GNWdkanU1Z1lkanlrZ2sySnFrXzJ0dTBjZ3luZkFrNUh1SVhzVFVTNUNMTDBBLWtmcThMSTh2X2JOZ3NQaXNKcnFDLWdoX3hhY0JOQTFnQ0tZSkxjUlBNU3JBelN4bG5LcmhjbGdkWFVpdl83MkZGTTlLWmlucHZBbTJXMTJhTkFyeTJqR2ZjNjRwSFlSZ1BNMWNybDlsVzB0OFAxUzdaMlR1c253Y3lLa1NQZlM1YWdRdURLa3B5cFJIdzBpVEVLZzRXalJ0QQ?oc=5",
+      "source": "Google News:BNY",
+      "kind": "news"
+    },
+    {
+      "n": 9,
+      "symbol": "CARG",
+      "short": "CARG — CarGurus, Inc. $CARG Shares Sold by Prevatt Capital Ltd - MarketBeat",
+      "detail": "CARG\n重點：新聞\n標題：CarGurus, Inc. $CARG Shares Sold by Prevatt Capital Ltd - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0Z5MnVIT1VGS0E2QldwTVRJdXkxc0lvZGxiam9sWE1oRzBnVWtUSGVaTjlZajVMZWRpYkk0QnF2VE02bndSd3Bfcnl0bjdqUmFUb19nUU9PZ0FXUVR6LVhDZmI3VndLZmdFek1ickZYaU80bjZ2aWxnWmotT2IzbXZYeUpaU2pvMXV3V2djTmlhMUdvMjJYanpIbWt5UFNTSzlqY21EQml3a…\n來源：Google News:CARG",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0Z5MnVIT1VGS0E2QldwTVRJdXkxc0lvZGxiam9sWE1oRzBnVWtUSGVaTjlZajVMZWRpYkk0QnF2VE02bndSd3Bfcnl0bjdqUmFUb19nUU9PZ0FXUVR6LVhDZmI3VndLZmdFek1ickZYaU80bjZ2aWxnWmotT2IzbXZYeUpaU2pvMXV3V2djTmlhMUdvMjJYanpIbWt5UFNTSzlqY21EQml3a0o1R0o3WXZ4bw?oc=5",
+      "source": "Google News:CARG",
+      "kind": "news"
+    },
+    {
+      "n": 10,
+      "symbol": "FSK",
+      "short": "FSK — FS KKR Capital Corp. (NYSE:FSK) Declares Special Dividend of $0.20 - MarketBeat",
+      "detail": "FSK\n重點：新聞\n標題：FS KKR Capital Corp. (NYSE:FSK) Declares Special Dividend of $0.20 - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHpWUTBFMzBQQ2YtS3ZtdkZ6SWI4SThIMmgxTXhNSHVacEdJeDAyTXV4Uy13UUw0MExBOEhDUWZpbnhaQnlYUFFwV1p0akRSUlFOUnhXY1N1djRWdmw3aU9NZHhRR0xTQmtGNk5yMHQxeXhJMDRlZDNydnA2Z2FfNV9KTlNXamNqQmhkb2xZVWFBcGpiMkdwS0xqa1JhTW1MRkhlTFlwMEJjM…\n來源：Google News:FSK",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHpWUTBFMzBQQ2YtS3ZtdkZ6SWI4SThIMmgxTXhNSHVacEdJeDAyTXV4Uy13UUw0MExBOEhDUWZpbnhaQnlYUFFwV1p0akRSUlFOUnhXY1N1djRWdmw3aU9NZHhRR0xTQmtGNk5yMHQxeXhJMDRlZDNydnA2Z2FfNV9KTlNXamNqQmhkb2xZVWFBcGpiMkdwS0xqa1JhTW1MRkhlTFlwMEJjM3YwNWxMYmVLVWpLVi1sUWtIN3VKbkRCdw?oc=5",
+      "source": "Google News:FSK",
+      "kind": "news"
+    },
+    {
+      "n": 11,
+      "symbol": "GPC",
+      "short": "GPC — Genuine Parts Company $GPC Stock Holdings Lessened by Apollo Management Holdings L.P. -…",
+      "detail": "GPC\n重點：新聞\n標題：Genuine Parts Company $GPC Stock Holdings Lessened by Apollo Management Holdings L.P. - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVTEybHpmdUxxd3Z5c1o5TF9NNk9nQ0N1ekhfemxiR1ZxX0VyaXVGWUhJM0NpTFZCTmY2MF9obm1NZzY5d3pyTXF1X04wNjJjdkJISmlaaDBLMDNvU2xDdDBUX3BsMTlNSWdlcTdrUzZqOS1GdWl5N0RNaTdqY1dVWGJMUWo0Z1N0SmJ6YTBYS0ZobHVPZDFXT01oWVBaV2xOLVpRX3YzSnFVd…\n來源：Google News:GPC",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVTEybHpmdUxxd3Z5c1o5TF9NNk9nQ0N1ekhfemxiR1ZxX0VyaXVGWUhJM0NpTFZCTmY2MF9obm1NZzY5d3pyTXF1X04wNjJjdkJISmlaaDBLMDNvU2xDdDBUX3BsMTlNSWdlcTdrUzZqOS1GdWl5N0RNaTdqY1dVWGJMUWo0Z1N0SmJ6YTBYS0ZobHVPZDFXT01oWVBaV2xOLVpRX3YzSnFVd3RKSDk2bk1DSTM3V2NGeGJkR3JYVlhCcVVjSkZWQm5kTDRQbGFMWTdTVDVLRVFPaFE?oc=5",
+      "source": "Google News:GPC",
+      "kind": "news"
+    },
+    {
+      "n": 12,
+      "symbol": "IRDM",
+      "short": "IRDM — Iridium Communications Inc $IRDM Stock: State Street Corp Reduces Holdings - MarketBeat",
+      "detail": "IRDM\n重點：新聞\n標題：Iridium Communications Inc $IRDM Stock: State Street Corp Reduces Holdings - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNeHNyX1lPaWVYa0tNVU82a2lobWlSblljeFV5S1BxM21LQlRzSm5UTkpFdTRPanR4aTNPR056ZUhJUzVIRWdEenNHbEN1X3piMmZNVkl1bWRScnFldUV0RTA1dE83a0dhLVpJTXRrUEVCWExmdUVzZm1jd3Y1MzVQNy1CNXpLRVJOaFlqemRiMDB2V2I2b3A5ZW9GUDVoLU93MGJTbEpFUUlyR…\n來源：Google News:IRDM",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeHNyX1lPaWVYa0tNVU82a2lobWlSblljeFV5S1BxM21LQlRzSm5UTkpFdTRPanR4aTNPR056ZUhJUzVIRWdEenNHbEN1X3piMmZNVkl1bWRScnFldUV0RTA1dE83a0dhLVpJTXRrUEVCWExmdUVzZm1jd3Y1MzVQNy1CNXpLRVJOaFlqemRiMDB2V2I2b3A5ZW9GUDVoLU93MGJTbEpFUUlyR2FaczZwUHh4T2FLSWNyRFJzVWV4R1BiaTJNd2p1M3c3dkw0UQ?oc=5",
+      "source": "Google News:IRDM",
       "kind": "news"
     }
   ]
