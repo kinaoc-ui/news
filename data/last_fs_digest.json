@@ -1,115 +1,43 @@
 {
-  "title": "FS新聞 11-29 18:36",
-  "list_name": "FirstScreen_2026-11-29_183617_comma.txt",
-  "created_at": "2026-11-29T18:36:24.175184+00:00",
+  "title": "FS新聞 11-30 08:46",
+  "list_name": "FirstScreen_2026-11-30_084620_comma.txt",
+  "created_at": "2026-11-30T08:46:27.135948+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "A",
-      "short": "A — 宏觀：A stock-market bottom could be forming — but the Fed remains a wild card",
-      "detail": "A\n重點：宏觀\n標題：A stock-market bottom could be forming — but the Fed remains a wild card\n摘要：Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.\n來源：MarketWatch\n其他：A stock-market bottom could be forming — but the Fed remain…",
-      "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-      "source": "MarketWatch",
+      "symbol": "ANET",
+      "short": "ANET — AI相關：Arista Networks (NYSE:ANET): How Is AI Routing Expanding? - Kalkine Media",
+      "detail": "ANET\n重點：AI相關\n標題：Arista Networks (NYSE:ANET): How Is AI Routing Expanding? - Kalkine Media\n摘要：<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNeldnUFFTYmJxNENPOC1VcVpZZ09NYWdMYmtKbHd5UlBkSDlGM3pPRlcwcWZ6V2ZqV2dyQmQ5N2o2V0RRY2t0Nkp6Vk1Wb1BrX1pReXhvM2x0SDJnWEFGTjN4WEEzc1lzUFBJb1N4Y2VlczhMMGlSd18zZ1ZBLTNBM0s1T3dSbWVUbm1EelktQzdyUWtsQzdPd0s2b0hmc0E?oc=5\" target=…\n來源：Google News:ANET\n其他：Is Arista Networks (ANET) Fairly Valued After Its New AI Ro…",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeldnUFFTYmJxNENPOC1VcVpZZ09NYWdMYmtKbHd5UlBkSDlGM3pPRlcwcWZ6V2ZqV2dyQmQ5N2o2V0RRY2t0Nkp6Vk1Wb1BrX1pReXhvM2x0SDJnWEFGTjN4WEEzc1lzUFBJb1N4Y2VlczhMMGlSd18zZ1ZBLTNBM0s1T3dSbWVUbm1EelktQzdyUWtsQzdPd0s2b0hmc0E?oc=5",
+      "source": "Google News:ANET",
       "kind": "news"
     },
     {
       "n": 2,
-      "symbol": "COF",
-      "short": "COF — Capital One Financial Corporation $COF Stock: PointState Capital LP Decreases Stake - M…",
-      "detail": "COF\n重點：新聞\n標題：Capital One Financial Corporation $COF Stock: PointState Capital LP Decreases Stake - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRGxzajViYnFFbldYb0w2NFFaMGljeDV6Z00zQlA0Rk1IRnA2d3B5bmNHd1Nld3RzMDBvOFlhWUZ6NXRqR3VuTTZKb29WQW53YVJkcDA0R0tlTURHVjJ2bDNnQzFYSHNURV9ZRThKRndjcHRjYzMxZ3cyOHlWeTN0YXh4UlE1SDc0WWJ2b2VwcktZd2NOQ3RHcHpFcmk2TGhjbkNvUDRHUHFEM…\n來源：Google News:COF\n其他：Capital One Financial Corporation $COF Stock Sold by Worldq…",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRGxzajViYnFFbldYb0w2NFFaMGljeDV6Z00zQlA0Rk1IRnA2d3B5bmNHd1Nld3RzMDBvOFlhWUZ6NXRqR3VuTTZKb29WQW53YVJkcDA0R0tlTURHVjJ2bDNnQzFYSHNURV9ZRThKRndjcHRjYzMxZ3cyOHlWeTN0YXh4UlE1SDc0WWJ2b2VwcktZd2NOQ3RHcHpFcmk2TGhjbkNvUDRHUHFEM29sME9ldlRyZUFMZ1JpN2dyS3dqVEZfZm1heURVTHNkaXBKeFBaLUFtRGpkQmpHZw?oc=5",
-      "source": "Google News:COF",
+      "symbol": "BKNG",
+      "short": "BKNG — Booking Holdings Inc. $BKNG Shares Acquired by Ancora Advisors LLC - MarketBeat",
+      "detail": "BKNG\n重點：新聞\n標題：Booking Holdings Inc. $BKNG Shares Acquired by Ancora Advisors LLC - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNzVJZGdfLXBydFpzdEphU2FBMmxrdmhNLTdMTHNyLVpvbXh1TmMxZGhna3NyRElldS1LSUFZQmlZVmhURnpqdENiZThPelc2dWlQOWdjYkxaNExuRzI3T0lITXdBYWFMbFJnb2l3Wnd2NTZob2lMNTE4OTdhT2h5SVJLakFlZ1VUYnhXT3N3d2wwcnc4UmVxdnFybjdfNGpKclFQOFp4RF96Y…\n來源：Google News:BKNG",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNzVJZGdfLXBydFpzdEphU2FBMmxrdmhNLTdMTHNyLVpvbXh1TmMxZGhna3NyRElldS1LSUFZQmlZVmhURnpqdENiZThPelc2dWlQOWdjYkxaNExuRzI3T0lITXdBYWFMbFJnb2l3Wnd2NTZob2lMNTE4OTdhT2h5SVJLakFlZ1VUYnhXT3N3d2wwcnc4UmVxdnFybjdfNGpKclFQOFp4RF96YlZzRVVtWXFJemRZamJZOVNoTDgxYm1OTkE?oc=5",
+      "source": "Google News:BKNG",
       "kind": "news"
     },
     {
       "n": 3,
       "symbol": "CRM",
-      "short": "CRM — Sandler Capital Management Makes New Investment in Salesforce Inc. $CRM - MarketBeat",
-      "detail": "CRM\n重點：新聞\n標題：Sandler Capital Management Makes New Investment in Salesforce Inc. $CRM - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPaG5TbVFraFdBU21PbC1ySHhRc0tzU3d6UTU1U2xFWURJTThPbTQ4dHNOZ01Ga25uRTR3akJOWmxqeml0eEo3UXhya19qUkF6VHRhbFVJalBMbmplYWRqR0gtTmpiRF8wdC1uYmF2N1JfWktRb182VldRRlJMUENIam14aU1qWFRoMm85dmhDRF85WG5oaml6a1NMTWk2STBKdUVfc1VfNWJzQ…\n來源：Google News:CRM\n其他：Salesforce Inc. $CRM Shares Sold by Prana Capital Managemen…",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaG5TbVFraFdBU21PbC1ySHhRc0tzU3d6UTU1U2xFWURJTThPbTQ4dHNOZ01Ga25uRTR3akJOWmxqeml0eEo3UXhya19qUkF6VHRhbFVJalBMbmplYWRqR0gtTmpiRF8wdC1uYmF2N1JfWktRb182VldRRlJMUENIam14aU1qWFRoMm85dmhDRF85WG5oaml6a1NMTWk2STBKdUVfc1VfNWJzQWZHTUdxNXltYk42VUdkeG4ta2d5UW92ZzNBVFl0ZmFn?oc=5",
+      "short": "CRM — Salesforce Inc. $CRM Stock Acquired by Ancora Advisors LLC - MarketBeat",
+      "detail": "CRM\n重點：新聞\n標題：Salesforce Inc. $CRM Stock Acquired by Ancora Advisors LLC - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX0xuQ2FSclZ1Qm5fX0Naa2tqM0R4QWY5Z29ySTRjWXZpUkF0blVCWVNtci1uakphaHdfZE01dlMwUjZ4OTdEUW5nQWpQdEpzV2N5cGJiemgwR044WUpfaGxqN3JBcnZaX3UwdnUwdWpXcXpLNUVRS2VRR3hRcS1RTVVSV2UwZElLcUdMZ1FzUklha1FKUFFCeXhhS3p5dzRNbV9qR0gxWlRqT…\n來源：Google News:CRM",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX0xuQ2FSclZ1Qm5fX0Naa2tqM0R4QWY5Z29ySTRjWXZpUkF0blVCWVNtci1uakphaHdfZE01dlMwUjZ4OTdEUW5nQWpQdEpzV2N5cGJiemgwR044WUpfaGxqN3JBcnZaX3UwdnUwdWpXcXpLNUVRS2VRR3hRcS1RTVVSV2UwZElLcUdMZ1FzUklha1FKUFFCeXhhS3p5dzRNbV9qR0gxWlRqTGlUTk5HaUtpVVMyMHRp?oc=5",
       "source": "Google News:CRM",
       "kind": "news"
     },
     {
       "n": 4,
-      "symbol": "ADT",
-      "short": "ADT — ADT Inc. (NYSE:ADT) Sees Significant Drop in Short Interest - MarketBeat",
-      "detail": "ADT\n重點：新聞\n標題：ADT Inc. (NYSE:ADT) Sees Significant Drop in Short Interest - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPWG4zZXYyNmRtbEl5MHJXTFRwODdiOWpwNndhUWxkRHl4SVdvTTlDbG5KdG9rSjFxaWpWVkpFc1ZFa0RWTjVWVG1xckNUejVmREdDc3pPbWZueGZ4STVkOGtBN3FJYUEzOWNNRXN4TDRHU0kwSUNyUjEySlhiYmR6cXIzaU16cXF0LUFhS0tLdTgxZW5uakwzWEdnX0JpakJ1a1loN2pVdEE4R…\n來源：Google News:ADT",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWG4zZXYyNmRtbEl5MHJXTFRwODdiOWpwNndhUWxkRHl4SVdvTTlDbG5KdG9rSjFxaWpWVkpFc1ZFa0RWTjVWVG1xckNUejVmREdDc3pPbWZueGZ4STVkOGtBN3FJYUEzOWNNRXN4TDRHU0kwSUNyUjEySlhiYmR6cXIzaU16cXF0LUFhS0tLdTgxZW5uakwzWEdnX0JpakJ1a1loN2pVdEE4RHhvNGNKNkwxXzM3UzVCSXc?oc=5",
-      "source": "Google News:ADT",
-      "kind": "news"
-    },
-    {
-      "n": 5,
-      "symbol": "BKNG",
-      "short": "BKNG — Booking Holdings Inc. $BKNG Stock Sold by Worldquant Millennium Advisors LLC - MarketBe…",
-      "detail": "BKNG\n重點：新聞\n標題：Booking Holdings Inc. $BKNG Stock Sold by Worldquant Millennium Advisors LLC - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS01taENUWGxFOWgxcllMeWdHeHZOM0ZaVVJ1N2lmOXVSLUd1V2lYMDhHUFlmWlNoOUdHSmpLd3IzZUlPRE10RmYybHRTVWNwMHBhX2VRTEl0QlAxY3FzZkl1X2RmcEdYODZOd3g2WEpBc1l3akNTUmN0eVFBcHhiNWpULW02QWlOMlpDNDQyT3hGblljaWxYS0kyWHpvWGNtM3NKbFRzQllNY…\n來源：Google News:BKNG",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS01taENUWGxFOWgxcllMeWdHeHZOM0ZaVVJ1N2lmOXVSLUd1V2lYMDhHUFlmWlNoOUdHSmpLd3IzZUlPRE10RmYybHRTVWNwMHBhX2VRTEl0QlAxY3FzZkl1X2RmcEdYODZOd3g2WEpBc1l3akNTUmN0eVFBcHhiNWpULW02QWlOMlpDNDQyT3hGblljaWxYS0kyWHpvWGNtM3NKbFRzQllNYjZwMUhvV2tJZHpHZ2NZOXk5YWV4NktwdjZRTlhqNFRDWC00UFNH?oc=5",
-      "source": "Google News:BKNG",
-      "kind": "news"
-    },
-    {
-      "n": 6,
-      "symbol": "BNY",
-      "short": "BNY — Bank of New York Mellon Corporation $BNY Stock: Worldquant Millennium Advisors LLC Incr…",
-      "detail": "BNY\n重點：新聞\n標題：Bank of New York Mellon Corporation $BNY Stock: Worldquant Millennium Advisors LLC Increases Position - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRHhyYkxZZFpxSURQOUMzNE9sNGRmVjFoMmVwdFVPcFUzdm5GNWdkanU1Z1lkanlrZ2sySnFrXzJ0dTBjZ3luZkFrNUh1SVhzVFVTNUNMTDBBLWtmcThMSTh2X2JOZ3NQaXNKcnFDLWdoX3hhY0JOQTFnQ0tZSkxjUlBNU3JBelN4bG5LcmhjbGdkWFVpdl83MkZGTTlLWmlucHZBbTJXMTJhT…\n來源：Google News:BNY",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRHhyYkxZZFpxSURQOUMzNE9sNGRmVjFoMmVwdFVPcFUzdm5GNWdkanU1Z1lkanlrZ2sySnFrXzJ0dTBjZ3luZkFrNUh1SVhzVFVTNUNMTDBBLWtmcThMSTh2X2JOZ3NQaXNKcnFDLWdoX3hhY0JOQTFnQ0tZSkxjUlBNU3JBelN4bG5LcmhjbGdkWFVpdl83MkZGTTlLWmlucHZBbTJXMTJhTkFyeTJqR2ZjNjRwSFlSZ1BNMWNybDlsVzB0OFAxUzdaMlR1c253Y3lLa1NQZlM1YWdRdURLa3B5cFJIdzBpVEVLZzRXalJ0QQ?oc=5",
-      "source": "Google News:BNY",
-      "kind": "news"
-    },
-    {
-      "n": 7,
-      "symbol": "CARG",
-      "short": "CARG — CarGurus, Inc. $CARG Shares Sold by Prevatt Capital Ltd - MarketBeat",
-      "detail": "CARG\n重點：新聞\n標題：CarGurus, Inc. $CARG Shares Sold by Prevatt Capital Ltd - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0Z5MnVIT1VGS0E2QldwTVRJdXkxc0lvZGxiam9sWE1oRzBnVWtUSGVaTjlZajVMZWRpYkk0QnF2VE02bndSd3Bfcnl0bjdqUmFUb19nUU9PZ0FXUVR6LVhDZmI3VndLZmdFek1ickZYaU80bjZ2aWxnWmotT2IzbXZYeUpaU2pvMXV3V2djTmlhMUdvMjJYanpIbWt5UFNTSzlqY21EQml3a…\n來源：Google News:CARG",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0Z5MnVIT1VGS0E2QldwTVRJdXkxc0lvZGxiam9sWE1oRzBnVWtUSGVaTjlZajVMZWRpYkk0QnF2VE02bndSd3Bfcnl0bjdqUmFUb19nUU9PZ0FXUVR6LVhDZmI3VndLZmdFek1ickZYaU80bjZ2aWxnWmotT2IzbXZYeUpaU2pvMXV3V2djTmlhMUdvMjJYanpIbWt5UFNTSzlqY21EQml3a0o1R0o3WXZ4bw?oc=5",
-      "source": "Google News:CARG",
-      "kind": "news"
-    },
-    {
-      "n": 8,
-      "symbol": "FSK",
-      "short": "FSK — FS KKR Capital Corp. (NYSE:FSK) Declares Special Dividend of $0.20 - MarketBeat",
-      "detail": "FSK\n重點：新聞\n標題：FS KKR Capital Corp. (NYSE:FSK) Declares Special Dividend of $0.20 - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHpWUTBFMzBQQ2YtS3ZtdkZ6SWI4SThIMmgxTXhNSHVacEdJeDAyTXV4Uy13UUw0MExBOEhDUWZpbnhaQnlYUFFwV1p0akRSUlFOUnhXY1N1djRWdmw3aU9NZHhRR0xTQmtGNk5yMHQxeXhJMDRlZDNydnA2Z2FfNV9KTlNXamNqQmhkb2xZVWFBcGpiMkdwS0xqa1JhTW1MRkhlTFlwMEJjM…\n來源：Google News:FSK",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHpWUTBFMzBQQ2YtS3ZtdkZ6SWI4SThIMmgxTXhNSHVacEdJeDAyTXV4Uy13UUw0MExBOEhDUWZpbnhaQnlYUFFwV1p0akRSUlFOUnhXY1N1djRWdmw3aU9NZHhRR0xTQmtGNk5yMHQxeXhJMDRlZDNydnA2Z2FfNV9KTlNXamNqQmhkb2xZVWFBcGpiMkdwS0xqa1JhTW1MRkhlTFlwMEJjM3YwNWxMYmVLVWpLVi1sUWtIN3VKbkRCdw?oc=5",
-      "source": "Google News:FSK",
-      "kind": "news"
-    },
-    {
-      "n": 9,
-      "symbol": "HCA",
-      "short": "HCA — HCA Healthcare, Inc. $HCA Shares Newly Purchased by Prescott General Partners LLC - Mar…",
-      "detail": "HCA\n重點：新聞\n標題：HCA Healthcare, Inc. $HCA Shares Newly Purchased by Prescott General Partners LLC - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUEYtNG9DY0RuS3ZVb0wwcVM0aW9OZDNaYVNub05yamllU200R2Y3ZHVBRHIxeWdTb1RJX3dRSmdFVlhoN3pXWWNTeFdRTWtyOERyQUlobmFlOGJ6TUwwUnpFaXJrUnBtTUhSUkNkZWZ1N3ZvN19PWGcxd2RoNkFqanQyLUdweHNRM21TaDdJYWhoc0w1SXpXeExjcWxvMTVIbG1ROUpqYzR2Y…\n來源：Google News:HCA",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUEYtNG9DY0RuS3ZVb0wwcVM0aW9OZDNaYVNub05yamllU200R2Y3ZHVBRHIxeWdTb1RJX3dRSmdFVlhoN3pXWWNTeFdRTWtyOERyQUlobmFlOGJ6TUwwUnpFaXJrUnBtTUhSUkNkZWZ1N3ZvN19PWGcxd2RoNkFqanQyLUdweHNRM21TaDdJYWhoc0w1SXpXeExjcWxvMTVIbG1ROUpqYzR2Y0FRcmVjeXFmU2JQdi1zVVE0ZVZlZ1J0WU9UMlhOQkdJX3NjUWN4WURNQnRn?oc=5",
-      "source": "Google News:HCA",
-      "kind": "news"
-    },
-    {
-      "n": 10,
-      "symbol": "MDT",
-      "short": "MDT — Medtronic (MDT) Completed The First Restoria Pacemaker Implant At A UK Hospital",
-      "detail": "MDT\n重點：新聞\n標題：Medtronic (MDT) Completed The First Restoria Pacemaker Implant At A UK Hospital\n摘要：Medtronic (NYSE:MDT) reported the first implantation of its Restoria conduction system pacing pacemaker at a UK hospital. The procedure marks the initial clinical use of Restoria for physiologic pacing in a real-world hospital setting. The implantation expands Medtronic's cardia…\n來源：Yahoo Finance:MDT",
-      "url": "https://finance.yahoo.com/healthcare/articles/medtronic-mdt-completed-first-restoria-130633772.html?.tsrc=rss",
-      "source": "Yahoo Finance:MDT",
-      "kind": "news"
-    },
-    {
-      "n": 11,
-      "symbol": "NESR",
-      "short": "NESR — Missed NESR's Run? Here Is What Holders Saw",
-      "detail": "NESR\n重點：新聞\n標題：Missed NESR's Run? Here Is What Holders Saw\n摘要：If National Energy Services Reunited was on your watchlist instead of in your portfolio, the recent move may feel like a missed chance. Investors who held National Energy Services Reunited over the past year are up 41.1%, including dividends. Recent headlines around record quart…\n來源：Yahoo Finance:NESR",
-      "url": "https://finance.yahoo.com/energy/articles/missed-nesrs-run-holders-saw-140556260.html?.tsrc=rss",
-      "source": "Yahoo Finance:NESR",
-      "kind": "news"
-    },
-    {
-      "n": 12,
-      "symbol": "OXY",
-      "short": "OXY — Occidental Petroleum Corporation $OXY Stake Trimmed by Worldquant Millennium Advisors L…",
-      "detail": "OXY\n重點：新聞\n標題：Occidental Petroleum Corporation $OXY Stake Trimmed by Worldquant Millennium Advisors LLC - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWk5obFRSZ29tODlmZkFtUkJwcVZHeUlSa2RBcXFXcFdKNDY2dHpxLU1DenhiYkVrazhwdTJFeGl0S3pvQXJCOFd1amU1SU5NanJ5Mk9SMDZ6R3NEdVVUTkk3a2ZfdXpVcUdlVTF0TzNnNDdVTC1UWVFTWU9QdDAtc3VkWjFSRnBBX1Eyd3JyYmxUdFRYZmthV3lpTEcyX0JoWFJ1eFl1a0xjV…\n來源：Google News:OXY",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWk5obFRSZ29tODlmZkFtUkJwcVZHeUlSa2RBcXFXcFdKNDY2dHpxLU1DenhiYkVrazhwdTJFeGl0S3pvQXJCOFd1amU1SU5NanJ5Mk9SMDZ6R3NEdVVUTkk3a2ZfdXpVcUdlVTF0TzNnNDdVTC1UWVFTWU9QdDAtc3VkWjFSRnBBX1Eyd3JyYmxUdFRYZmthV3lpTEcyX0JoWFJ1eFl1a0xjV253MFVGejZiRmgxYnBxQlg5d3BZTmhuZXQ2Y3Q3LUYzM2toanNGVjNXcHlkaGRzNENiTlVQQ2gwdw?oc=5",
-      "source": "Google News:OXY",
+      "symbol": "KSS",
+      "short": "KSS — Kohl's Corporation (NYSE:KSS) Stock Has Consensus Target Price of $18.82 - MarketBeat",
+      "detail": "KSS\n重點：新聞\n標題：Kohl's Corporation (NYSE:KSS) Stock Has Consensus Target Price of $18.82 - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQZERHb3pNTVdXZUQ3NzB2NzBfMzdaaVhXeXVoVDdQclpVamJLYm9rRG5ZWjl3UHBtYVRhdFQ3eUd2NVNMUHRNcWFzejVyQlBlbkNNanJVcDdwcE4tSFkwaWpITEFzZGJ6RXd3WnprUlEtZkJISVBEeloteHg1Z1RnVUZWdFlpYVFmc292dkpFQ3Z5U1Q5WHB2dW5PMmlNT2RjNm5yZmsyVGExb…\n來源：Google News:KSS",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZERHb3pNTVdXZUQ3NzB2NzBfMzdaaVhXeXVoVDdQclpVamJLYm9rRG5ZWjl3UHBtYVRhdFQ3eUd2NVNMUHRNcWFzejVyQlBlbkNNanJVcDdwcE4tSFkwaWpITEFzZGJ6RXd3WnprUlEtZkJISVBEeloteHg1Z1RnVUZWdFlpYVFmc292dkpFQ3Z5U1Q5WHB2dW5PMmlNT2RjNm5yZmsyVGExbGR6dHFTam1Oejg4cWRZUThTVlJHa3VfNDZUWW9ZbHp0dw?oc=5",
+      "source": "Google News:KSS",
       "kind": "news"
     }
   ]
