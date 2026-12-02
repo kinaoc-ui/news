@@ -1,97 +1,70 @@
 {
-  "title": "FS新聞 12-01 23:26",
-  "list_name": "FirstScreen_2026-12-01_232636_comma.txt",
-  "created_at": "2026-12-01T23:26:48.157526+00:00",
+  "title": "FS新聞 12-02 07:43",
+  "list_name": "FirstScreen_2026-12-02_074343_comma.txt",
+  "created_at": "2026-12-02T07:43:49.803629+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "OKTA",
-      "short": "OKTA — AI相關、業績／指引：Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
-      "detail": "OKTA\n重點：AI相關、業績／指引\n標題：Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound\n摘要：Dow Jones futures: Stock market indexes cleared a hurdle, but with more to come. Nvidia and Bloom Energy led AI stocks. Okta led earnings movers.\n來源：Yahoo Finance:OKTA\n其他：Okta, Inc. 2027 Q3 - Results - Earnings Call Presentation (…; Compared to Estimates, Okta (OKTA) Q3 Earnings: A Look at K…; Okta posts higher quarterly profit as subscription revenue …",
-      "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
-      "source": "Yahoo Finance:OKTA",
+      "symbol": "KSS",
+      "short": "KSS — 業績／指引：Kohl's (KSS) Stock May Be A Bargain Following Raised 2026 Outlook",
+      "detail": "KSS\n重點：業績／指引\n標題：Kohl's (KSS) Stock May Be A Bargain Following Raised 2026 Outlook\n摘要：Kohl's has put up a 36.2% share price gain over the past three years, and the jump in recent months now has investors asking whether the current valuation is properly anchored to its earnings power. With the stock changing hands at US$27.03 at the last close, the key issue is ho…\n來源：Yahoo Finance:KSS\n其他：Kohl's (KSS) Stock May Be A Bargain Following Raised 2026 O…; Should Raised Earnings Outlook Require Action From Kohl's (…; Kohl's (KSS) Lifted Full Year Guidance, Is It Still Overval…",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/kohls-kss-stock-may-bargain-042626683.html?.tsrc=rss",
+      "source": "Yahoo Finance:KSS",
       "kind": "news"
     },
     {
       "n": 2,
-      "symbol": "BNY",
-      "short": "BNY — Bank of New York Mellon (NYSE:BNY) Stock: Insider Jose Minaya Sells 3,520 Shares - Mark…",
-      "detail": "BNY\n重點：新聞\n標題：Bank of New York Mellon (NYSE:BNY) Stock: Insider Jose Minaya Sells 3,520 Shares - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWXcyQVNXR01sazRDT0hCV2Zpc1kyc2JGdlBNUjlnMldKZ090bWg5QmM0OTFMc1pzX2xDazc2ZHRjcEgzUmc2eXNKUGFaWktoRnlsWHBILWxZZlp3Q3lSalhOYzFJLXhkSUZiQXZlZUd4VmxKd3h3WW1HYnNpaUVGOFNwMTRhS3g4WVVDSGRzV1cyLXFMTmFxWjJaenJqTTczbGxlV1Q1MmJxX…\n來源：Google News:BNY\n其他：BNY (BNY) Stock Looks Fully Priced On New Payments Collabor…",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWXcyQVNXR01sazRDT0hCV2Zpc1kyc2JGdlBNUjlnMldKZ090bWg5QmM0OTFMc1pzX2xDazc2ZHRjcEgzUmc2eXNKUGFaWktoRnlsWHBILWxZZlp3Q3lSalhOYzFJLXhkSUZiQXZlZUd4VmxKd3h3WW1HYnNpaUVGOFNwMTRhS3g4WVVDSGRzV1cyLXFMTmFxWjJaenJqTTczbGxlV1Q1MmJxX3BCNHdLWFY5ZEhmbkM0SnZxUHFjalJCZmJSbGFob2JLeW41RlZicDJrbg?oc=5",
-      "source": "Google News:BNY",
+      "symbol": "OKTA",
+      "short": "OKTA — 業績／指引：Okta: The Quarter Wasn't The Problem (Earnings Review) (NASDAQ:OKTA) - Seeking Alpha",
+      "detail": "OKTA\n重點：業績／指引\n標題：Okta: The Quarter Wasn't The Problem (Earnings Review) (NASDAQ:OKTA) - Seeking Alpha\n摘要：<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNNm9UQU12bmJqNTlNVzZjV2xHQlpTMFVDSHE2Ri15YWE1bmsxZ0ZnQ3lmcGdWcFp1SjN0VnUtUmdORW53eXlyQ0VGVzl3RzBTRmU0YTlVRzNmaFkyY3NhN3I4TEJST2RES0NSdnZyMHBrTE5vU2JZVTVEdmxfU0hEMW9QcHFUQ1cwQ0poTkNaUWtOSW8?oc=5\" target=\"_blank\">Okta: T…\n來源：Google News:OKTA\n其他：Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO J…; What Okta (OKTA) Said on Its Q3 Earnings Call; Okta (NASDAQ: OKTA) stock price forecast: AI growth and ear…",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNm9UQU12bmJqNTlNVzZjV2xHQlpTMFVDSHE2Ri15YWE1bmsxZ0ZnQ3lmcGdWcFp1SjN0VnUtUmdORW53eXlyQ0VGVzl3RzBTRmU0YTlVRzNmaFkyY3NhN3I4TEJST2RES0NSdnZyMHBrTE5vU2JZVTVEdmxfU0hEMW9QcHFUQ1cwQ0poTkNaUWtOSW8?oc=5",
+      "source": "Google News:OKTA",
       "kind": "news"
     },
     {
       "n": 3,
-      "symbol": "CRM",
-      "short": "CRM — AI相關、業績／指引：Salesforce (CRM) Could Be 34% Undervalued As Earnings Near",
-      "detail": "CRM\n重點：AI相關、業績／指引\n標題：Salesforce (CRM) Could Be 34% Undervalued As Earnings Near\n摘要：Salesforce (CRM) heads into a closely watched earnings report on December 2, with investors focused on how AI driven products and recent stock weakness intersect with the company’s updated revenue outlook. Over the past year Salesforce has seen its share price retreat, with the …\n來源：Yahoo Finance:CRM\n其他：Salesforce (NYSE:CRM) Given \"Buy\" Rating at Truist Financia…",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-could-34-undervalued-180812827.html?.tsrc=rss",
-      "source": "Yahoo Finance:CRM",
-      "kind": "news"
-    },
-    {
-      "n": 4,
-      "symbol": "INTU",
-      "short": "INTU — Intuit CFO Sandeep Aujla to Present at the Nasdaq 55th Investor Conference",
-      "detail": "INTU\n重點：新聞\n標題：Intuit CFO Sandeep Aujla to Present at the Nasdaq 55th Investor Conference\n摘要：MOUNTAIN VIEW, Calif., December 01, 2026--Intuit Inc. (Nasdaq: INTU), the global financial technology platform that makes TurboTax, Credit Karma, QuickBooks, Mailchimp, Intuit Enterprise Suite, and Intuit Accountant Suite, announced today that Sandeep Aujla, chief financial offi…\n來源：Yahoo Finance:INTU\n其他：Intuit Expands AI Reach: Can Partnerships Drive Growth?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/intuit-cfo-sandeep-aujla-present-210000926.html?.tsrc=rss",
-      "source": "Yahoo Finance:INTU",
-      "kind": "news"
-    },
-    {
-      "n": 5,
-      "symbol": "ANET",
-      "short": "ANET — Arista Networks (NYSE:ANET) Shares Climb 7.6% - Time to Buy? - MarketBeat",
-      "detail": "ANET\n重點：新聞\n標題：Arista Networks (NYSE:ANET) Shares Climb 7.6% - Time to Buy? - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2xCRzBpS0VoVzB2cmw3OGpxRVlhZkVFanJ2LWsxWnJIcnEtZDhXcTR1Y19HVEJ5Z0dKTWZsZlRFVXZmTmNDWHhzRDVrYncyR3hfaW8xbjFRVnNmbm1SNUtvVnB0azdadkV2NlNoX0wzZU1jaWw1UEtZdTVPeEZHSmExcEd3R0tLMklqRjl1MGZzYmQtUU1TdzhfY2UzM3RYR0hXcU0yYTdoM…\n來源：Google News:ANET",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2xCRzBpS0VoVzB2cmw3OGpxRVlhZkVFanJ2LWsxWnJIcnEtZDhXcTR1Y19HVEJ5Z0dKTWZsZlRFVXZmTmNDWHhzRDVrYncyR3hfaW8xbjFRVnNmbm1SNUtvVnB0azdadkV2NlNoX0wzZU1jaWw1UEtZdTVPeEZHSmExcEd3R0tLMklqRjl1MGZzYmQtUU1TdzhfY2UzM3RYR0hXcU0yYTdoM3Zhcl9naHVlUQ?oc=5",
-      "source": "Google News:ANET",
-      "kind": "news"
-    },
-    {
-      "n": 6,
       "symbol": "DGX",
-      "short": "DGX — Quest Exec Says Company is ‘at the center of healthcare’ Following WHOOP Partnership",
-      "detail": "DGX\n重點：新聞\n標題：Quest Exec Says Company is ‘at the center of healthcare’ Following WHOOP Partnership\n摘要：How are wearable devices and laboratory testing coming together to create a more complete view of personal health? At HLTH USA 2026, Ashley Mastronardi spoke with Patrick Plewman, Senior Vice President of Diagnostic Solutions and Services at Quest Diagnostics (NYSE: DGX), about …\n來源：Yahoo Finance:DGX",
-      "url": "https://finance.yahoo.com/video/quest-exec-says-company-center-170707025.html?.tsrc=rss",
+      "short": "DGX — Quest Diagnostics (DGX) Expands IsoPSA Access, Is The Stock Fully Valued?",
+      "detail": "DGX\n重點：新聞\n標題：Quest Diagnostics (DGX) Expands IsoPSA Access, Is The Stock Fully Valued?\n摘要：Why Quest Diagnostics Stock Is Back In Focus Cleveland Diagnostics has expanded its collaboration with Quest Diagnostics (DGX) to broaden access to IsoPSA, an FDA-approved blood test that helps assess the likelihood of clinically significant prostate cancer in men with elevated …\n來源：Yahoo Finance:DGX\n其他：Quest Diagnostics (DGX) Brings FDA Approved Prostate Cancer…",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/quest-diagnostics-dgx-expands-isopsa-061606152.html?.tsrc=rss",
       "source": "Yahoo Finance:DGX",
       "kind": "news"
     },
     {
+      "n": 4,
+      "symbol": "ANET",
+      "short": "ANET — AI相關、業績／指引：Arista Networks (ANET) Pairs AI Networking Growth With Strong Cash Generation",
+      "detail": "ANET\n重點：AI相關、業績／指引\n標題：Arista Networks (ANET) Pairs AI Networking Growth With Strong Cash Generation\n摘要：Arista Networks, Inc. (NYSE:ANET) ranks tenth on our list of 10 Best Quality Stocks to Buy and Hold for the Next 10 Years. A decade-long holding period puts the durability of a business alongside its growth prospects. Quality investing focuses on high profitability, steady earni…\n來源：Yahoo Finance:ANET",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-pairs-ai-040101738.html?.tsrc=rss",
+      "source": "Yahoo Finance:ANET",
+      "kind": "news"
+    },
+    {
+      "n": 5,
+      "symbol": "LNG",
+      "short": "LNG — Cheniere Energy (LNG) Approves $6 Billion Sabine Pass Expansion With Secured Funding - …",
+      "detail": "LNG\n重點：新聞\n標題：Cheniere Energy (LNG) Approves $6 Billion Sabine Pass Expansion With Secured Funding - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYzVJLWhOb3BsTlptZm5FS2dadlptYkg3NDVxNldEc0VKOEY3Wm0zVHFrUE5XeHZrWWszeDV2dU0xUWRVYk1tZ0ZELUJLcEJ0YTFHbTgwdE1IY0dkVWF6Z3FGN0Z1UFJmYU5TTjhYWWxxOXBUMS11dlU2Z2dWQzd0eGwxVXJyWU00NS1VOVZDRDRtRHJvaWdYY0NRaXI5Unh2N3NsUTBTSVJEa…\n來源：Google News:LNG",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYzVJLWhOb3BsTlptZm5FS2dadlptYkg3NDVxNldEc0VKOEY3Wm0zVHFrUE5XeHZrWWszeDV2dU0xUWRVYk1tZ0ZELUJLcEJ0YTFHbTgwdE1IY0dkVWF6Z3FGN0Z1UFJmYU5TTjhYWWxxOXBUMS11dlU2Z2dWQzd0eGwxVXJyWU00NS1VOVZDRDRtRHJvaWdYY0NRaXI5Unh2N3NsUTBTSVJEa1JnUTZyUm44MmVlUFNWc1FVMENsRENWbHRTY1I1OdIBzgFBVV95cUxNLWN0emNUMXpNc0IzQW1uY0lQSVI4cmQ3OWlMWjREclNaT2ZZUEJwclJyYXBJX19lemxxY1ZndWNDNEtEN0ExV3hjdzRkQWplNU1hVGdPZjdHYUNnaWFBM1Y2ZHlkSWR0RnJPZGJ6SnM0WnBRcDZqMGhGd3c4UGZaeHVKWFc5dnNKVkpRT0xsNEV2NjdHbDc1R1d1TEhONFVHTHlSY0xpa2hPR0w0LWRqRTZGNko1OVB2ekdpcnVmWFVGN0JodmhvQ1E4akRsZw?oc=5",
+      "source": "Google News:LNG",
+      "kind": "news"
+    },
+    {
+      "n": 6,
+      "symbol": "MRK",
+      "short": "MRK — 業績／指引：Merck (MRK) Builds New Drug Revenue Ahead of Keytruda’s Patent Cliff",
+      "detail": "MRK\n重點：業績／指引\n標題：Merck (MRK) Builds New Drug Revenue Ahead of Keytruda’s Patent Cliff\n摘要：Merck & Co., Inc. (NYSE:MRK) holds the ninth spot in our list of 10 Best Quality Stocks to Buy and Hold for the Next 10 Years. Quality investing puts lasting earnings and financial strength at the center of long-term stock selection. High profitability, stable earnings, low leve…\n來源：Yahoo Finance:MRK",
+      "url": "https://finance.yahoo.com/healthcare/articles/merck-mrk-builds-drug-revenue-040158979.html?.tsrc=rss",
+      "source": "Yahoo Finance:MRK",
+      "kind": "news"
+    },
+    {
       "n": 7,
-      "symbol": "EL",
-      "short": "EL — Estee Lauder Companies (NYSE:EL) Stock: Insider Paul Fribourg Sells 44,250 Shares - Mar…",
-      "detail": "EL\n重點：新聞\n標題：Estee Lauder Companies (NYSE:EL) Stock: Insider Paul Fribourg Sells 44,250 Shares - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxONGlIX2RRdFJoTzBwS29aTkFURGtkbkJyZHdGY0RqX2pwOHNXMXVwaFRucXpraFhOY0x5RE9EVlBVek9YMzU1dF8zSFJNcjl3djNRVy1kcmJSVURLeXItWWlJMnI3Q245UmRuTW9PSU1qLVlfdjlfcWdFTXF3Y2E2cGJublNpVjFpYWNoTF9mRV9yWk45MkU4dGotLVRCbmdRTzRZOE1EM2l3V…\n來源：Google News:EL",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONGlIX2RRdFJoTzBwS29aTkFURGtkbkJyZHdGY0RqX2pwOHNXMXVwaFRucXpraFhOY0x5RE9EVlBVek9YMzU1dF8zSFJNcjl3djNRVy1kcmJSVURLeXItWWlJMnI3Q245UmRuTW9PSU1qLVlfdjlfcWdFTXF3Y2E2cGJublNpVjFpYWNoTF9mRV9yWk45MkU4dGotLVRCbmdRTzRZOE1EM2l3V2NCODBWaEZQelFlRWlkTHVlOHVUclc0V1VVMko2MHgzUnAzc1o2eDFYU0Nn?oc=5",
-      "source": "Google News:EL",
-      "kind": "news"
-    },
-    {
-      "n": 8,
-      "symbol": "FTNT",
-      "short": "FTNT — Fortinet (NASDAQ:FTNT) Stock: Insider Janet Napolitano Sells 665 Shares - MarketBeat",
-      "detail": "FTNT\n重點：新聞\n標題：Fortinet (NASDAQ:FTNT) Stock: Insider Janet Napolitano Sells 665 Shares - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNMUN5X3lKNmVRa0ZKTUs1LTViQng0MW9ZOHpZWGZxZGxZTVdnbk03RW9LQUo0dDM3VkIyRFFUVkZzZzV6TFVVSGgtWXdta01hMVhuajMtVXRKenRpMHRnT3g1QWpIczBkNkFvME9JUUViWTA0T2d5NTFCVU9MNFVKaWVhNlIzM0hMTHpMa09uSXpSWm42S004TnBDN1JuWHhRQl9GRC11ZnBGU…\n來源：Google News:FTNT",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMUN5X3lKNmVRa0ZKTUs1LTViQng0MW9ZOHpZWGZxZGxZTVdnbk03RW9LQUo0dDM3VkIyRFFUVkZzZzV6TFVVSGgtWXdta01hMVhuajMtVXRKenRpMHRnT3g1QWpIczBkNkFvME9JUUViWTA0T2d5NTFCVU9MNFVKaWVhNlIzM0hMTHpMa09uSXpSWm42S004TnBDN1JuWHhRQl9GRC11ZnBGUmN0Ri01WC1COXhLZW1HNHhkUEt3eWZseTNNN3J3WExn?oc=5",
-      "source": "Google News:FTNT",
-      "kind": "news"
-    },
-    {
-      "n": 9,
-      "symbol": "GEN",
-      "short": "GEN — 業績／指引：Are You Overpaying For Gen Digital Stock Versus Its Rivals?",
-      "detail": "GEN\n重點：業績／指引\n標題：Are You Overpaying For Gen Digital Stock Versus Its Rivals?\n摘要：If you own Gen Digital, the company behind Norton and LifeLock, you may wonder whether its stock is fairly priced next to other software companies. In a group of five comparable companies, Gen keeps the most of each sales dollar as operating profit, yet its stock is the cheapest…\n來源：Yahoo Finance:GEN",
-      "url": "https://www.trefis.com/stock/gen/articles/630099/are-you-overpaying-for-gen-digital-stock-versus-its-rivals/2026-12-01?.tsrc=rss",
-      "source": "Yahoo Finance:GEN",
-      "kind": "news"
-    },
-    {
-      "n": 10,
-      "symbol": "URBN",
-      "short": "URBN — Urban Outfitters (NASDAQ:URBN) Stock: Insider Edward Antoian Sells 10,000 Shares - Mark…",
-      "detail": "URBN\n重點：新聞\n標題：Urban Outfitters (NASDAQ:URBN) Stock: Insider Edward Antoian Sells 10,000 Shares - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbV9hcFE2eUNERTNnS2VNYnhzRVQ0b2R5WXFpV0R6QkI2dHJoRVh3aHlaMUJSemhUT0s1c21wTnpkTWRuOGJxSWVrX2dFNnA1WktRcUhMMVZhMnU3dUxadjBTNldSbmpxMVZKOC1OdHBnakxCMWFnZmNYUF9ydHJxUDE3NndjVWpPb3RqSXAybDQxbGNRNEYyemJQOUNSTU1YOHVodFU4bENya…\n來源：Google News:URBN",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbV9hcFE2eUNERTNnS2VNYnhzRVQ0b2R5WXFpV0R6QkI2dHJoRVh3aHlaMUJSemhUT0s1c21wTnpkTWRuOGJxSWVrX2dFNnA1WktRcUhMMVZhMnU3dUxadjBTNldSbmpxMVZKOC1OdHBnakxCMWFnZmNYUF9ydHJxUDE3NndjVWpPb3RqSXAybDQxbGNRNEYyemJQOUNSTU1YOHVodFU4bENyaElzVjd1V0JEVGhFeWJpX2pFVFdFRDlXMWtRN0lqSk1LOVNLdXNVWGtreQ?oc=5",
-      "source": "Google News:URBN",
+      "symbol": "RITM",
+      "short": "RITM — Rithm Capital (NYSE:RITM) Stock: Insider Melle Patrice Le Sells 16,586 Shares - MarketB…",
+      "detail": "RITM\n重點：新聞\n標題：Rithm Capital (NYSE:RITM) Stock: Insider Melle Patrice Le Sells 16,586 Shares - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTl9DYTdOMTZISUF2a3FoQTJfNXVrS1VBbm9VQlRIVjNzNk1jZVc3ZVlIa3Bjc0VCSy1KNkw5VC0yMU1xYzV2aGlldGNwSHZJa1Z4LWFzcE5IUXJwSVpHQWpZSllDTFZ4bmgyRkdKX3E2bEhOWmxQcU82VVNkXzJNekU4T3VPR1dYYjBnQnNRbVNxSV9uTnVUZURELTI4SzNtWEVpOXJfUElOc…\n來源：Google News:RITM",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTl9DYTdOMTZISUF2a3FoQTJfNXVrS1VBbm9VQlRIVjNzNk1jZVc3ZVlIa3Bjc0VCSy1KNkw5VC0yMU1xYzV2aGlldGNwSHZJa1Z4LWFzcE5IUXJwSVpHQWpZSllDTFZ4bmgyRkdKX3E2bEhOWmxQcU82VVNkXzJNekU4T3VPR1dYYjBnQnNRbVNxSV9uTnVUZURELTI4SzNtWEVpOXJfUElOclhackR4WnNCUUlKUHl1TkctalhnMnA5VG5SV2tORURXdzU1STNi?oc=5",
+      "source": "Google News:RITM",
       "kind": "news"
     }
   ]
