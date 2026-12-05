@@ -1,20 +1,11 @@
 {
-  "title": "FS新聞 12-05 08:09",
-  "list_name": "FirstScreen_2026-12-05_080900_comma.txt",
-  "created_at": "2026-12-05T08:09:06.997292+00:00",
+  "title": "FS新聞 12-05 13:59",
+  "list_name": "FirstScreen_2026-12-05_135921_comma.txt",
+  "created_at": "2026-12-05T13:59:28.166941+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "ANET",
-      "short": "ANET — Arista Networks (NYSE:ANET) CEO Jayshree Ullal Sells 300,636 Shares of Stock - MarketBe…",
-      "detail": "ANET\n重點：新聞\n標題：Arista Networks (NYSE:ANET) CEO Jayshree Ullal Sells 300,636 Shares of Stock - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa2dvN3E0clQ0T3dGWU1rU0JwWVBJUDBoRjlWRDVhV0llMmpXbjg3WWt3Ul9odVZfTUwtU2NBODAydkhoaElOZ1dUXzFxc2pGNmhBaVM0LWRYYnFjOVFCSDRXVS1IdUVVTllDRlNTMGRPSDFfVHlyUVYxVEpWdTNEVFBVZUhyRTFoNmlWQ01oZ2hOSlNmX3hHQlJyQmdmaTZxUzE2X3hZMWhmN…\n來源：Google News:ANET",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa2dvN3E0clQ0T3dGWU1rU0JwWVBJUDBoRjlWRDVhV0llMmpXbjg3WWt3Ul9odVZfTUwtU2NBODAydkhoaElOZ1dUXzFxc2pGNmhBaVM0LWRYYnFjOVFCSDRXVS1IdUVVTllDRlNTMGRPSDFfVHlyUVYxVEpWdTNEVFBVZUhyRTFoNmlWQ01oZ2hOSlNmX3hHQlJyQmdmaTZxUzE2X3hZMWhmN0lDZlk5LVFoeXJQdE1WamlGalgxS2xXcWRjNHpobTUzVUUzbkky?oc=5",
-      "source": "Google News:ANET",
-      "kind": "news"
-    },
-    {
-      "n": 2,
       "symbol": "FTNT",
       "short": "FTNT — Fortinet (NASDAQ:FTNT) Stock Rating Cut to \"Hold\" at Wall Street Zen - MarketBeat",
       "detail": "FTNT\n重點：新聞\n標題：Fortinet (NASDAQ:FTNT) Stock Rating Cut to \"Hold\" at Wall Street Zen - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNN21BSjZDQUg4cDBHQjhGSUhVUFc3R3lTMTczVU5BQVZXalBqRjFEX3FOQXpqSkM5MjFGUmZLNDVSdk1VeXhlZWhCMlo3RDUzaWZFMjFucEozZVRLWGJhZk5MQzg4R2RnMWxET25yV0MxWDlwNXpBLXpKZ2VLdm16aDdVS3ZKRVBydTdpU3RRY1ZXQXB4MkhOQzV4a3pNem0yU0d5OE1iLVF5c…\n來源：Google News:FTNT",
@@ -23,16 +14,7 @@
       "kind": "news"
     },
     {
-      "n": 3,
-      "symbol": "GEN",
-      "short": "GEN — Gen Digital (NASDAQ:GEN) Director Sells $7,950,021.20 in Stock - MarketBeat",
-      "detail": "GEN\n重點：新聞\n標題：Gen Digital (NASDAQ:GEN) Director Sells $7,950,021.20 in Stock - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOc2VuX3IzV2lXaW1Cc2hJeVhQbVhBVnZaX1I0eXBaOFI4ZnBRRkliTEV0VVFURGYzcURRUUxuR0dmRFluNllJcjRwNFN6SHJmcU9ZdlRmWHRwd0pLZXMzWTZDQzBoYl8yckhoTF9sdXBqdUM3VGJsRU9qXzU5NVhGTUNiclV5Y1lOcFlISDM0OGdQVTZJVXg1MjcyY2R0Y0hVT2xyWFBoUlZJY…\n來源：Google News:GEN",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc2VuX3IzV2lXaW1Cc2hJeVhQbVhBVnZaX1I0eXBaOFI4ZnBRRkliTEV0VVFURGYzcURRUUxuR0dmRFluNllJcjRwNFN6SHJmcU9ZdlRmWHRwd0pLZXMzWTZDQzBoYl8yckhoTF9sdXBqdUM3VGJsRU9qXzU5NVhGTUNiclV5Y1lOcFlISDM0OGdQVTZJVXg1MjcyY2R0Y0hVT2xyWFBoUlZJYkZnT3NtNkdaQzdvLWFwU2c?oc=5",
-      "source": "Google News:GEN",
-      "kind": "news"
-    },
-    {
-      "n": 4,
+      "n": 2,
       "symbol": "HCA",
       "short": "HCA — Wall Street Zen Upgrades HCA Healthcare (NYSE:HCA) to Buy - MarketBeat",
       "detail": "HCA\n重點：新聞\n標題：Wall Street Zen Upgrades HCA Healthcare (NYSE:HCA) to Buy - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWC1sbUItd01FN3RQNHdnam9CS3Y2SUpVQXBUV3RtMDdxMDMtbXRHX2FXcFZWeVBCRGtNLWVrbmtTQnFGRGt2V3IzZTBqU0ZZMjJTT1kxVWRDREdaRVh2dnlsQ0d3NzdqcnJXRk9JM0w5S0oxSXZmZmtzbk10NklaSnpLVHp6T0tudHJLWkhEVzFoQU13Tjl4ckRLUVF6a1VweUlvMDlsSTJmU…\n來源：Google News:HCA",
@@ -41,16 +23,25 @@
       "kind": "news"
     },
     {
-      "n": 5,
-      "symbol": "LULU",
-      "short": "LULU — 業績／指引：TJX Companies (NYSE: TJX) Posts 9% Earnings Growth While Nike (NYSE: NKE) And Lululemon…",
-      "detail": "LULU\n重點：業績／指引\n標題：TJX Companies (NYSE: TJX) Posts 9% Earnings Growth While Nike (NYSE: NKE) And Lululemon (NASDAQ: LULU) Struggle To Find Bottom - Foreign Policy Journal\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYi1qZFhoMEZQRS1vb3F3dm03Y1F6amltRExJSFZFM3VsdWUyVnlOREJiYUoyVzBzeTJTUkd3SC1mTHVUaEg4LXhSY01NRHozTkdMY3VnZTRTOWNRV1Znei11WXRvenV0bV9oYVc0R216bVB2X1BrV21EQmpHZkFCUXYzaVVDblpNU3VZQkhzdGoyaE1BZUtJQjlFMjk3dUN3cUJpVjlFM3hIb…\n來源：Google News:LULU",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYi1qZFhoMEZQRS1vb3F3dm03Y1F6amltRExJSFZFM3VsdWUyVnlOREJiYUoyVzBzeTJTUkd3SC1mTHVUaEg4LXhSY01NRHozTkdMY3VnZTRTOWNRV1Znei11WXRvenV0bV9oYVc0R216bVB2X1BrV21EQmpHZkFCUXYzaVVDblpNU3VZQkhzdGoyaE1BZUtJQjlFMjk3dUN3cUJpVjlFM3hIbFVCOXVlckV0elcyaFg2TmpiT29ORTBmUS16aDJXR1p1dGx6VXBsWTJ1eTZ0Y0xTd2gxejlab1M5MnlWaDJYM1doVk54UUNBYWI0NWtCWg?oc=5",
-      "source": "Google News:LULU",
+      "n": 3,
+      "symbol": "MDT",
+      "short": "MDT — Medtronic (NYSE:MDT) Cut to \"Hold\" at Wall Street Zen - MarketBeat",
+      "detail": "MDT\n重點：新聞\n標題：Medtronic (NYSE:MDT) Cut to \"Hold\" at Wall Street Zen - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOdTEyUzE0VS1vZXVaTGNqbWtJeWxJeVlfaWZVUDA2SDduYlZ2RUx3THR4c3pXSzdNcVNrM0xRWGMwS1ZiMmhmb2M3czI3NXd6ZUVfNHNfa0FHaXF6YXZ4ZTRWbnVHWWVwZlZOVTlMdEVoWWRqQUVReUN2MlRJRnVEWjM0RXhpZ2ZuMVJmbmVwWXI5RV91dXBjbUszdjhyQ3EtOVp0MXBxcWx1W…\n來源：Google News:MDT",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdTEyUzE0VS1vZXVaTGNqbWtJeWxJeVlfaWZVUDA2SDduYlZ2RUx3THR4c3pXSzdNcVNrM0xRWGMwS1ZiMmhmb2M3czI3NXd6ZUVfNHNfa0FHaXF6YXZ4ZTRWbnVHWWVwZlZOVTlMdEVoWWRqQUVReUN2MlRJRnVEWjM0RXhpZ2ZuMVJmbmVwWXI5RV91dXBjbUszdjhyQ3EtOVp0MXBxcWx1WDFxSE05NA?oc=5",
+      "source": "Google News:MDT",
       "kind": "news"
     },
     {
-      "n": 6,
+      "n": 4,
+      "symbol": "MRK",
+      "short": "MRK — Merck (NYSE:MRK) Strengthens Oncology Pipeline With New FDA Applications - Kalkine Media",
+      "detail": "MRK\n重點：新聞\n標題：Merck (NYSE:MRK) Strengthens Oncology Pipeline With New FDA Applications - Kalkine Media\n摘要：<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOQXNtd1psaUhpclF1dGNUUml2MFRUY1hMbk1TLTZUN3RVcFZjQVYtNEpYU1pzbUxHaU1yYi1sLV9kNnA5QXhmTUp2XzFqYVJ1bkV1Z05TaUotM3c1ekRHZ2lub3B2YnFYa08wX0tfdElTSnhjZXNEMkFlZmEtcFpNYTNIUzY0OFpScENrc3R0NnExb0NnMVlHamFjZkFSUWswdklQTHRjQWJqS…\n來源：Google News:MRK",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQXNtd1psaUhpclF1dGNUUml2MFRUY1hMbk1TLTZUN3RVcFZjQVYtNEpYU1pzbUxHaU1yYi1sLV9kNnA5QXhmTUp2XzFqYVJ1bkV1Z05TaUotM3c1ekRHZ2lub3B2YnFYa08wX0tfdElTSnhjZXNEMkFlZmEtcFpNYTNIUzY0OFpScENrc3R0NnExb0NnMVlHamFjZkFSUWswdklQTHRjQWJqSDZKajBKbFFIQndJUQ?oc=5",
+      "source": "Google News:MRK",
+      "kind": "news"
+    },
+    {
+      "n": 5,
       "symbol": "NESR",
       "short": "NESR — National Energy Services Reunited (NASDAQ:NESR) Stock Rating Lowered by Wall Street Zen…",
       "detail": "NESR\n重點：新聞\n標題：National Energy Services Reunited (NASDAQ:NESR) Stock Rating Lowered by Wall Street Zen - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ3NyZ2xFM2RRZ0wtUzYweklTS05lOTV0OEFvb2FqUTc4TzYtYktXYmlyNl9wbDV1X3lGNkJ1QzFmdmtUeWxsY1ZkUlFtZV83R2FhOHl6M3VXRjhrdnpraXFwRWdzTEdzSDJsNV83cm9ZRVEydldWR25veGU2TmtONDc3S3M0MEM1QWU3U0FGOUdnVHo1S1B3Qzc5a1RDWmZjeWxYd29NMWE3a…\n來源：Google News:NESR",
@@ -59,25 +50,7 @@
       "kind": "news"
     },
     {
-      "n": 7,
-      "symbol": "OKTA",
-      "short": "OKTA — AI相關：Okta (OKTA) Stock Sees Fair Value Lift As Analysts Split On AI Outlook - Yahoo Finance",
-      "detail": "OKTA\n重點：AI相關\n標題：Okta (OKTA) Stock Sees Fair Value Lift As Analysts Split On AI Outlook - Yahoo Finance\n摘要：<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNMUtHQWVpZ1lubzRQRWNaZ1REUU10MzZhclRwVmpnWDVBODNJdWNBVnd2YnVjd29jeU5TcEhzQk8xWWZfVmpXUG9kUVJ1N3RhTTVWQ0lQMWpadnB2ckduR1o1VW1NQjNRRmhmeUQtMHJleVVuQUIzeFA5dkw1clJRZmRaeGtFOWU5Z2M0eEVUbkk2cW1R?oc=5\" target=\"_blank\">Okta (…\n來源：Google News:OKTA",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMUtHQWVpZ1lubzRQRWNaZ1REUU10MzZhclRwVmpnWDVBODNJdWNBVnd2YnVjd29jeU5TcEhzQk8xWWZfVmpXUG9kUVJ1N3RhTTVWQ0lQMWpadnB2ckduR1o1VW1NQjNRRmhmeUQtMHJleVVuQUIzeFA5dkw1clJRZmRaeGtFOWU5Z2M0eEVUbkk2cW1R?oc=5",
-      "source": "Google News:OKTA",
-      "kind": "news"
-    },
-    {
-      "n": 8,
-      "symbol": "ROST",
-      "short": "ROST — Ross Stores (NASDAQ:ROST) Stock Rating Lowered by Wall Street Zen - MarketBeat",
-      "detail": "ROST\n重點：新聞\n標題：Ross Stores (NASDAQ:ROST) Stock Rating Lowered by Wall Street Zen - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX2xMdDJreTFUNV82cGR5bGdVY1F1Y2ZvVEpmbE1DQ2FsMUtEbDhjZm1Gd2NacjMtMWlTbUdaLXZTRjBCb3k4WEp0Y05VSHUxSmNDUmJxSzMwQkdXd2xCNUpPRExObzlOTjNxZ3BDNVBUSDBjQnJGR3FDT2JnMEpWNGxmZVVEcnMwcXZsU3dkMVNGcXcyS0dub2ZwcGZRQ0N3WWROajRZUFRMQ…\n來源：Google News:ROST",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX2xMdDJreTFUNV82cGR5bGdVY1F1Y2ZvVEpmbE1DQ2FsMUtEbDhjZm1Gd2NacjMtMWlTbUdaLXZTRjBCb3k4WEp0Y05VSHUxSmNDUmJxSzMwQkdXd2xCNUpPRExObzlOTjNxZ3BDNVBUSDBjQnJGR3FDT2JnMEpWNGxmZVVEcnMwcXZsU3dkMVNGcXcyS0dub2ZwcGZRQ0N3WWROajRZUFRMQkJqcENwTnUxOG5veWRtNlA2eE1oN2NwVlk?oc=5",
-      "source": "Google News:ROST",
-      "kind": "news"
-    },
-    {
-      "n": 9,
+      "n": 6,
       "symbol": "TGT",
       "short": "TGT — Target (NYSE:TGT) Stock Sale Reported by Rep. Harriet M. Hageman - MarketBeat",
       "detail": "TGT\n重點：新聞\n標題：Target (NYSE:TGT) Stock Sale Reported by Rep. Harriet M. Hageman - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSzU4Y2JKblNGdU1QejlrcGRoZ0NxWTQxM1dUeE9KSk40d3F2dUEyYnpUV0RlV3B1eTFpcVZYdzJOenVPMVc4VkF5MER6VWhVdzdTVHNSOWctMVVCTzJYMHIzQjlGRmJ3NzY0MTdaU2EwYUVoQXNVTXpPTjJXNmxhTDZuUnA1d1I5QXJIMFpYYWttZFFfUWR3RFFrWW9yWXdIbG84UHI5dmR3Z…\n來源：Google News:TGT",
