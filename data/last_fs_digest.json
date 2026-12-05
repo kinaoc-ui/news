@@ -1,115 +1,88 @@
 {
-  "title": "FS新聞 12-04 18:50",
-  "list_name": "FirstScreen_2026-12-04_185048_comma.txt",
-  "created_at": "2026-12-04T18:50:56.304357+00:00",
+  "title": "FS新聞 12-05 08:09",
+  "list_name": "FirstScreen_2026-12-05_080900_comma.txt",
+  "created_at": "2026-12-05T08:09:06.997292+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "AEO",
-      "short": "AEO — 業績／指引：American Eagle Outfitters (AEO) Guides Higher, Is The Stock A Bargain?",
-      "detail": "AEO\n重點：業績／指引\n標題：American Eagle Outfitters (AEO) Guides Higher, Is The Stock A Bargain?\n摘要：American Eagle Outfitters (AEO) moved into focus after its third quarter report on 2 December 2026, as mixed results and fresh guidance for operating income shifted expectations surrounding the apparel retailer. That reaction has come after a rough stretch for American Eagle Out…\n來源：Yahoo Finance:AEO\n其他：Has American Eagle Outfitters (AEO) Fallen Far Enough To Tr…",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/american-eagle-outfitters-aeo-guides-151435071.html?.tsrc=rss",
-      "source": "Yahoo Finance:AEO",
+      "symbol": "ANET",
+      "short": "ANET — Arista Networks (NYSE:ANET) CEO Jayshree Ullal Sells 300,636 Shares of Stock - MarketBe…",
+      "detail": "ANET\n重點：新聞\n標題：Arista Networks (NYSE:ANET) CEO Jayshree Ullal Sells 300,636 Shares of Stock - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa2dvN3E0clQ0T3dGWU1rU0JwWVBJUDBoRjlWRDVhV0llMmpXbjg3WWt3Ul9odVZfTUwtU2NBODAydkhoaElOZ1dUXzFxc2pGNmhBaVM0LWRYYnFjOVFCSDRXVS1IdUVVTllDRlNTMGRPSDFfVHlyUVYxVEpWdTNEVFBVZUhyRTFoNmlWQ01oZ2hOSlNmX3hHQlJyQmdmaTZxUzE2X3hZMWhmN…\n來源：Google News:ANET",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa2dvN3E0clQ0T3dGWU1rU0JwWVBJUDBoRjlWRDVhV0llMmpXbjg3WWt3Ul9odVZfTUwtU2NBODAydkhoaElOZ1dUXzFxc2pGNmhBaVM0LWRYYnFjOVFCSDRXVS1IdUVVTllDRlNTMGRPSDFfVHlyUVYxVEpWdTNEVFBVZUhyRTFoNmlWQ01oZ2hOSlNmX3hHQlJyQmdmaTZxUzE2X3hZMWhmN0lDZlk5LVFoeXJQdE1WamlGalgxS2xXcWRjNHpobTUzVUUzbkky?oc=5",
+      "source": "Google News:ANET",
       "kind": "news"
     },
     {
       "n": 2,
-      "symbol": "MDT",
-      "short": "MDT — Did FDA Approval Just Shift Medtronic (MDT) Stock Investment Narrative? - Simply Wall St",
-      "detail": "MDT\n重點：新聞\n標題：Did FDA Approval Just Shift Medtronic (MDT) Stock Investment Narrative? - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPUmJjOG11djZhVkI3MXJ0VFRnQmtEZlU3cXVqUVBjczQ5MVBmWE9PTXBmMkNRTU1GakJ1ODlrNlFmS3pLN1NIYnJVVDZmSXR6OUdTTGQzSG1NcDZpT2d6SF81VXVNRHlOM3AyYUFtMlFoWU1VcFQtUS1WN0NUaVFWZFFTakFCU3hJSjlWMDFwNjVzaU5Ibzc5REp0QzNNalkyWTRiZTNCUFNGc…\n來源：Google News:MDT\n其他：Can Medtronic's Spyral+ FDA Approval Accelerate Hypertensio…",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUmJjOG11djZhVkI3MXJ0VFRnQmtEZlU3cXVqUVBjczQ5MVBmWE9PTXBmMkNRTU1GakJ1ODlrNlFmS3pLN1NIYnJVVDZmSXR6OUdTTGQzSG1NcDZpT2d6SF81VXVNRHlOM3AyYUFtMlFoWU1VcFQtUS1WN0NUaVFWZFFTakFCU3hJSjlWMDFwNjVzaU5Ibzc5REp0QzNNalkyWTRiZTNCUFNGcG1BOVpBdG5NUVpuVWFMNnhRbEYxc0g5d0VmVW5SdWJTY9IBywFBVV95cUxPUmJjOG11djZhVkI3MXJ0VFRnQmtEZlU3cXVqUVBjczQ5MVBmWE9PTXBmMkNRTU1GakJ1ODlrNlFmS3pLN1NIYnJVVDZmSXR6OUdTTGQzSG1NcDZpT2d6SF81VXVNRHlOM3AyYUFtMlFoWU1VcFQtUS1WN0NUaVFWZFFTakFCU3hJSjlWMDFwNjVzaU5Ibzc5REp0QzNNalkyWTRiZTNCUFNGcG1BOVpBdG5NUVpuVWFMNnhRbEYxc0g5d0VmVW5SdWJTYw?oc=5",
-      "source": "Google News:MDT",
-      "kind": "news"
-    },
-    {
-      "n": 3,
-      "symbol": "THC",
-      "short": "THC — 業績／指引：Is Tenet Healthcare (THC) Stock Priced In After Raised Guidance?",
-      "detail": "THC\n重點：業績／指引\n標題：Is Tenet Healthcare (THC) Stock Priced In After Raised Guidance?\n摘要：Tenet Healthcare has turned into a striking long term winner, with the stock price reflecting a strong three year run and a fresh round of upbeat company updates. The question now is whether that share price, at around US$273.97 as of the last close, is still grounded in what th…\n來源：Yahoo Finance:THC\n其他：Is Tenet Healthcare (THC) Stock Priced In After Raised Guid…",
-      "url": "https://finance.yahoo.com/healthcare/articles/tenet-healthcare-thc-stock-priced-142001195.html?.tsrc=rss",
-      "source": "Yahoo Finance:THC",
-      "kind": "news"
-    },
-    {
-      "n": 4,
-      "symbol": "A",
-      "short": "A — AI相關、併購／交易：Bernstein’s Douglas Harned Says SpaceX Could Double to $268. Today the Stock Is Down 5%…",
-      "detail": "A\n重點：AI相關、併購／交易\n標題：Bernstein’s Douglas Harned Says SpaceX Could Double to $268. Today the Stock Is Down 5%, Back Below Its $135 IPO Price\n摘要：A bullish Wall Street call on orbital data centers collides with an AI selloff, a stock sitting below its IPO price, and a possible Tesla merger with a Christmas deadline. Which force wins for SpaceX shareholders?\n來源：Yahoo Finance:IRDM",
-      "url": "https://247wallst.com/investing/2026/12/04/bernsteins-douglas-harned-says-spacex-could-double-to-268-today-the-stock-is-down-5-back-below-its-135-ipo-price/?.tsrc=rss",
-      "source": "Yahoo Finance:IRDM",
-      "kind": "news"
-    },
-    {
-      "n": 5,
-      "symbol": "COF",
-      "short": "COF — 業績／指引：Capital One (NYSE:COF) Crushes Estimates as Quarterly Profit - Kalkine Media",
-      "detail": "COF\n重點：業績／指引\n標題：Capital One (NYSE:COF) Crushes Estimates as Quarterly Profit - Kalkine Media\n摘要：<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPODlROFdzeVlJajJVZ3hSaV9ZNGFCT3JHOWs3UUNXci1ESnF6aDJmUzM2ZloxMHdfMnVaNi1lTTVoR3JhWWdzU19Xbm14WkNjc0I1WUlZbDFnc2VmcEFEMEE2LUdLR2NUYnJBNi1pQkI5eDNTOVd4NGlxa2s2RWVoNjlDMDBUVDVtTzBub2xqZFh4WDFVM1JHMDA0NEx3SUhzUWktYQ?oc=5\" …\n來源：Google News:COF",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPODlROFdzeVlJajJVZ3hSaV9ZNGFCT3JHOWs3UUNXci1ESnF6aDJmUzM2ZloxMHdfMnVaNi1lTTVoR3JhWWdzU19Xbm14WkNjc0I1WUlZbDFnc2VmcEFEMEE2LUdLR2NUYnJBNi1pQkI5eDNTOVd4NGlxa2s2RWVoNjlDMDBUVDVtTzBub2xqZFh4WDFVM1JHMDA0NEx3SUhzUWktYQ?oc=5",
-      "source": "Google News:COF",
-      "kind": "news"
-    },
-    {
-      "n": 6,
-      "symbol": "COO",
-      "short": "COO — 業績／指引：Cooper (COO) Q4 2026 Earnings Call Transcript",
-      "detail": "COO\n重點：業績／指引\n標題：Cooper (COO) Q4 2026 Earnings Call Transcript\n摘要：CEO search and Hungary plant consolidation shape the fiscal 2027 outlook.\n來源：Yahoo Finance:COO",
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/12/04/cooper-coo-q4-2026-earnings-call-transcript/?.tsrc=rss",
-      "source": "Yahoo Finance:COO",
-      "kind": "news"
-    },
-    {
-      "n": 7,
-      "symbol": "CRM",
-      "short": "CRM — AI相關：Salesforce: The Economics Behind Its One-Cent AI Strategy (NYSE:CRM) - Seeking Alpha",
-      "detail": "CRM\n重點：AI相關\n標題：Salesforce: The Economics Behind Its One-Cent AI Strategy (NYSE:CRM) - Seeking Alpha\n摘要：<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQYTRqWDlYYTBhckhyamFjVTBaUURLZk5XNEJBZVlFZ040QVhmSF8zQ3g5QmJuY2huRk1yVnlBTmhaSG9ZaVhrSFVWUVFSN3hMRGhieE5wbEFvLXhMYjNRemJFQ0Zlbi1YVVY3RVFFN2x6U3hJN3JvSEhVLV9WemQ4eUZTZndJaHdOSnBKcW5TWFlycEZ5UWZyRkR1Si1ta1hP?oc=5\" target…\n來源：Google News:CRM",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYTRqWDlYYTBhckhyamFjVTBaUURLZk5XNEJBZVlFZ040QVhmSF8zQ3g5QmJuY2huRk1yVnlBTmhaSG9ZaVhrSFVWUVFSN3hMRGhieE5wbEFvLXhMYjNRemJFQ0Zlbi1YVVY3RVFFN2x6U3hJN3JvSEhVLV9WemQ4eUZTZndJaHdOSnBKcW5TWFlycEZ5UWZyRkR1Si1ta1hP?oc=5",
-      "source": "Google News:CRM",
-      "kind": "news"
-    },
-    {
-      "n": 8,
       "symbol": "FTNT",
-      "short": "FTNT — Fortinet (NASDAQ:FTNT) Stock Rating Raised to Sector Outperform at Scotiabank - MarketB…",
-      "detail": "FTNT\n重點：新聞\n標題：Fortinet (NASDAQ:FTNT) Stock Rating Raised to Sector Outperform at Scotiabank - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUkpKejRFU29mOGdZa3dwY096ZEFZLVI1aVoteTJubEJ2QWJfRUh4MHk3eVBBSXBWNlNfQV9uZWxFWVY0SXRvZkhWemNOSjBTaDYzbUE4MVN1T0RUMXgxZml1NUR1QlVSWVV2RGVEY1NKTjhhczQ2WUlkek10RDA4Uk9rS0VsM0htRGgwV296enU5ZEIwZy0wNTNLcHRUSW92MkFFaWo4Q2tnU…\n來源：Google News:FTNT",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUkpKejRFU29mOGdZa3dwY096ZEFZLVI1aVoteTJubEJ2QWJfRUh4MHk3eVBBSXBWNlNfQV9uZWxFWVY0SXRvZkhWemNOSjBTaDYzbUE4MVN1T0RUMXgxZml1NUR1QlVSWVV2RGVEY1NKTjhhczQ2WUlkek10RDA4Uk9rS0VsM0htRGgwV296enU5ZEIwZy0wNTNLcHRUSW92MkFFaWo4Q2tnUC0zZU14V18zSWppVElSenBTcWxjN1NXQnNiM3BzcF9sTmZpUkVhLTJr?oc=5",
+      "short": "FTNT — Fortinet (NASDAQ:FTNT) Stock Rating Cut to \"Hold\" at Wall Street Zen - MarketBeat",
+      "detail": "FTNT\n重點：新聞\n標題：Fortinet (NASDAQ:FTNT) Stock Rating Cut to \"Hold\" at Wall Street Zen - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNN21BSjZDQUg4cDBHQjhGSUhVUFc3R3lTMTczVU5BQVZXalBqRjFEX3FOQXpqSkM5MjFGUmZLNDVSdk1VeXhlZWhCMlo3RDUzaWZFMjFucEozZVRLWGJhZk5MQzg4R2RnMWxET25yV0MxWDlwNXpBLXpKZ2VLdm16aDdVS3ZKRVBydTdpU3RRY1ZXQXB4MkhOQzV4a3pNem0yU0d5OE1iLVF5c…\n來源：Google News:FTNT",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN21BSjZDQUg4cDBHQjhGSUhVUFc3R3lTMTczVU5BQVZXalBqRjFEX3FOQXpqSkM5MjFGUmZLNDVSdk1VeXhlZWhCMlo3RDUzaWZFMjFucEozZVRLWGJhZk5MQzg4R2RnMWxET25yV0MxWDlwNXpBLXpKZ2VLdm16aDdVS3ZKRVBydTdpU3RRY1ZXQXB4MkhOQzV4a3pNem0yU0d5OE1iLVF5cFRwVklHUGJDUGctZXA2Y0JJTjgwZGFWeUxk?oc=5",
       "source": "Google News:FTNT",
       "kind": "news"
     },
     {
-      "n": 9,
-      "symbol": "GAP",
-      "short": "GAP — GAP (NYSE:GAP) Downgraded by Zacks Research to \"Strong Sell\" - MarketBeat",
-      "detail": "GAP\n重點：新聞\n標題：GAP (NYSE:GAP) Downgraded by Zacks Research to \"Strong Sell\" - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQM0xHdjkyZWVkOTZZSVFrRjJRdklvVTFZV1REdXBxS1RmUGdJZ1lKa1RMNld3TmhjMmNhcVdMMVQ4UFYwWGF1THU5aktPdmpVVkFjNUM4bFB3eHNwN3dNQU5RbUlJWjZXNUIyelBUTXZ4RGprOGtKSVFkU0hLMFZ5Tkl0ZWR2WEJUdVBuYTFyeGxqd21aeFlhTXEzbkRBNzdfbjdDZmFhbGxyT…\n來源：Google News:GAP",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM0xHdjkyZWVkOTZZSVFrRjJRdklvVTFZV1REdXBxS1RmUGdJZ1lKa1RMNld3TmhjMmNhcVdMMVQ4UFYwWGF1THU5aktPdmpVVkFjNUM4bFB3eHNwN3dNQU5RbUlJWjZXNUIyelBUTXZ4RGprOGtKSVFkU0hLMFZ5Tkl0ZWR2WEJUdVBuYTFyeGxqd21aeFlhTXEzbkRBNzdfbjdDZmFhbGxyTVc0VzdEMGZYM203OFFRenc?oc=5",
-      "source": "Google News:GAP",
+      "n": 3,
+      "symbol": "GEN",
+      "short": "GEN — Gen Digital (NASDAQ:GEN) Director Sells $7,950,021.20 in Stock - MarketBeat",
+      "detail": "GEN\n重點：新聞\n標題：Gen Digital (NASDAQ:GEN) Director Sells $7,950,021.20 in Stock - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOc2VuX3IzV2lXaW1Cc2hJeVhQbVhBVnZaX1I0eXBaOFI4ZnBRRkliTEV0VVFURGYzcURRUUxuR0dmRFluNllJcjRwNFN6SHJmcU9ZdlRmWHRwd0pLZXMzWTZDQzBoYl8yckhoTF9sdXBqdUM3VGJsRU9qXzU5NVhGTUNiclV5Y1lOcFlISDM0OGdQVTZJVXg1MjcyY2R0Y0hVT2xyWFBoUlZJY…\n來源：Google News:GEN",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc2VuX3IzV2lXaW1Cc2hJeVhQbVhBVnZaX1I0eXBaOFI4ZnBRRkliTEV0VVFURGYzcURRUUxuR0dmRFluNllJcjRwNFN6SHJmcU9ZdlRmWHRwd0pLZXMzWTZDQzBoYl8yckhoTF9sdXBqdUM3VGJsRU9qXzU5NVhGTUNiclV5Y1lOcFlISDM0OGdQVTZJVXg1MjcyY2R0Y0hVT2xyWFBoUlZJYkZnT3NtNkdaQzdvLWFwU2c?oc=5",
+      "source": "Google News:GEN",
       "kind": "news"
     },
     {
-      "n": 10,
-      "symbol": "INTU",
-      "short": "INTU — Intuit (NASDAQ:INTU) Shares Up 6.5% - What's Next? - MarketBeat",
-      "detail": "INTU\n重點：新聞\n標題：Intuit (NASDAQ:INTU) Shares Up 6.5% - What's Next? - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPejF6VzRBRjhhdXIyRjQ5QWw1UE9TRjlrN24zVnIyV3JYQ3ZMNWJ0d0tiN2tLd0hvVlRFdDlvUlRwT0IxWkJBdElSWkxiOVF1aFBWaFU3LWFJQVZGdzdRSDRKZ3V0WTRQTzFMMGppWmo3bkMzSE5CcnN2WUc4ZlI1aExxYmZaUlBfY25wdjZVUERTNmNjVEZWYlFlWFpLMXdkdGRSNQ?oc=5\" …\n來源：Google News:INTU",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejF6VzRBRjhhdXIyRjQ5QWw1UE9TRjlrN24zVnIyV3JYQ3ZMNWJ0d0tiN2tLd0hvVlRFdDlvUlRwT0IxWkJBdElSWkxiOVF1aFBWaFU3LWFJQVZGdzdRSDRKZ3V0WTRQTzFMMGppWmo3bkMzSE5CcnN2WUc4ZlI1aExxYmZaUlBfY25wdjZVUERTNmNjVEZWYlFlWFpLMXdkdGRSNQ?oc=5",
-      "source": "Google News:INTU",
+      "n": 4,
+      "symbol": "HCA",
+      "short": "HCA — Wall Street Zen Upgrades HCA Healthcare (NYSE:HCA) to Buy - MarketBeat",
+      "detail": "HCA\n重點：新聞\n標題：Wall Street Zen Upgrades HCA Healthcare (NYSE:HCA) to Buy - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWC1sbUItd01FN3RQNHdnam9CS3Y2SUpVQXBUV3RtMDdxMDMtbXRHX2FXcFZWeVBCRGtNLWVrbmtTQnFGRGt2V3IzZTBqU0ZZMjJTT1kxVWRDREdaRVh2dnlsQ0d3NzdqcnJXRk9JM0w5S0oxSXZmZmtzbk10NklaSnpLVHp6T0tudHJLWkhEVzFoQU13Tjl4ckRLUVF6a1VweUlvMDlsSTJmU…\n來源：Google News:HCA",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWC1sbUItd01FN3RQNHdnam9CS3Y2SUpVQXBUV3RtMDdxMDMtbXRHX2FXcFZWeVBCRGtNLWVrbmtTQnFGRGt2V3IzZTBqU0ZZMjJTT1kxVWRDREdaRVh2dnlsQ0d3NzdqcnJXRk9JM0w5S0oxSXZmZmtzbk10NklaSnpLVHp6T0tudHJLWkhEVzFoQU13Tjl4ckRLUVF6a1VweUlvMDlsSTJmUnVPQl9qLTcxeW11a0px?oc=5",
+      "source": "Google News:HCA",
       "kind": "news"
     },
     {
-      "n": 11,
+      "n": 5,
       "symbol": "LULU",
-      "short": "LULU — 業績／指引：lululemon Q3 Earnings Preview: Can Product Innovation Aid Results?",
-      "detail": "LULU\n重點：業績／指引\n標題：lululemon Q3 Earnings Preview: Can Product Innovation Aid Results?\n摘要：LULU's product innovation, international expansion, strategic brand-building initiatives and operational efficiencies are likely to support Q3 results.\n來源：Yahoo Finance:LULU",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/lululemon-q3-earnings-preview-product-153900276.html?.tsrc=rss",
-      "source": "Yahoo Finance:LULU",
+      "short": "LULU — 業績／指引：TJX Companies (NYSE: TJX) Posts 9% Earnings Growth While Nike (NYSE: NKE) And Lululemon…",
+      "detail": "LULU\n重點：業績／指引\n標題：TJX Companies (NYSE: TJX) Posts 9% Earnings Growth While Nike (NYSE: NKE) And Lululemon (NASDAQ: LULU) Struggle To Find Bottom - Foreign Policy Journal\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYi1qZFhoMEZQRS1vb3F3dm03Y1F6amltRExJSFZFM3VsdWUyVnlOREJiYUoyVzBzeTJTUkd3SC1mTHVUaEg4LXhSY01NRHozTkdMY3VnZTRTOWNRV1Znei11WXRvenV0bV9oYVc0R216bVB2X1BrV21EQmpHZkFCUXYzaVVDblpNU3VZQkhzdGoyaE1BZUtJQjlFMjk3dUN3cUJpVjlFM3hIb…\n來源：Google News:LULU",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYi1qZFhoMEZQRS1vb3F3dm03Y1F6amltRExJSFZFM3VsdWUyVnlOREJiYUoyVzBzeTJTUkd3SC1mTHVUaEg4LXhSY01NRHozTkdMY3VnZTRTOWNRV1Znei11WXRvenV0bV9oYVc0R216bVB2X1BrV21EQmpHZkFCUXYzaVVDblpNU3VZQkhzdGoyaE1BZUtJQjlFMjk3dUN3cUJpVjlFM3hIbFVCOXVlckV0elcyaFg2TmpiT29ORTBmUS16aDJXR1p1dGx6VXBsWTJ1eTZ0Y0xTd2gxejlab1M5MnlWaDJYM1doVk54UUNBYWI0NWtCWg?oc=5",
+      "source": "Google News:LULU",
       "kind": "news"
     },
     {
-      "n": 12,
-      "symbol": "NOG",
-      "short": "NOG — 業績／指引：The Zacks Analyst Blog Highlights Northern Oil and Gas, APA and Magnolia Oil & Gas",
-      "detail": "NOG\n重點：業績／指引\n標題：The Zacks Analyst Blog Highlights Northern Oil and Gas, APA and Magnolia Oil & Gas\n摘要：NOG faces limits from oil hedges despite rising crude prices, but lower 2027 hedge volumes and oil-focused development could unlock greater earnings upside.\n來源：Yahoo Finance:NOG",
-      "url": "https://finance.yahoo.com/energy/articles/zacks-analyst-blog-highlights-northern-134300584.html?.tsrc=rss",
-      "source": "Yahoo Finance:NOG",
+      "n": 6,
+      "symbol": "NESR",
+      "short": "NESR — National Energy Services Reunited (NASDAQ:NESR) Stock Rating Lowered by Wall Street Zen…",
+      "detail": "NESR\n重點：新聞\n標題：National Energy Services Reunited (NASDAQ:NESR) Stock Rating Lowered by Wall Street Zen - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ3NyZ2xFM2RRZ0wtUzYweklTS05lOTV0OEFvb2FqUTc4TzYtYktXYmlyNl9wbDV1X3lGNkJ1QzFmdmtUeWxsY1ZkUlFtZV83R2FhOHl6M3VXRjhrdnpraXFwRWdzTEdzSDJsNV83cm9ZRVEydldWR25veGU2TmtONDc3S3M0MEM1QWU3U0FGOUdnVHo1S1B3Qzc5a1RDWmZjeWxYd29NMWE3a…\n來源：Google News:NESR",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ3NyZ2xFM2RRZ0wtUzYweklTS05lOTV0OEFvb2FqUTc4TzYtYktXYmlyNl9wbDV1X3lGNkJ1QzFmdmtUeWxsY1ZkUlFtZV83R2FhOHl6M3VXRjhrdnpraXFwRWdzTEdzSDJsNV83cm9ZRVEydldWR25veGU2TmtONDc3S3M0MEM1QWU3U0FGOUdnVHo1S1B3Qzc5a1RDWmZjeWxYd29NMWE3alRRZU9vZ1RRNXd2c1hON2Rqai1UUzNZUmw0bl95amtnemFZdFlhdGZ0eUx3QXVZM3BvQlV0dg?oc=5",
+      "source": "Google News:NESR",
+      "kind": "news"
+    },
+    {
+      "n": 7,
+      "symbol": "OKTA",
+      "short": "OKTA — AI相關：Okta (OKTA) Stock Sees Fair Value Lift As Analysts Split On AI Outlook - Yahoo Finance",
+      "detail": "OKTA\n重點：AI相關\n標題：Okta (OKTA) Stock Sees Fair Value Lift As Analysts Split On AI Outlook - Yahoo Finance\n摘要：<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNMUtHQWVpZ1lubzRQRWNaZ1REUU10MzZhclRwVmpnWDVBODNJdWNBVnd2YnVjd29jeU5TcEhzQk8xWWZfVmpXUG9kUVJ1N3RhTTVWQ0lQMWpadnB2ckduR1o1VW1NQjNRRmhmeUQtMHJleVVuQUIzeFA5dkw1clJRZmRaeGtFOWU5Z2M0eEVUbkk2cW1R?oc=5\" target=\"_blank\">Okta (…\n來源：Google News:OKTA",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMUtHQWVpZ1lubzRQRWNaZ1REUU10MzZhclRwVmpnWDVBODNJdWNBVnd2YnVjd29jeU5TcEhzQk8xWWZfVmpXUG9kUVJ1N3RhTTVWQ0lQMWpadnB2ckduR1o1VW1NQjNRRmhmeUQtMHJleVVuQUIzeFA5dkw1clJRZmRaeGtFOWU5Z2M0eEVUbkk2cW1R?oc=5",
+      "source": "Google News:OKTA",
+      "kind": "news"
+    },
+    {
+      "n": 8,
+      "symbol": "ROST",
+      "short": "ROST — Ross Stores (NASDAQ:ROST) Stock Rating Lowered by Wall Street Zen - MarketBeat",
+      "detail": "ROST\n重點：新聞\n標題：Ross Stores (NASDAQ:ROST) Stock Rating Lowered by Wall Street Zen - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX2xMdDJreTFUNV82cGR5bGdVY1F1Y2ZvVEpmbE1DQ2FsMUtEbDhjZm1Gd2NacjMtMWlTbUdaLXZTRjBCb3k4WEp0Y05VSHUxSmNDUmJxSzMwQkdXd2xCNUpPRExObzlOTjNxZ3BDNVBUSDBjQnJGR3FDT2JnMEpWNGxmZVVEcnMwcXZsU3dkMVNGcXcyS0dub2ZwcGZRQ0N3WWROajRZUFRMQ…\n來源：Google News:ROST",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX2xMdDJreTFUNV82cGR5bGdVY1F1Y2ZvVEpmbE1DQ2FsMUtEbDhjZm1Gd2NacjMtMWlTbUdaLXZTRjBCb3k4WEp0Y05VSHUxSmNDUmJxSzMwQkdXd2xCNUpPRExObzlOTjNxZ3BDNVBUSDBjQnJGR3FDT2JnMEpWNGxmZVVEcnMwcXZsU3dkMVNGcXcyS0dub2ZwcGZRQ0N3WWROajRZUFRMQkJqcENwTnUxOG5veWRtNlA2eE1oN2NwVlk?oc=5",
+      "source": "Google News:ROST",
+      "kind": "news"
+    },
+    {
+      "n": 9,
+      "symbol": "TGT",
+      "short": "TGT — Target (NYSE:TGT) Stock Sale Reported by Rep. Harriet M. Hageman - MarketBeat",
+      "detail": "TGT\n重點：新聞\n標題：Target (NYSE:TGT) Stock Sale Reported by Rep. Harriet M. Hageman - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSzU4Y2JKblNGdU1QejlrcGRoZ0NxWTQxM1dUeE9KSk40d3F2dUEyYnpUV0RlV3B1eTFpcVZYdzJOenVPMVc4VkF5MER6VWhVdzdTVHNSOWctMVVCTzJYMHIzQjlGRmJ3NzY0MTdaU2EwYUVoQXNVTXpPTjJXNmxhTDZuUnA1d1I5QXJIMFpYYWttZFFfUWR3RFFrWW9yWXdIbG84UHI5dmR3Z…\n來源：Google News:TGT",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSzU4Y2JKblNGdU1QejlrcGRoZ0NxWTQxM1dUeE9KSk40d3F2dUEyYnpUV0RlV3B1eTFpcVZYdzJOenVPMVc4VkF5MER6VWhVdzdTVHNSOWctMVVCTzJYMHIzQjlGRmJ3NzY0MTdaU2EwYUVoQXNVTXpPTjJXNmxhTDZuUnA1d1I5QXJIMFpYYWttZFFfUWR3RFFrWW9yWXdIbG84UHI5dmR3ZTBWSlBjTjExY1ZXdXl4T1MzSHN6b18?oc=5",
+      "source": "Google News:TGT",
       "kind": "news"
     }
   ]
