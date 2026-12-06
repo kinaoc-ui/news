@@ -1,34 +1,25 @@
 {
-  "title": "FS新聞 12-06 07:54",
-  "list_name": "FirstScreen_2026-12-06_075403_comma.txt",
-  "created_at": "2026-12-06T07:54:10.787702+00:00",
+  "title": "FS新聞 12-06 14:10",
+  "list_name": "FirstScreen_2026-12-06_141012_comma.txt",
+  "created_at": "2026-12-06T14:10:20.872910+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
+      "symbol": "CARG",
+      "short": "CARG — CarGurus, Inc. (NASDAQ:CARG) Stock Rated \"Moderate Buy\" by Wall Street Brokerages - Mar…",
+      "detail": "CARG\n重點：新聞\n標題：CarGurus, Inc. (NASDAQ:CARG) Stock Rated \"Moderate Buy\" by Wall Street Brokerages - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS1BJeXNFajQwOXRpektoQnVxNWhmUV9DWDZuOUlCcHF1VE8xV3E3UG5rQnZaNmYtZ3FmOUVWazVNLW9FQUVHbEVvem9GYUhNMzEzRjFMZFFORkpfakU0VkRMZk5KY2k1WHdxRzNkMDVKSXdoZTVjSlFYb2JjcUlYQWNjZnR1X01CWWlhcDYxa25KNFNrUkdjVjA2clpDc1Q1Yld3SGJ6bG1iN…\n來源：Google News:CARG",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS1BJeXNFajQwOXRpektoQnVxNWhmUV9DWDZuOUlCcHF1VE8xV3E3UG5rQnZaNmYtZ3FmOUVWazVNLW9FQUVHbEVvem9GYUhNMzEzRjFMZFFORkpfakU0VkRMZk5KY2k1WHdxRzNkMDVKSXdoZTVjSlFYb2JjcUlYQWNjZnR1X01CWWlhcDYxa25KNFNrUkdjVjA2clpDc1Q1Yld3SGJ6bG1iNTJuT0tmSGJTN2NBSWhGQnUyWWdrWUNjX0lCS3pySVJJeEZfME12Z2NMbTFn?oc=5",
+      "source": "Google News:CARG",
+      "kind": "news"
+    },
+    {
+      "n": 2,
       "symbol": "HCA",
       "short": "HCA — HCA Healthcare, Inc. (NYSE:HCA) Stock Rated \"Moderate Buy\" by Wall Street Brokerages - …",
       "detail": "HCA\n重點：新聞\n標題：HCA Healthcare, Inc. (NYSE:HCA) Stock Rated \"Moderate Buy\" by Wall Street Brokerages - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLVNXRVA0V0Q3elh4Vm56WmJkWlBzQWpZWHhidWpWTjV2WHdQX3V5TWl2WnZDTW9SN00tbGduMVB0R0NBeGwtRHF5Q2VrY3pRSTVhM0U0UkZCQ3BCdU1yN2JZQXFReGNRV1phelZETGFNaHBOYU1sQ05Ndl9SZzhVeFVxaFdtUEF2VmkwZ2JQN2EwbmUtemF1M1EzLVVlVnBvb3hhZW9QUmNQW…\n來源：Google News:HCA",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLVNXRVA0V0Q3elh4Vm56WmJkWlBzQWpZWHhidWpWTjV2WHdQX3V5TWl2WnZDTW9SN00tbGduMVB0R0NBeGwtRHF5Q2VrY3pRSTVhM0U0UkZCQ3BCdU1yN2JZQXFReGNRV1phelZETGFNaHBOYU1sQ05Ndl9SZzhVeFVxaFdtUEF2VmkwZ2JQN2EwbmUtemF1M1EzLVVlVnBvb3hhZW9QUmNQWVBpbVZQMUZYVWg2eGhWS0xsUTBXTEtuMlYyTjhIU3NxX3NUMUNXb1JScVZXdTVadw?oc=5",
       "source": "Google News:HCA",
-      "kind": "news"
-    },
-    {
-      "n": 2,
-      "symbol": "NVCR",
-      "short": "NVCR — NovoCure CEO Maps Growth Plans as Pancreatic Device Launch Hits Headwinds",
-      "detail": "NVCR\n重點：新聞\n標題：NovoCure CEO Maps Growth Plans as Pancreatic Device Launch Hits Headwinds\n摘要：NovoCure (NASDAQ:NVCR) is looking to expand its cancer treatment business while managing a slowdown in the launch of its pancreatic cancer device and keeping research spending in check, CEO Frank Leonard said at a Piper conference. Leonard said the company’s growth priorities in…\n來源：Yahoo Finance:NVCR",
-      "url": "https://www.marketbeat.com/instant-alerts/event-novocure-ceo-maps-growth-plans-as-pancreatic-device-launch-hits-headwinds-2026-12-05/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "source": "Yahoo Finance:NVCR",
-      "kind": "news"
-    },
-    {
-      "n": 3,
-      "symbol": "TGT",
-      "short": "TGT — 業績／指引：How Investors Are Reacting To Target (TGT) Earnings Beat - Simply Wall St",
-      "detail": "TGT\n重點：業績／指引\n標題：How Investors Are Reacting To Target (TGT) Earnings Beat - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQbzh6aTlxT2c1X0hZSlA3ZFdhTmtveE8tY1R0eFBZaC1Ba29Ic0diLVlVUzJUNEpVdGxLX2RKQ0tBMzBhYnR5UUc0c0FDYkRwX0tFaE9sZDA1T094cENfVVdUTEZQOG1za1dPazhUZUEwMkF0SF9GNEd2dm9KOW84cXZuTnFnVmd3SEhMdlhYRWtzQ0RKOFZWLW9kRnZBZW4tRnY0SDdLVjUxN…\n來源：Google News:TGT",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbzh6aTlxT2c1X0hZSlA3ZFdhTmtveE8tY1R0eFBZaC1Ba29Ic0diLVlVUzJUNEpVdGxLX2RKQ0tBMzBhYnR5UUc0c0FDYkRwX0tFaE9sZDA1T094cENfVVdUTEZQOG1za1dPazhUZUEwMkF0SF9GNEd2dm9KOW84cXZuTnFnVmd3SEhMdlhYRWtzQ0RKOFZWLW9kRnZBZW4tRnY0SDdLVjUxNXFIdTlhdVVKZzZNYXlKbDJtOGk5U25WSnFz0gHKAUFVX3lxTE12QkxSTXJ2YjhBZDhlUU41SnJpQThHMnhSYmpTM3hyR2U4RTAwXzlRcDNMRVktNHRWYjY3czZqMl9IRUxHOUFsSVVodDN1N1NnbC04VWhjSkc3SFpCSVF1MHRfM1dSZGRLZ0NpYzNiX2tXb2VzdHBycElncUt4RUZJazJ6Q1d1b3ZwYkJUV1ozZFpTS1pEQUNUd2NuWHVkMXNFbXczR1Z0YjhhVDFJUU8xN3Y4S29KeUFTemxwWU9rWUpQRUxzeXlDNnc?oc=5",
-      "source": "Google News:TGT",
       "kind": "news"
     }
   ]
