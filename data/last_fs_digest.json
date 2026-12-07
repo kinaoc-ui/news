@@ -1,34 +1,115 @@
 {
-  "title": "FS新聞 12-07 08:40",
-  "list_name": "FirstScreen_2026-12-07_084039_comma.txt",
-  "created_at": "2026-12-07T08:40:46.351328+00:00",
+  "title": "FS新聞 12-07 16:39",
+  "list_name": "FirstScreen_2026-12-07_163907_comma.txt",
+  "created_at": "2026-12-07T16:39:15.764385+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "ALSN",
-      "short": "ALSN — Allison Transmission (NYSE:ALSN) Stock Rating Raised to Buy at Wall Street Zen - Market…",
-      "detail": "ALSN\n重點：新聞\n標題：Allison Transmission (NYSE:ALSN) Stock Rating Raised to Buy at Wall Street Zen - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOckpPMUx3WHVHZ2M5aVV5aGNnNXZHdzV1M3QwaXBaeFNtb19QVHoxdVhLc0lLRjZrcHNJNFEybDNsMzBrbms3ZGlpOEpnRUlXX3hYZkhmS1hOaDJvLTIwU05PYWotRW0zN2VlTFNyNHNQUGg3VlZBOTd5R0lqVHJwMkNma0U5cm44MlB5OUdlTjRoalIxMTU1LW4wa2UxdGlYdk1rZUkxOFNNN…\n來源：Google News:ALSN",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOckpPMUx3WHVHZ2M5aVV5aGNnNXZHdzV1M3QwaXBaeFNtb19QVHoxdVhLc0lLRjZrcHNJNFEybDNsMzBrbms3ZGlpOEpnRUlXX3hYZkhmS1hOaDJvLTIwU05PYWotRW0zN2VlTFNyNHNQUGg3VlZBOTd5R0lqVHJwMkNma0U5cm44MlB5OUdlTjRoalIxMTU1LW4wa2UxdGlYdk1rZUkxOFNNNDFJNUUwNWlQTTFvNzBYMWRaMWx6V0dMMVFGTlZsOEhNVjA0VDZ4QmI2Tg?oc=5",
-      "source": "Google News:ALSN",
+      "symbol": "A",
+      "short": "A — 業績／指引：We Ran A Stock Scan For Earnings Growth And Goldman Sachs Group (NYSE:GS) Passed With E…",
+      "detail": "A\n重點：業績／指引\n標題：We Ran A Stock Scan For Earnings Growth And Goldman Sachs Group (NYSE:GS) Passed With Ease - Moomoo\n摘要：<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQNmdRTVdmQm5oeE1uYTJDRGl3b1lTS3pOWVRPOGw2VkEwd2MzMms5dFJDbVdPd0M3MHNxNzlHcUhEdTJOajhhSmpxR1hOdkNyU2VsZkVodUh0NHRyX3RQbkVyRTl4S2tkV1AwQ1lpbVIwRUJvczNyaE5scHhSUzdYLVRhQUhGZ214MmhFS3NIZmdYNG01TFNLZ3FkNA?oc=5\" target=\"_bla…\n來源：Google News:A",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNmdRTVdmQm5oeE1uYTJDRGl3b1lTS3pOWVRPOGw2VkEwd2MzMms5dFJDbVdPd0M3MHNxNzlHcUhEdTJOajhhSmpxR1hOdkNyU2VsZkVodUh0NHRyX3RQbkVyRTl4S2tkV1AwQ1lpbVIwRUJvczNyaE5scHhSUzdYLVRhQUhGZ214MmhFS3NIZmdYNG01TFNLZ3FkNA?oc=5",
+      "source": "Google News:A",
       "kind": "news"
     },
     {
       "n": 2,
-      "symbol": "MDT",
-      "short": "MDT — Medtronic (MDT) Stock May Be 18% Undervalued As FDA Approval Opens A New Angle - Simply…",
-      "detail": "MDT\n重點：新聞\n標題：Medtronic (MDT) Stock May Be 18% Undervalued As FDA Approval Opens A New Angle - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOT3M4Ym9yZjZ3VFE5RWpyRi1ySmtldkF3aDdQaTNKcmtNdktMSWRwTmhXSHJfcEhsMnFPWTRTbUNjUWplbzI3Yk5RcGhFRTZ4VWdKZzNPMGhaUGZFVWNLejZuTGhlbzdjT1NZSXNxUm9BMGRXM0RQSk9ndlg3NXRlbDdWOWx4YTdDNEVzV0QxdDZUSVhyUmZoU05wMllNVFZFRjFHNGR5Y2NRT…\n來源：Google News:MDT",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT3M4Ym9yZjZ3VFE5RWpyRi1ySmtldkF3aDdQaTNKcmtNdktMSWRwTmhXSHJfcEhsMnFPWTRTbUNjUWplbzI3Yk5RcGhFRTZ4VWdKZzNPMGhaUGZFVWNLejZuTGhlbzdjT1NZSXNxUm9BMGRXM0RQSk9ndlg3NXRlbDdWOWx4YTdDNEVzV0QxdDZUSVhyUmZoU05wMllNVFZFRjFHNGR5Y2NRTnpYbDZodVVBT2RFRGIzNFZvaDcwVzFsMDgtakxwdlJGUdIBywFBVV95cUxOT3M4Ym9yZjZ3VFE5RWpyRi1ySmtldkF3aDdQaTNKcmtNdktMSWRwTmhXSHJfcEhsMnFPWTRTbUNjUWplbzI3Yk5RcGhFRTZ4VWdKZzNPMGhaUGZFVWNLejZuTGhlbzdjT1NZSXNxUm9BMGRXM0RQSk9ndlg3NXRlbDdWOWx4YTdDNEVzV0QxdDZUSVhyUmZoU05wMllNVFZFRjFHNGR5Y2NRTnpYbDZodVVBT2RFRGIzNFZvaDcwVzFsMDgtakxwdlJGUQ?oc=5",
-      "source": "Google News:MDT",
+      "symbol": "ALSN",
+      "short": "ALSN — Allison Transmission (NYSE:ALSN): Industrial Growth in Focus - Kalkine Media",
+      "detail": "ALSN\n重點：新聞\n標題：Allison Transmission (NYSE:ALSN): Industrial Growth in Focus - Kalkine Media\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFc0Y2RxeHN3alBBcXA3aGo0U1UxalVGNHR1YUJsRjIzNzc2V0l2OFpsUG5VZjNZNWV5XzUtYXRzdmdfenRRMURROGtXNE43RWpwamdqbmE3TkU5XzhGTUdRMkJ0SUpieFV1Y2VrcDNUNXNrOGkwQzlJdUJ3QnNKY1RMUmhmaVlhV3h4amFzOUhMUTBRVkNuVkZKOEtlRElPWmc?oc=5\" tar…\n來源：Google News:ALSN",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFc0Y2RxeHN3alBBcXA3aGo0U1UxalVGNHR1YUJsRjIzNzc2V0l2OFpsUG5VZjNZNWV5XzUtYXRzdmdfenRRMURROGtXNE43RWpwamdqbmE3TkU5XzhGTUdRMkJ0SUpieFV1Y2VrcDNUNXNrOGkwQzlJdUJ3QnNKY1RMUmhmaVlhV3h4amFzOUhMUTBRVkNuVkZKOEtlRElPWmc?oc=5",
+      "source": "Google News:ALSN",
       "kind": "news"
     },
     {
       "n": 3,
-      "symbol": "SLB",
-      "short": "SLB — Timor Leste Contract Could Be A Game Changer For SLB Stock (SLB) - Simply Wall St",
-      "detail": "SLB\n重點：新聞\n標題：Timor Leste Contract Could Be A Game Changer For SLB Stock (SLB) - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOFZ6a25RX1Ytaks1Ym02aXlRc0RlQmF5bG5uSm85MWJaTjAxaEJCeGRQOVZFSk93SDg0dFB2X1hxVEsyamZnV0oxZGYyQUs1aE9pQ3FVYVNXd1FkaEs3VzN3ZlNpZmFOTExfTjQzUjM4dldVNS0xSTJhV3BvX3g2YUc5bEgxLXZIRmFLTm12SkczRk1SdmNQUVRkN3Rmbk5uZDQ1WVZfTTFrZ…\n來源：Google News:SLB",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOFZ6a25RX1Ytaks1Ym02aXlRc0RlQmF5bG5uSm85MWJaTjAxaEJCeGRQOVZFSk93SDg0dFB2X1hxVEsyamZnV0oxZGYyQUs1aE9pQ3FVYVNXd1FkaEs3VzN3ZlNpZmFOTExfTjQzUjM4dldVNS0xSTJhV3BvX3g2YUc5bEgxLXZIRmFLTm12SkczRk1SdmNQUVRkN3Rmbk5uZDQ1WVZfTTFrZHdTS21TN0gzR3pMZG9D0gG-AUFVX3lxTE1aR2NCNzBCVDUxLTVzWVN4bzBfbk9vcEN1NW9GYzNXWU9rMFI5WE9zY1JSUlVBV3VLX2I0VTFEU09MemtZb1c4RnhjSTJqall4LXFKdW5BZk5JUlFWSXBXU2laNUVPMGliUDd3SDM4bERIaTBVNm1SenotRzVINDZ5SUkyNGQ5Q3RnVUp5NnJ2elJNVHQ2M09INUF4VnZtYUJCRWNwcHhFcUI0MWJ3R2J2WkMtU2U3SmRJTkU1bUE?oc=5",
-      "source": "Google News:SLB",
+      "symbol": "BNY",
+      "short": "BNY — 業績／指引：BNY (NYSE:BNY) Reports Strong Earnings Growth as Custody Assets Expand - Kalkine Media",
+      "detail": "BNY\n重點：業績／指引\n標題：BNY (NYSE:BNY) Reports Strong Earnings Growth as Custody Assets Expand - Kalkine Media\n摘要：<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQTmE0Q0dmZHhuQTlPQnU0aGxzb3h5SWN1N0ZPSXVuR1dtd0pIMjlCWkwycmtVOXlZMTF0YzJ4NWJLeFNqSC1MalprZG1CN0NCdmNZa1R4cnFLVkR0VjZjQXVnX2tXYUlCVjhublRXb0pRVWJmOE5jdXhXM2RzNjJUMUhQa2cyRHh4R3dJbkFfVVdJNnY3VWItOEVvQVFESDllNkVIU3FQRFZOd…\n來源：Google News:BNY",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTmE0Q0dmZHhuQTlPQnU0aGxzb3h5SWN1N0ZPSXVuR1dtd0pIMjlCWkwycmtVOXlZMTF0YzJ4NWJLeFNqSC1MalprZG1CN0NCdmNZa1R4cnFLVkR0VjZjQXVnX2tXYUlCVjhublRXb0pRVWJmOE5jdXhXM2RzNjJUMUhQa2cyRHh4R3dJbkFfVVdJNnY3VWItOEVvQVFESDllNkVIU3FQRFZOdWNvTndaT0Jn?oc=5",
+      "source": "Google News:BNY",
+      "kind": "news"
+    },
+    {
+      "n": 4,
+      "symbol": "COO",
+      "short": "COO — 業績／指引：Unlocking The Cooper Companies (COO) International Revenues: Trends, Surprises, and Pro…",
+      "detail": "COO\n重點：業績／指引\n標題：Unlocking The Cooper Companies (COO) International Revenues: Trends, Surprises, and Prospects\n摘要：Review The Cooper Companies' (COO) international revenue performance and how it affects the predictions of financial analysts on Wall Street and the future prospects for the stock.\n來源：Yahoo Finance:COO",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/unlocking-cooper-companies-coo-international-131504303.html?.tsrc=rss",
+      "source": "Yahoo Finance:COO",
+      "kind": "news"
+    },
+    {
+      "n": 5,
+      "symbol": "CRM",
+      "short": "CRM — 業績／指引：Down 15.6% in 4 Weeks, Here's Why You Should You Buy the Dip in Salesforce (CRM)",
+      "detail": "CRM\n重點：業績／指引\n標題：Down 15.6% in 4 Weeks, Here's Why You Should You Buy the Dip in Salesforce (CRM)\n摘要：Salesforce (CRM) has become technically an oversold stock now, which implies exhaustion of the heavy selling pressure on it. This, combined with strong agreement among Wall Street analysts in revising earnings estimates higher, indicates a potential trend reversal for the stock …\n來源：Yahoo Finance:CRM",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/down-15-6-4-weeks-133502160.html?.tsrc=rss",
+      "source": "Yahoo Finance:CRM",
+      "kind": "news"
+    },
+    {
+      "n": 6,
+      "symbol": "FUTU",
+      "short": "FUTU — 宏觀：Futu Stock And Two Brokerages Gaining From Longer US Trading Hours",
+      "detail": "FUTU\n重點：宏觀\n標題：Futu Stock And Two Brokerages Gaining From Longer US Trading Hours\n摘要：Extended-hours trading is creeping closer to a 24 hour market, just as Nvidia headlines, export control questions and another expected Fed rate hike keep investors on edge. That mix can create sharp after hours moves and pockets of opportunity that regular session traders might …\n來源：Yahoo Finance:FUTU",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/futu-stock-two-brokerages-gaining-120937123.html?.tsrc=rss",
+      "source": "Yahoo Finance:FUTU",
+      "kind": "news"
+    },
+    {
+      "n": 7,
+      "symbol": "HP",
+      "short": "HP — 業績／指引：Does Helmerich & Payne (HP) Have the Potential to Rally 26.09% as Wall Street Analysts …",
+      "detail": "HP\n重點：業績／指引\n標題：Does Helmerich & Payne (HP) Have the Potential to Rally 26.09% as Wall Street Analysts Expect?\n摘要：The mean of analysts' price targets for Helmerich & Payne (HP) points to a 26.1% upside in the stock. While this highly sought-after metric has not proven reasonably effective, strong agreement among analysts in raising earnings estimates does indicate an upside in the stock.\n來源：Yahoo Finance:HP",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/does-helmerich-payne-hp-potential-135502730.html?.tsrc=rss",
+      "source": "Yahoo Finance:HP",
+      "kind": "news"
+    },
+    {
+      "n": 8,
+      "symbol": "KSS",
+      "short": "KSS — Kohl's (NYSE:KSS) Announces USD 0.125 Dividend, Going Ex on December 9, Following Third…",
+      "detail": "KSS\n重點：新聞\n標題：Kohl's (NYSE:KSS) Announces USD 0.125 Dividend, Going Ex on December 9, Following Third Quarter Sales Recovery - Kalkine\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxORlhZellqM0hudHM0eGFkTmZ1czBwdHdac0Jja2pSeXhZZDhJQklVOFF3S2djREJoMTcxc0hzNWtiaW41X05XVUNDTl9aMnFXWkVpTWFEYWd5Z2laRktCSzlfZVhfSzRqb1hrYlJreFBBbVI5S1hYNE5ZaTBYNkpiYWtzOHJETEhjdGRLV2FSS0R2ZlppZjFna01EclBGV1VOamthTWhYRGNlS…\n來源：Google News:KSS",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORlhZellqM0hudHM0eGFkTmZ1czBwdHdac0Jja2pSeXhZZDhJQklVOFF3S2djREJoMTcxc0hzNWtiaW41X05XVUNDTl9aMnFXWkVpTWFEYWd5Z2laRktCSzlfZVhfSzRqb1hrYlJreFBBbVI5S1hYNE5ZaTBYNkpiYWtzOHJETEhjdGRLV2FSS0R2ZlppZjFna01EclBGV1VOamthTWhYRGNlSHd0VnE4dS00VTVHd2RuNU1oODVvZUZ6NVA5MllUZUJwSGpVOU85RGlycFAwRHlHYnZJOVRBRA?oc=5",
+      "source": "Google News:KSS",
+      "kind": "news"
+    },
+    {
+      "n": 9,
+      "symbol": "LULU",
+      "short": "LULU — 業績／指引：Lululemon Q3 Earnings Preview: Here’s What Options Traders and Analysts Expect from LUL…",
+      "detail": "LULU\n重點：業績／指引\n標題：Lululemon Q3 Earnings Preview: Here’s What Options Traders and Analysts Expect from LULU Stock - TipRanks\n摘要：<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOQnRRbmZTNXJsNHh4SVp2V3hyV2F4TnN1Qzc4OGVWelllbGhiekoxRmc2MzYtWm14dzBYMXV0VDhjS1FkNWY4bVlSUkJUSW1NQWlhV2lod2tpUkdPUFlvNUc5Z3o5NF9oSkZjQUJDZ2F1d0luNmlrVGV1STJLRHBNSnBNWEhyMDdRcWUwZ3lSOHEyM2laUi0taFJScmpwZlZJN0RCVUl3NHVfR…\n來源：Google News:LULU",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQnRRbmZTNXJsNHh4SVp2V3hyV2F4TnN1Qzc4OGVWelllbGhiekoxRmc2MzYtWm14dzBYMXV0VDhjS1FkNWY4bVlSUkJUSW1NQWlhV2lod2tpUkdPUFlvNUc5Z3o5NF9oSkZjQUJDZ2F1d0luNmlrVGV1STJLRHBNSnBNWEhyMDdRcWUwZ3lSOHEyM2laUi0taFJScmpwZlZJN0RCVUl3NHVfRWZ1V2Jwd2FMWldNZDN2Tk9XOXJNYw?oc=5",
+      "source": "Google News:LULU",
+      "kind": "news"
+    },
+    {
+      "n": 10,
+      "symbol": "NTNX",
+      "short": "NTNX — 業績／指引：Nutanix (NASDAQ:NTNX) Raises Its Cash Flow Outlook as Profit More Than Doubles - Kalkin…",
+      "detail": "NTNX\n重點：業績／指引\n標題：Nutanix (NASDAQ:NTNX) Raises Its Cash Flow Outlook as Profit More Than Doubles - Kalkine Media\n摘要：<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNRnFmbXNucFFxa0QtSjlxWHVWNHg1Rk5FcUZWa1ZKMTBvdldGTmdfRWZiMlp5WkhzV25CczFTNDRPN0ttN0pfZms3WXpENWNOY1NKY2wwbWl4MEdER3h2YjNOWjFfY2k4ekM4M3BkaVM0MXFOS3lJS3l5dlRTVUR2bllVbW5faUJWY3hfVVhNeFZVZ3FkMG9KWUtSVER0T2g5VllGVVlfUG1Ib…\n來源：Google News:NTNX",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRnFmbXNucFFxa0QtSjlxWHVWNHg1Rk5FcUZWa1ZKMTBvdldGTmdfRWZiMlp5WkhzV25CczFTNDRPN0ttN0pfZms3WXpENWNOY1NKY2wwbWl4MEdER3h2YjNOWjFfY2k4ekM4M3BkaVM0MXFOS3lJS3l5dlRTVUR2bllVbW5faUJWY3hfVVhNeFZVZ3FkMG9KWUtSVER0T2g5VllGVVlfUG1IbUJLQTFWeURYYnA5Tm9pZjFhYlNB?oc=5",
+      "source": "Google News:NTNX",
+      "kind": "news"
+    },
+    {
+      "n": 11,
+      "symbol": "OBDC",
+      "short": "OBDC — 業績／指引：Should Value Investors Buy Blue Owl Capital Corporation (OBDC) Stock?",
+      "detail": "OBDC\n重點：業績／指引\n標題：Should Value Investors Buy Blue Owl Capital Corporation (OBDC) Stock?\n摘要：Here at Zacks, our focus is on the proven Zacks Rank system, which emphasizes earnings estimates and estimate revisions to find great stocks. Nevertheless, we are always paying attention to the latest value, growth, and momentum trends to underscore strong picks.\n來源：Yahoo Finance:OBDC",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/value-investors-buy-blue-owl-134003984.html?.tsrc=rss",
+      "source": "Yahoo Finance:OBDC",
+      "kind": "news"
+    },
+    {
+      "n": 12,
+      "symbol": "OXY",
+      "short": "OXY — Does Faster Debt Paydown Give the Occidental Petroleum (NYSE:OXY) USD 0.28 Dividend Mor…",
+      "detail": "OXY\n重點：新聞\n標題：Does Faster Debt Paydown Give the Occidental Petroleum (NYSE:OXY) USD 0.28 Dividend More Breathing Space? - Kalkine\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX0hXVFB4T1R3d3FGWjhQQWJpNmVlcG9ILWdkc2tFUEktLU96YW1iaHhFRTNybURaNUlrcXlBWGFONVg0Wkx0T1preENEU0JoR3ZGQzMwVHlmYWpFd2l6MWI1cHNVSTdIanU5R1RVbVBIcUlmM0JsM1Qxbk1kbDE0bkttaVc0bnJUZkZCZEZZb0xBaXlPdmNOTE01VDJKdTBZY21DVEpnbmMyb…\n來源：Google News:OXY",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX0hXVFB4T1R3d3FGWjhQQWJpNmVlcG9ILWdkc2tFUEktLU96YW1iaHhFRTNybURaNUlrcXlBWGFONVg0Wkx0T1preENEU0JoR3ZGQzMwVHlmYWpFd2l6MWI1cHNVSTdIanU5R1RVbVBIcUlmM0JsM1Qxbk1kbDE0bkttaVc0bnJUZkZCZEZZb0xBaXlPdmNOTE01VDJKdTBZY21DVEpnbmMybVJNNU52UWFpNkxHTkVHdjlfNWRBQXhfZXJDNjRoUmR2RC1BdG9ZbG16WFZQOFczSWdB?oc=5",
+      "source": "Google News:OXY",
       "kind": "news"
     }
   ]
