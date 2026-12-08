@@ -1,52 +1,115 @@
 {
-  "title": "FS新聞 12-08 11:03",
-  "list_name": "FirstScreen_2026-12-08_110333_comma.txt",
-  "created_at": "2026-12-08T11:03:40.491293+00:00",
+  "title": "FS新聞 12-08 16:12",
+  "list_name": "FirstScreen_2026-12-08_161203_comma.txt",
+  "created_at": "2026-12-08T16:12:13.023843+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "LULU",
-      "short": "LULU — 業績／指引：Lululemon Last-Minute Q3 Earnings Alert: Options Traders Expect a Large Move in LULU St…",
-      "detail": "LULU\n重點：業績／指引\n標題：Lululemon Last-Minute Q3 Earnings Alert: Options Traders Expect a Large Move in LULU Stock - TipRanks\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMnpUc3BXZHMtRGJRY3VCQVRwMnNmYXJkUldjOHcxc2kwTjg4ZGtEN3dNUk5VVk51TXdIRHZYNGJlQjU1WGxBU1d4R2JOd0d6SEVhSEloWm9BMWV1dHp1bmJudmFzRmY5c1dEX183YUVaOG1iclVneS1Md3NiSUtqNk4tUl9WN1JuZ29aODZBNmFjSVB0c0NxbktSQ3dOd3o2c2dfT2JRTWpUO…\n來源：Google News:LULU\n其他：Michael Burry Questions Lululemon’s Long-Term Prospects As …; Lululemon Athletica (LULU) Faces Founder Pressure As Underv…",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMnpUc3BXZHMtRGJRY3VCQVRwMnNmYXJkUldjOHcxc2kwTjg4ZGtEN3dNUk5VVk51TXdIRHZYNGJlQjU1WGxBU1d4R2JOd0d6SEVhSEloWm9BMWV1dHp1bmJudmFzRmY5c1dEX183YUVaOG1iclVneS1Md3NiSUtqNk4tUl9WN1JuZ29aODZBNmFjSVB0c0NxbktSQ3dOd3o2c2dfT2JRTWpUOXJaLU5lZEo4bG5WbGdCUHRJ?oc=5",
-      "source": "Google News:LULU",
+      "symbol": "ALSN",
+      "short": "ALSN — Is Allison Transmission Holdings (ALSN) Stock Outpacing Its Auto-Tires-Trucks Peers Thi…",
+      "detail": "ALSN\n重點：新聞\n標題：Is Allison Transmission Holdings (ALSN) Stock Outpacing Its Auto-Tires-Trucks Peers This Year?\n摘要：Here is how Allison Transmission (ALSN) and Hyliion Holdings Corp. (HYLN) have performed compared to their sector so far this year.\n來源：Yahoo Finance:ALSN\n其他：Is Allison Transmission Holdings (ALSN) Stock Outpacing Its…; Allison Transmission (NYSE:ALSN) Combines High Growth Momen…",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/allison-transmission-holdings-alsn-stock-134002171.html?.tsrc=rss",
+      "source": "Yahoo Finance:ALSN",
       "kind": "news"
     },
     {
       "n": 2,
-      "symbol": "LQDA",
-      "short": "LQDA — 業績／指引：Liquidia (LQDA) Stock Looks Reasonably Priced Based On Current Sales",
-      "detail": "LQDA\n重點：業績／指引\n標題：Liquidia (LQDA) Stock Looks Reasonably Priced Based On Current Sales\n摘要：Liquidia has logged a striking run in recent years, which puts a spotlight on whether the current share price is still grounded in what the business actually generates in sales. With that kind of share price story in the background, the key issue is how much revenue investors ar…\n來源：Yahoo Finance:LQDA",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/liquidia-lqda-stock-looks-reasonably-032320409.html?.tsrc=rss",
-      "source": "Yahoo Finance:LQDA",
+      "symbol": "SLB",
+      "short": "SLB — SLB Secures Three-Year Well Construction Contracts for Chevron Joint Ventures in Venezu…",
+      "detail": "SLB\n重點：新聞\n標題：SLB Secures Three-Year Well Construction Contracts for Chevron Joint Ventures in Venezuela\n摘要：SLB (NYSE:SLB) has secured new and extended well construction contracts to support drilling operations across three Venezuelan assets operated by joint ventures involving Chevron (NYSE:CVX). The contract awards cover the planned resumption of drilling activity at one asset and t…\n來源：Yahoo Finance:SLB\n其他：SLB Awarded Contracts to Support Chevron Joint Ventures’ Dr…; SLB Awarded Contracts to Support Chevron Joint Ventures’ Dr…",
+      "url": "https://investorshub.advfn.com/market-news/article/41429/slb-secures-three-year-well-construction-contracts-for-chevron-joint-ventures-in-venezuela?.tsrc=rss",
+      "source": "Yahoo Finance:SLB",
       "kind": "news"
     },
     {
       "n": 3,
-      "symbol": "MRK",
-      "short": "MRK — Merck (MRK) Could Be 10% Below Fair Value Following FDA mRNA Review - Simply Wall St",
-      "detail": "MRK\n重點：新聞\n標題：Merck (MRK) Could Be 10% Below Fair Value Following FDA mRNA Review - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYS0xUWREb2haeU1faWFOLWZjSG9PMzFudXZtMDVRZHU0RjRSV0RSVUkwck5yZl9Wc0JOU015Ulh2X1l1OWVQTGRXdXZucEw3a3BqQUpoZmNjcWlRUkZuSDFxek9JQU1KdTNyUEtxWmk2MGdYUlE0eFVqaGREVkczalRsam1VWlBudWZESW9QcWlwdjFNNV9pOUxtX2dtVkdtcGVSLVQ3S1l4R…\n來源：Google News:MRK",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYS0xUWREb2haeU1faWFOLWZjSG9PMzFudXZtMDVRZHU0RjRSV0RSVUkwck5yZl9Wc0JOU015Ulh2X1l1OWVQTGRXdXZucEw3a3BqQUpoZmNjcWlRUkZuSDFxek9JQU1KdTNyUEtxWmk2MGdYUlE0eFVqaGREVkczalRsam1VWlBudWZESW9QcWlwdjFNNV9pOUxtX2dtVkdtcGVSLVQ3S1l4Ry13THRVUFA1YnNZUXByQ3lsRk8wbjd3X0tXbzg2MGVoR2NPbE1uQ1HSAdcBQVVfeXFMT0djaFBHcUJIYS1nbWNhS3AyRENkUUpHR2JIRWZxQURHc1NzMm52RU0yanJCdDVYNWQ5UU02cmpfbGxCaEwzUDU1aHZRSWtYVTl1blV3WTVPUlhlTDNZMGxna0h6dG11U3l1UEh0cW13UWF0TjZzbDlNdF9wVFJsYldoOFZoUm1URTBBVDloYlU1WTQtTkJTMnRNSTlDdi0tWWNfQ1ZDRnF5Q250UlRxeHhnR2RsVFR5WU1TREhYNk5XcERlclgyWV9uUEdJdmNjazBJSUI3aFU?oc=5",
-      "source": "Google News:MRK",
+      "symbol": "INTU",
+      "short": "INTU — AI相關：Intuit Expands Anthropic Partnership With Launch of QuickBooks and Accounting Plugins f…",
+      "detail": "INTU\n重點：AI相關\n標題：Intuit Expands Anthropic Partnership With Launch of QuickBooks and Accounting Plugins for Claude AI\n摘要：Intuit (NASDAQ:INTU) and Anthropic (NASDAQ:ANT) have expanded their partnership to integrate QuickBooks and Intuit Accountant Suite into Anthropic’s Claude artificial intelligence platform, enabling businesses and accounting professionals to access financial management tools dir…\n來源：Yahoo Finance:INTU\n其他：Intuit and Anthropic Announce QuickBooks in Claude: Frontie…",
+      "url": "https://investorshub.advfn.com/market-news/article/41425/intuit-expands-anthropic-partnership-with-launch-of-quickbooks-and-accounting-plugins-for-claude-ai?.tsrc=rss",
+      "source": "Yahoo Finance:INTU",
       "kind": "news"
     },
     {
       "n": 4,
-      "symbol": "PYPL",
-      "short": "PYPL — 業績／指引：PayPal Holdings (PYPL) Reaffirms 2027 EPS Growth Path, Is The Stock 15% Undervalued?",
-      "detail": "PYPL\n重點：業績／指引\n標題：PayPal Holdings (PYPL) Reaffirms 2027 EPS Growth Path, Is The Stock 15% Undervalued?\n摘要：PayPal Holdings (PYPL) has drawn fresh attention after management outlined plans to keep adjusted earnings per share growth in 2027 roughly in line with 2026, even as spending and reinvestment increase. Recent trading has been choppy for PayPal Holdings, with a 7 day share price…\n來源：Yahoo Finance:PYPL",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/paypal-holdings-pypl-reaffirms-2027-090802889.html?.tsrc=rss",
-      "source": "Yahoo Finance:PYPL",
+      "symbol": "TTE",
+      "short": "TTE — TotalEnergies (ENXTPA:TTE) Secures 15 Year Papua LNG Supply Deal",
+      "detail": "TTE\n重點：新聞\n標題：TotalEnergies (ENXTPA:TTE) Secures 15 Year Papua LNG Supply Deal\n摘要：TotalEnergies (ENXTPA:TTE) and partners agreed a 15-year LNG supply contract with Marubeni tied to the Papua LNG Project. The agreement secures Marubeni as a long-term Asian offtaker, covering a significant share of Papua LNG output for the period. Management flagged this LNG de…\n來源：Yahoo Finance:TTE\n其他：Totalenergies Secures 900K Tons of Annual LNG Sales to Japan",
+      "url": "https://finance.yahoo.com/energy/articles/totalenergies-enxtpa-tte-secures-15-121533196.html?.tsrc=rss",
+      "source": "Yahoo Finance:TTE",
       "kind": "news"
     },
     {
       "n": 5,
-      "symbol": "STRC",
-      "short": "STRC — Strategy’s new money is going to STRC buybacks, not bitcoin",
-      "detail": "STRC\n重點：新聞\n標題：Strategy’s new money is going to STRC buybacks, not bitcoin\n摘要：Strategy raised $319.7 million selling its own stock last week and put $292.7 million of it into buying back its STRC preferred shares, spending just $24.1 million on bitcoin. The company said in a press release on Monday that it bought 500 BTC for $24.1 million between November…\n來源：Yahoo Finance:STRC",
-      "url": "https://99bitcoins.com/news/strategy-strc-buyback-500-btc/?.tsrc=rss",
-      "source": "Yahoo Finance:STRC",
+      "symbol": "ANET",
+      "short": "ANET — AI相關：AMAT, ANET, EQIX Stocks Make TD Cowen’s 2027 Best Ideas List On AI Infrastructure Bets",
+      "detail": "ANET\n重點：AI相關\n標題：AMAT, ANET, EQIX Stocks Make TD Cowen’s 2027 Best Ideas List On AI Infrastructure Bets\n摘要：TD Cowen maintained its ‘Buy’ rating and $500 price target on Applied Materials, citing its exposure to semiconductor equipment demand and an attractive valuation.\n來源：Yahoo Finance:ANET",
+      "url": "https://stocktwits.com/news-articles/markets/equity/amat-anet-eqix-stocks-make-td-cowen-2027-best-ideas-list-on-ai-infrastructure-bets/cN50MvTR9Hk?.tsrc=rss",
+      "source": "Yahoo Finance:ANET",
+      "kind": "news"
+    },
+    {
+      "n": 6,
+      "symbol": "BHP",
+      "short": "BHP — BHP awards engineering contract to Worley for Australian assets",
+      "detail": "BHP\n重點：新聞\n標題：BHP awards engineering contract to Worley for Australian assets\n摘要：The regional agreement extends Worley’s work with BHP beyond Western Australian Iron Ore to Copper South Australia.\n來源：Yahoo Finance:BHP",
+      "url": "https://www.mining-technology.com/news/bhp-engineering-contract-worley-australian-assets/?.tsrc=rss",
+      "source": "Yahoo Finance:BHP",
+      "kind": "news"
+    },
+    {
+      "n": 7,
+      "symbol": "BKNG",
+      "short": "BKNG — AI相關、業績／指引：Booking Targets 15% EPS Growth as AI and Buybacks Fuel Long-Term Plan",
+      "detail": "BKNG\n重點：AI相關、業績／指引\n標題：Booking Targets 15% EPS Growth as AI and Buybacks Fuel Long-Term Plan\n摘要：Booking (NASDAQ:BKNG) expects to grow gross bookings and revenue by at least 8% annually and earnings per share by at least 15%, Chief Financial Officer Ewout Steenbergen said, outlining a long-term framework supported by travel demand, expansion beyond accommodations and share …\n來源：Yahoo Finance:BKNG",
+      "url": "https://www.marketbeat.com/instant-alerts/event-booking-targets-15-eps-growth-as-ai-and-buybacks-fuel-long-term-plan-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "source": "Yahoo Finance:BKNG",
+      "kind": "news"
+    },
+    {
+      "n": 8,
+      "symbol": "BXSL",
+      "short": "BXSL — Blackstone Secured Lending Fund: A Painful Dividend Cut (NYSE:BXSL) - Seeking Alpha",
+      "detail": "BXSL\n重點：新聞\n標題：Blackstone Secured Lending Fund: A Painful Dividend Cut (NYSE:BXSL) - Seeking Alpha\n摘要：<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPV1o1VTZZUzItbjRBXzk2blNNakZDb1hfMlQzLVdVdDhWc04zRXRHcmZTVVFuTEotM1RJVVpqQXF1U0g1T1NkcnE0MXFzWXNTbU5MaU9FaktMY1pGdUkyZjU2VFg3ckRaMUdHb3JJcUNneWJrZTNaUC1oMWpreDEzM0Z4VnFDY0UwcktGclZITW9xZmJVT1JZRmFfRQ?oc=5\" target=\"_bla…\n來源：Google News:BXSL",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV1o1VTZZUzItbjRBXzk2blNNakZDb1hfMlQzLVdVdDhWc04zRXRHcmZTVVFuTEotM1RJVVpqQXF1U0g1T1NkcnE0MXFzWXNTbU5MaU9FaktMY1pGdUkyZjU2VFg3ckRaMUdHb3JJcUNneWJrZTNaUC1oMWpreDEzM0Z4VnFDY0UwcktGclZITW9xZmJVT1JZRmFfRQ?oc=5",
+      "source": "Google News:BXSL",
+      "kind": "news"
+    },
+    {
+      "n": 9,
+      "symbol": "CRM",
+      "short": "CRM — AI相關：Salesforce's Margins Expand in Q3: Can AI Lift Profitability Further?",
+      "detail": "CRM\n重點：AI相關\n標題：Salesforce's Margins Expand in Q3: Can AI Lift Profitability Further?\n摘要：CRM's Q3 margin expansion and accelerating AI adoption signal growth potential, but rising investments are likely to challenge profitability gains.\n來源：Yahoo Finance:CRM",
+      "url": "https://finance.yahoo.com/technology/ai/articles/salesforces-margins-expand-q3-ai-135700204.html?.tsrc=rss",
+      "source": "Yahoo Finance:CRM",
+      "kind": "news"
+    },
+    {
+      "n": 10,
+      "symbol": "DGX",
+      "short": "DGX — Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagno…",
+      "detail": "DGX\n重點：新聞\n標題：Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B\n摘要：Quest Diagnostics (NYSE: DGX), a leading provider of diagnostic information services, today announced the nationwide availability of the FDA-authorized Elecsys® HBsAg II quant II RxDx immunoassay from Roche. Quest is one of the first national labs to make the test available afte…\n來源：Yahoo Finance:DGX",
+      "url": "https://finance.yahoo.com/healthcare/articles/quest-diagnostics-launches-fda-authorized-125700865.html?.tsrc=rss",
+      "source": "Yahoo Finance:DGX",
+      "kind": "news"
+    },
+    {
+      "n": 11,
+      "symbol": "FRSH",
+      "short": "FRSH — Freshworks (NASDAQ:FRSH) Stock Picked Up by Analysts at Bank of America - MarketBeat",
+      "detail": "FRSH\n重點：新聞\n標題：Freshworks (NASDAQ:FRSH) Stock Picked Up by Analysts at Bank of America - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPQmxFMDBHWFlVLUZsZ0lYNldzcDctaDh4VzVyeWxJT2Q3MDVfQmZzVEQ1ZnZwTUwzaDA5MURqc0NKTlpwUjhqeGo5bHlUUVFSbzJISmF3UjhRQU5SQ1RsLV9Ma0dLNUZnLW03NXpDQVlndllkZnd0dHY3NjBwZzQtZFl3bnNWSjVBZGh5ZFJ4SGdodXFsRU0yaE92dmtBNlhpSW14eS1uZWZGT…\n來源：Google News:FRSH",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQmxFMDBHWFlVLUZsZ0lYNldzcDctaDh4VzVyeWxJT2Q3MDVfQmZzVEQ1ZnZwTUwzaDA5MURqc0NKTlpwUjhqeGo5bHlUUVFSbzJISmF3UjhRQU5SQ1RsLV9Ma0dLNUZnLW03NXpDQVlndllkZnd0dHY3NjBwZzQtZFl3bnNWSjVBZGh5ZFJ4SGdodXFsRU0yaE92dmtBNlhpSW14eS1uZWZGTWZpX00wNDdEWU52clpNbmdJbDlJMzNPdnNWU3Z0UldfOA?oc=5",
+      "source": "Google News:FRSH",
+      "kind": "news"
+    },
+    {
+      "n": 12,
+      "symbol": "KSS",
+      "short": "KSS — 業績／指引：Tap These 5 Bargain Stocks With Amazingly Low EV-to-EBITDA Ratios",
+      "detail": "KSS\n重點：業績／指引\n標題：Tap These 5 Bargain Stocks With Amazingly Low EV-to-EBITDA Ratios\n摘要：KSS, MUR, DINO, CVE and KEY stand out with attractive EV-to-EBITDA ratios and a strong earnings outlook.\n來源：Yahoo Finance:KSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tap-5-bargain-stocks-amazingly-125700240.html?.tsrc=rss",
+      "source": "Yahoo Finance:KSS",
       "kind": "news"
     }
   ]
