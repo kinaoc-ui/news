@@ -1,52 +1,115 @@
 {
-  "title": "FS新聞 12-09 11:46",
-  "list_name": "FirstScreen_2026-12-09_114558_comma.txt",
-  "created_at": "2026-12-09T11:46:06.457384+00:00",
+  "title": "FS新聞 12-09 18:40",
+  "list_name": "FirstScreen_2026-12-09_184048_comma.txt",
+  "created_at": "2026-12-09T18:40:57.243664+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
       "symbol": "LULU",
-      "short": "LULU — 業績／指引：Lululemon Shares Fall More Than 7% as Full-Year Outlook Is Cut and Footwear Exit Announ…",
-      "detail": "LULU\n重點：業績／指引\n標題：Lululemon Shares Fall More Than 7% as Full-Year Outlook Is Cut and Footwear Exit Announced\n摘要：Lululemon (NASDAQ:LULU) shares fell more than 7% in premarket trading on Wednesday after the athletic apparel retailer reported lower third-quarter revenue and reduced its full-year financial guidance below analyst expectations. Third-quarter earnings per share reached $1.\n來源：Yahoo Finance:LULU\n其他：Has Lululemon’s post earnings selloff reset the stock’s val…; Update: Lululemon Athletica Slumps Pre-Bell as Full-Year Gu…; Michael Burry Bought LULU Before Its ‘Kitchen Sink Quarter’…",
-      "url": "https://investorshub.advfn.com/market-news/article/41527/lululemon-shares-fall-more-than-7-as-full-year-outlook-is-cut-and-footwear-exit-announced?.tsrc=rss",
+      "short": "LULU — 業績／指引：Chewy Up on Guidance; Lululemon Lower on 'Reset Year' Warning | Stock Movers",
+      "detail": "LULU\n重點：業績／指引\n標題：Chewy Up on Guidance; Lululemon Lower on 'Reset Year' Warning | Stock Movers\n摘要：On this episode of Stock Movers: - Chewy (CHWY) shares are rising after the online pet food company's third-quarter results topped expectations across major metrics and management boosted the annual net sales guidance. - Lululemon (LULU) shares are lower as new CEO Heidi O'Neill…\n來源：Yahoo Finance:LULU\n其他：Lululemon reports Q3 earnings: New CEO says 2027 is a reset…; Why Are Lululemon Athletica (NASDAQ:LULU) Shares Off 6% to …",
+      "url": "https://finance.yahoo.com/video/chewy-guidance-lululemon-lower-reset-161721851.html?.tsrc=rss",
       "source": "Yahoo Finance:LULU",
       "kind": "news"
     },
     {
       "n": 2,
-      "symbol": "ANET",
-      "short": "ANET — 業績／指引：Arista Networks Just Gained 13% in Roughly a Month. What Will It Take to Get Back to It…",
-      "detail": "ANET\n重點：業績／指引\n標題：Arista Networks Just Gained 13% in Roughly a Month. What Will It Take to Get Back to Its October High?\n摘要：Key TakeawaysArista Networks (ANET) has recovered from its November lows, and management is standing by its $18. 5 billion 2027 revenue outlook.\n來源：Yahoo Finance:ANET",
-      "url": "https://www.tikr.com/blog/arista-networks-just-gained-13-in-roughly-a-month-what-will-it-take-to-get-back-to-its-october-high?ref=yahoofinance&tlnk=yf-261208-pv5r23rj&.tsrc=rss",
-      "source": "Yahoo Finance:ANET",
+      "symbol": "OXY",
+      "short": "OXY — 業績／指引：Occidental (OXY) Down 4.4% Since Last Earnings Report: Can It Rebound?",
+      "detail": "OXY\n重點：業績／指引\n標題：Occidental (OXY) Down 4.4% Since Last Earnings Report: Can It Rebound?\n摘要：Occidental (OXY) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.\n來源：Yahoo Finance:OXY\n其他：Occidental Petroleum (NYSE:OXY) Gets Rating Upgrade After S…; Occidental Petroleum (NYSE:OXY) Upgraded at Zacks Research …",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/occidental-oxy-down-4-4-153012156.html?.tsrc=rss",
+      "source": "Yahoo Finance:OXY",
       "kind": "news"
     },
     {
       "n": 3,
-      "symbol": "FTNT",
-      "short": "FTNT — AI相關：Fortinet (FTNT) Jumps 10% Ahead of Business Updates Next Week",
-      "detail": "FTNT\n重點：AI相關\n標題：Fortinet (FTNT) Jumps 10% Ahead of Business Updates Next Week\n摘要：Fortinet Inc. (NASDAQ:FTNT) is one of the 10 Stocks Racking Up Massive Gains Despite Market Jitters. Shares in Fortinet grew by 9.6 percent on Tuesday to close at $184.56 apiece, as investors gobbled up shares in cybersecurity stocks on growth optimism amid the threats posed by …\n來源：Yahoo Finance:FTNT",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-ftnt-jumps-10-ahead-052241877.html?.tsrc=rss",
-      "source": "Yahoo Finance:FTNT",
+      "symbol": "A",
+      "short": "A — Growing Volumes Across Product Portfolio Lifted Agilent Technologies (A) in Q3",
+      "detail": "A\n重點：新聞\n標題：Growing Volumes Across Product Portfolio Lifted Agilent Technologies (A) in Q3\n摘要：Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. The Keeley Gabelli Mid Cap Dividend Fund experienced a challenging quarter as dividend-paying stocks, sector allocation, and stock selec…\n來源：Yahoo Finance:A\n其他：Why Did Fortinet Stock Jump?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/growing-volumes-across-product-portfolio-141507921.html?.tsrc=rss",
+      "source": "Yahoo Finance:A",
       "kind": "news"
     },
     {
       "n": 4,
-      "symbol": "OKTA",
-      "short": "OKTA — AI相關：Okta (OKTA) Extends Identity Controls To Enterprise AI Agents",
-      "detail": "OKTA\n重點：AI相關\n標題：Okta (OKTA) Extends Identity Controls To Enterprise AI Agents\n摘要：Okta (NasdaqGS:OKTA) is now supported in Barndoor's Cross App Access framework for enterprise AI agents, expanding identity coverage to machine users. Barndoor's Okta-backed Cross App Access allows granular, auditable controls over how AI agents interact with internal applicatio…\n來源：Yahoo Finance:OKTA",
-      "url": "https://finance.yahoo.com/technology/ai/articles/okta-okta-extends-identity-controls-054240070.html?.tsrc=rss",
-      "source": "Yahoo Finance:OKTA",
+      "symbol": "ANET",
+      "short": "ANET — 業績／指引：How Could Broadcom's December 9 Report Shape Arista Networks (NYSE:ANET) With Revenue U…",
+      "detail": "ANET\n重點：業績／指引\n標題：How Could Broadcom's December 9 Report Shape Arista Networks (NYSE:ANET) With Revenue Up 58.5%? - kalkine.ca\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdDhsT3BlYVJxN0ZEZk9hOHY4b2pvZ2czT2FST2kxd1BMNXh1Z2wxNktmTjVrRUNvQUVncml0YzBwSGl5SWRUdHozeFhLQjZZM1NRVEpCS01GQm5feXIycHlIVkxUUmdZeXBacTFxcTYxdHRMa2pfRDFuTUJXNzg3eVYzMlVwNHV5RlQ2czJQNDBOcWU1U3Jhb0YxYlJfeC02MDZHVEtNWS1yL…\n來源：Google News:ANET\n其他：Can Broadcom's December 9 Report Sway Arista Networks (NYSE…",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdDhsT3BlYVJxN0ZEZk9hOHY4b2pvZ2czT2FST2kxd1BMNXh1Z2wxNktmTjVrRUNvQUVncml0YzBwSGl5SWRUdHozeFhLQjZZM1NRVEpCS01GQm5feXIycHlIVkxUUmdZeXBacTFxcTYxdHRMa2pfRDFuTUJXNzg3eVYzMlVwNHV5RlQ2czJQNDBOcWU1U3Jhb0YxYlJfeC02MDZHVEtNWS1yLTM2RTNPYkVpb1J0RVV2Wm1hZ2ZXM3U?oc=5",
+      "source": "Google News:ANET",
       "kind": "news"
     },
     {
       "n": 5,
-      "symbol": "RITM",
-      "short": "RITM — 業績／指引：Rithm Capital (RITM) Stock May Trade At A Discount To Earnings - Simply Wall St",
-      "detail": "RITM\n重點：業績／指引\n標題：Rithm Capital (RITM) Stock May Trade At A Discount To Earnings - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRFQwN2F4eDR0QzhFOG9VM20ybW9WdWZSaHhMN3Bfd09UWkQtQzBrZnFxQTU2MXN5Y25OUWJuQ2ZKLWpiMm9mZlZ1aVJ4blRaNnMzX0JuSkozUW5neVV4a0xZajFpMl9rbVAxMzdCVWhnWU9MQzc5UmF4RjFpOWVRY01GSzdTRmJoQ3lNZUMwZkxKZkpIUzM3UW5CMGNzdzBQejZjMllURjRPO…\n來源：Google News:RITM",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRFQwN2F4eDR0QzhFOG9VM20ybW9WdWZSaHhMN3Bfd09UWkQtQzBrZnFxQTU2MXN5Y25OUWJuQ2ZKLWpiMm9mZlZ1aVJ4blRaNnMzX0JuSkozUW5neVV4a0xZajFpMl9rbVAxMzdCVWhnWU9MQzc5UmF4RjFpOWVRY01GSzdTRmJoQ3lNZUMwZkxKZkpIUzM3UW5CMGNzdzBQejZjMllURjRPOTJsd25nOGVTaEw2LWhoODgxNnAzb00wUGVrZWpIM0JzNHJUV25ZYVF6ZG9JanBWbzBS0gHiAUFVX3lxTE56YVAycnlWaXRwdEEtbUE3d3liQUNHZFR6dWJUNHk4dVBaak1KSU0tTWpDZkhyYk9sTDBick9WQ3FIS2xVYl9IcHBYcUppTF9HQ2I2ZUhPckdTcU9ySHFiOF9rMktMTUlKMVM5aHg5UlZ0VG90QjhQR2U3YUFoSl9TLXZVUF9ybExvTXhVRlJ5RERaYlRvSXI0RjR4Z1FPek9rdWZoRTI4RThOalN1UUp4YUNaZG5TUzZMUDhhbElqaTZlS2xVem5hTldHSmN6WElWZUllOVRjM2VMVlFpRFB3UWc?oc=5",
-      "source": "Google News:RITM",
+      "symbol": "PR",
+      "short": "PR — Jefferies Financial Group Begins Coverage on Permian Resources (NYSE:PR) - MarketBeat",
+      "detail": "PR\n重點：新聞\n標題：Jefferies Financial Group Begins Coverage on Permian Resources (NYSE:PR) - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQR3pfYWlFQlhmeDdKY0pNQ3U3d3pVRE40b0VQc0VpUmFIWV9YMGtPY3FFYmp5RlpLaG1iVnQtYXNwcW1ETGRsT3doMlRqLW1oSVNKV1NZQUxYM09aemE1V284X0dGQ2NZb0NQM2ZzdnhwdGhaTGV0THNocXhKbTlWRW5SanBNNXBwVXVZTnhXeDZLWGZNTFJHYUxzcUJtb2ZHQmFabFA2OHJRM…\n來源：Google News:PR\n其他：Permian Resources (NYSE:PR) Hits Record Low Costs and Lifts…",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR3pfYWlFQlhmeDdKY0pNQ3U3d3pVRE40b0VQc0VpUmFIWV9YMGtPY3FFYmp5RlpLaG1iVnQtYXNwcW1ETGRsT3doMlRqLW1oSVNKV1NZQUxYM09aemE1V284X0dGQ2NZb0NQM2ZzdnhwdGhaTGV0THNocXhKbTlWRW5SanBNNXBwVXVZTnhXeDZLWGZNTFJHYUxzcUJtb2ZHQmFabFA2OHJRMjd2N3lKS2xlQ1VyX19PcHFzcndIdWlUcUhRYUpGSXJTeGg?oc=5",
+      "source": "Google News:PR",
+      "kind": "news"
+    },
+    {
+      "n": 6,
+      "symbol": "BKNG",
+      "short": "BKNG — Booking Holdings Inc. (NASDAQ:BKNG) to Issue Quarterly Dividend of $0.42 - MarketBeat",
+      "detail": "BKNG\n重點：新聞\n標題：Booking Holdings Inc. (NASDAQ:BKNG) to Issue Quarterly Dividend of $0.42 - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNU1N5ZmNXdk16WjJ5Y01OM3FPbFpybHZhbVlCVm9PaEhUbTJDRWVST1NzRW80aklWWFRMa2JnRkl2NU5zWmNIS25zaEl2YUJ6YkFIRTZyMFZPOG5zRXZjTVdHM0VyYTZkamZ6UUt2YTFvcEhsbGVLQWdnYzF3dUlpUE9yYThqdUNzd2RiVFYtOXdGTndVWWF5ank4SUJaSFZKNThpUGhBWlA0b…\n來源：Google News:BKNG",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU1N5ZmNXdk16WjJ5Y01OM3FPbFpybHZhbVlCVm9PaEhUbTJDRWVST1NzRW80aklWWFRMa2JnRkl2NU5zWmNIS25zaEl2YUJ6YkFIRTZyMFZPOG5zRXZjTVdHM0VyYTZkamZ6UUt2YTFvcEhsbGVLQWdnYzF3dUlpUE9yYThqdUNzd2RiVFYtOXdGTndVWWF5ank4SUJaSFZKNThpUGhBWlA0blgyaVNZSmZJNVVnRjREUlBZMlZOVzZyNkZTWGFqa2dR?oc=5",
+      "source": "Google News:BKNG",
+      "kind": "news"
+    },
+    {
+      "n": 7,
+      "symbol": "BXSL",
+      "short": "BXSL — Blackstone Secured Lending Fund (NYSE:BXSL) Reaches New 12-Month Low - Here's What Happ…",
+      "detail": "BXSL\n重點：新聞\n標題：Blackstone Secured Lending Fund (NYSE:BXSL) Reaches New 12-Month Low - Here's What Happened - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcFpTYm9rcGVnY2FhYURlRk01THdHNkJFSlJIdzgzNEYwOFYyZTZDcHBNa2VzaUc4TEJPd2w5UzlCYTlucTRFRGVPeEdyUjY5Nkg4SkFpbUUyTFlhNldER0xRSmNPcklfYmVCeDJ3bDNTbkJYM2lLbXdXYThIZW5YekFLOXdNZUV4b2pWZGx4eGFVSDN5WkFXM0RweVl4QVpJLWpoUzZUMVI4Z…\n來源：Google News:BXSL",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcFpTYm9rcGVnY2FhYURlRk01THdHNkJFSlJIdzgzNEYwOFYyZTZDcHBNa2VzaUc4TEJPd2w5UzlCYTlucTRFRGVPeEdyUjY5Nkg4SkFpbUUyTFlhNldER0xRSmNPcklfYmVCeDJ3bDNTbkJYM2lLbXdXYThIZW5YekFLOXdNZUV4b2pWZGx4eGFVSDN5WkFXM0RweVl4QVpJLWpoUzZUMVI4ZVVweWxCSS1FNFJBWm03UjRweG0yZmVDOWNrOWRXNnZKZkhWRzJOcUQzOGIyTXZ3QkdrT3Jj?oc=5",
+      "source": "Google News:BXSL",
+      "kind": "news"
+    },
+    {
+      "n": 8,
+      "symbol": "CRSP",
+      "short": "CRSP — AI相關：CRISPR Therapeutics’ CTX310® Named a 2026 Popular Science Best of What’s New Award Winn…",
+      "detail": "CRSP\n重點：AI相關\n標題：CRISPR Therapeutics’ CTX310® Named a 2026 Popular Science Best of What’s New Award Winner in Health\n摘要：Investigational in vivo CRISPR/Cas9 gene editing therapy targeting ANGPTL3 recognized among the year’s most significant innovations ZUG, Switzerland and BOSTON, Dec. 09, 2026 (GLOBE NEWSWIRE) -- CRISPR Therapeutics (Nasdaq: CRSP), a leading AI-enabled biopharmaceutical company f…\n來源：Yahoo Finance:CRSP",
+      "url": "https://finance.yahoo.com/healthcare/articles/crispr-therapeutics-ctx310-named-2026-170000694.html?.tsrc=rss",
+      "source": "Yahoo Finance:CRSP",
+      "kind": "news"
+    },
+    {
+      "n": 9,
+      "symbol": "DEO",
+      "short": "DEO — Diageo (NYSE:DEO) Stock Rating Lowered by Royal Bank Of Canada - MarketBeat",
+      "detail": "DEO\n重點：新聞\n標題：Diageo (NYSE:DEO) Stock Rating Lowered by Royal Bank Of Canada - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPUDhrcWRtUzFTRjZVYnk0YXlhZkJ3TS1tUXhvaTlPUWpEOG80YVMydW5PVmN4YUR2OU9yU09XUnlsSmFON1pSa0pzdm1Gb1d1czFQQ2lWUTZIZVBUVEs4MGp6bGFfOXkyNks4dmdpQ3Y4ZkNiSk1nbk9ONDQySjZzR2psYmYxM1F6UnZVLVFZakFZSzhsRmRyRWpaeDY1OWRzWDJJVmk0SkFGL…\n來源：Google News:DEO",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUDhrcWRtUzFTRjZVYnk0YXlhZkJ3TS1tUXhvaTlPUWpEOG80YVMydW5PVmN4YUR2OU9yU09XUnlsSmFON1pSa0pzdm1Gb1d1czFQQ2lWUTZIZVBUVEs4MGp6bGFfOXkyNks4dmdpQ3Y4ZkNiSk1nbk9ONDQySjZzR2psYmYxM1F6UnZVLVFZakFZSzhsRmRyRWpaeDY1OWRzWDJJVmk0SkFGLXVBZ09Ka0tlMkVLV25IbmNIb2N4NA?oc=5",
+      "source": "Google News:DEO",
+      "kind": "news"
+    },
+    {
+      "n": 10,
+      "symbol": "GEN",
+      "short": "GEN — AI相關：Gen Reveals Predictions for 2027 as AI Rewrites the Rules of Cybercrime",
+      "detail": "GEN\n重點：AI相關\n標題：Gen Reveals Predictions for 2027 as AI Rewrites the Rules of Cybercrime\n摘要：Gen (NASDAQ: GEN), a global leader dedicated to powering Digital Freedom through its family of brands, today unveiled its top five consumer cybersecurity predictions for 2027. According to researchers at Gen Threat Labs, artificial intelligence (AI) will continue to fundamentall…\n來源：Yahoo Finance:GEN",
+      "url": "https://finance.yahoo.com/technology/ai/articles/gen-reveals-predictions-2027-ai-140000854.html?.tsrc=rss",
+      "source": "Yahoo Finance:GEN",
+      "kind": "news"
+    },
+    {
+      "n": 11,
+      "symbol": "INTU",
+      "short": "INTU — AI相關：Intuit Brings QuickBooks to Claude: Can AI Accelerate Customer Growth?",
+      "detail": "INTU\n重點：AI相關\n標題：Intuit Brings QuickBooks to Claude: Can AI Accelerate Customer Growth?\n摘要：INTU's QuickBooks integration with Claude has reached 85,000 businesses, with 80% returning and stronger onboarding pointing to significant customer-growth potential.\n來源：Yahoo Finance:INTU",
+      "url": "https://finance.yahoo.com/technology/ai/articles/intuit-brings-quickbooks-claude-ai-143100450.html?.tsrc=rss",
+      "source": "Yahoo Finance:INTU",
+      "kind": "news"
+    },
+    {
+      "n": 12,
+      "symbol": "MDT",
+      "short": "MDT — With a 3% yield and dividend king status, can Medtronic (NYSE:MDT) keep its payout secu…",
+      "detail": "MDT\n重點：新聞\n標題：With a 3% yield and dividend king status, can Medtronic (NYSE:MDT) keep its payout secure after a mixed second quarter and the MiniMed separation? - kalkine.ca\n摘要：<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxPRFYwdndYSGF4ZnlSRWVheVI2N21BaGJ3QkZiY3RDTENpdjgwUjZvUXRjeE4yN09tMXRYajdxYTVkRlVwR196TFYxbmswZklIY25yOERWcnE1UU53MlZLQ1BDUXg4c3hOSW1sby0xdUtvRll3cHQ5RzdsMmRRT0J0LU5PV3pZV19nNDkzMl9wQXZLRFgxX05iV0xOYVFvcFRUTEFEMnNxWl94N…\n來源：Google News:MDT",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPRFYwdndYSGF4ZnlSRWVheVI2N21BaGJ3QkZiY3RDTENpdjgwUjZvUXRjeE4yN09tMXRYajdxYTVkRlVwR196TFYxbmswZklIY25yOERWcnE1UU53MlZLQ1BDUXg4c3hOSW1sby0xdUtvRll3cHQ5RzdsMmRRT0J0LU5PV3pZV19nNDkzMl9wQXZLRFgxX05iV0xOYVFvcFRUTEFEMnNxWl94NWd3UzZvYWhsUnctR2FrNllNSThEYzlkYTZpUFJVM0lVT2k0Q0kwb2l6MmlGRkVSNjQ4bzluS1dWazFqOHA0dnp5X3oyOWhRWDN0SEtGdEZsWGIyZTdZVmt0bnRBYjlBREI2?oc=5",
+      "source": "Google News:MDT",
       "kind": "news"
     }
   ]
