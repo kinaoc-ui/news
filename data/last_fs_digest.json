@@ -1,115 +1,52 @@
 {
-  "title": "FS新聞 12-08 21:49",
-  "list_name": "FirstScreen_2026-12-08_214952_comma.txt",
-  "created_at": "2026-12-08T21:49:59.267351+00:00",
+  "title": "FS新聞 12-09 11:46",
+  "list_name": "FirstScreen_2026-12-09_114558_comma.txt",
+  "created_at": "2026-12-09T11:46:06.457384+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
       "symbol": "LULU",
-      "short": "LULU — 業績／指引：Lululemon Athletica Fiscal Q3 Earnings, Revenue Fall; Shares Drop After Hours",
-      "detail": "LULU\n重點：業績／指引\n標題：Lululemon Athletica Fiscal Q3 Earnings, Revenue Fall; Shares Drop After Hours\n摘要：Lululemon athletica (LULU) reported fiscal Q3 earnings late Tuesday of $1.74 per diluted share, down\n來源：Yahoo Finance:LULU\n其他：Lululemon: Fiscal Q3 Earnings Snapshot; LULU Stock Slips As CEO Reportedly Boots Out Footwear Divis…; Lululemon (NASDAQ:LULU) Goes Into Tonight's Print: Will USD…",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/lululemon-athletica-fiscal-q3-earnings-212514794.html?.tsrc=rss",
+      "short": "LULU — 業績／指引：Lululemon Shares Fall More Than 7% as Full-Year Outlook Is Cut and Footwear Exit Announ…",
+      "detail": "LULU\n重點：業績／指引\n標題：Lululemon Shares Fall More Than 7% as Full-Year Outlook Is Cut and Footwear Exit Announced\n摘要：Lululemon (NASDAQ:LULU) shares fell more than 7% in premarket trading on Wednesday after the athletic apparel retailer reported lower third-quarter revenue and reduced its full-year financial guidance below analyst expectations. Third-quarter earnings per share reached $1.\n來源：Yahoo Finance:LULU\n其他：Has Lululemon’s post earnings selloff reset the stock’s val…; Update: Lululemon Athletica Slumps Pre-Bell as Full-Year Gu…; Michael Burry Bought LULU Before Its ‘Kitchen Sink Quarter’…",
+      "url": "https://investorshub.advfn.com/market-news/article/41527/lululemon-shares-fall-more-than-7-as-full-year-outlook-is-cut-and-footwear-exit-announced?.tsrc=rss",
       "source": "Yahoo Finance:LULU",
       "kind": "news"
     },
     {
       "n": 2,
-      "symbol": "CRM",
-      "short": "CRM — AI相關、業績／指引：Salesforce (CRM) Stock Could Be A Bargain On Earnings",
-      "detail": "CRM\n重點：AI相關、業績／指引\n標題：Salesforce (CRM) Stock Could Be A Bargain On Earnings\n摘要：Salesforce has been busy rolling out new AI products and partnerships while its share price has retreated, and that mix of product momentum and weaker recent returns puts a simple question in front of you as an investor. Is the current US$180.21 stock price adequately supported …\n來源：Yahoo Finance:CRM\n其他：Salesforce (CRM) Stock Could Be A Bargain On Earnings - Yah…; What Salesforce’s $50 Billion Buyback Told Jim Cramer About…",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-stock-could-bargain-211202940.html?.tsrc=rss",
-      "source": "Yahoo Finance:CRM",
-      "kind": "news"
-    },
-    {
-      "n": 3,
-      "symbol": "ALSN",
-      "short": "ALSN — Allison Transmission (NYSE:ALSN) Delivers Its Latest Quarterly Payout To Owners - Kalki…",
-      "detail": "ALSN\n重點：新聞\n標題：Allison Transmission (NYSE:ALSN) Delivers Its Latest Quarterly Payout To Owners - Kalkine Media\n摘要：<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPWmpqYm5ldm5tc1hJOW9xUXdEbmd2M1RBM3lSaC1yb1lHWHJGOWJBdUMzN0o5U0xSNDNGQWpITjFjSEczR3JwNjdOQnZLQ014TXhLRlZOUFdsUzBmVWhYWnVSU3RiNzQ0TG1xWlkxMjR0RnR3eUVCVzNxUXlKcGdfc0NCbGliTUlwdDlzU0F1YlA5Vk1GVzlBcXg4cHhuZV9PckNsQUp1bFBCb…\n來源：Google News:ALSN\n其他：Allison Transmission Holdings, Inc. (ALSN) Stock Price, New…",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWmpqYm5ldm5tc1hJOW9xUXdEbmd2M1RBM3lSaC1yb1lHWHJGOWJBdUMzN0o5U0xSNDNGQWpITjFjSEczR3JwNjdOQnZLQ014TXhLRlZOUFdsUzBmVWhYWnVSU3RiNzQ0TG1xWlkxMjR0RnR3eUVCVzNxUXlKcGdfc0NCbGliTUlwdDlzU0F1YlA5Vk1GVzlBcXg4cHhuZV9PckNsQUp1bFBCb05mVkxmaVhsMWh5XzRfa2hqOTRrdw?oc=5",
-      "source": "Google News:ALSN",
-      "kind": "news"
-    },
-    {
-      "n": 4,
-      "symbol": "GEN",
-      "short": "GEN — 業績／指引：Gen Digital (GEN) Stock Trades Below Fair Value on Earnings",
-      "detail": "GEN\n重點：業績／指引\n標題：Gen Digital (GEN) Stock Trades Below Fair Value on Earnings\n摘要：Gen Digital has logged a solid multi year share price run, and the question now is whether that move is still grounded in what the company earns. With fresh product news on the table and the stock changing hands at US$31.55, the issue is how well the current price lines up with …\n來源：Yahoo Finance:GEN\n其他：Gen Digital (GEN) Stock Trades Below Fair Value on Earnings…",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/gen-digital-gen-stock-trades-160929555.html?.tsrc=rss",
-      "source": "Yahoo Finance:GEN",
-      "kind": "news"
-    },
-    {
-      "n": 5,
-      "symbol": "INTU",
-      "short": "INTU — AI相關：Should Claude Plugin Expansion Require Action From Intuit (INTU) Investors?",
-      "detail": "INTU\n重點：AI相關\n標題：Should Claude Plugin Expansion Require Action From Intuit (INTU) Investors?\n摘要：Intuit expanded its partnership with Anthropic, making QuickBooks and Intuit Accountant Suite available as plugins inside Claude AI, with QuickBooks generally available to U.S. users and the accountant suite still in beta. More than 85,000 businesses have already used QuickBooks…\n來源：Yahoo Finance:INTU\n其他：Intuit Expands Anthropic Partnership With Launch of QuickBo…",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/claude-plugin-expansion-require-action-181228628.html?.tsrc=rss",
-      "source": "Yahoo Finance:INTU",
-      "kind": "news"
-    },
-    {
-      "n": 6,
-      "symbol": "SLB",
-      "short": "SLB — SLB Wins New Chevron Contracts to Expand Venezuela Drilling - Benzinga",
-      "detail": "SLB\n重點：新聞\n標題：SLB Wins New Chevron Contracts to Expand Venezuela Drilling - Benzinga\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb2xCTzZ3RFVFcFJLQWdwMVFQT0VXelA3N0ZUMDVkNGdBcWgwWFpYZmhOWHRSRU5JVFplTkxzZURlWUJWbG9JTEl1UmNFNjdaUUxtc1ROdGhRWXhKVGVFUy10dF9JbWYwZWZ4dFdEN1JnSWpSUF94ZzRCaE5CNzdkcWswOUc2OFRVc3RoNUdiQk9VbXFONk0tV2FKZi1kTmQ4Tkx3YUJlQ3JUS…\n來源：Google News:SLB\n其他：SLB Secures Three-Year Well Construction Contracts for Chev…",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb2xCTzZ3RFVFcFJLQWdwMVFQT0VXelA3N0ZUMDVkNGdBcWgwWFpYZmhOWHRSRU5JVFplTkxzZURlWUJWbG9JTEl1UmNFNjdaUUxtc1ROdGhRWXhKVGVFUy10dF9JbWYwZWZ4dFdEN1JnSWpSUF94ZzRCaE5CNzdkcWswOUc2OFRVc3RoNUdiQk9VbXFONk0tV2FKZi1kTmQ4Tkx3YUJlQ3JUS0tSVXFodHlHVWdJbDZR?oc=5",
-      "source": "Google News:SLB",
-      "kind": "news"
-    },
-    {
-      "n": 7,
-      "symbol": "WFRD",
-      "short": "WFRD — Weatherford International (NASDAQ:WFRD) Stock Price Up 4.8% - Here's What Happened - Ma…",
-      "detail": "WFRD\n重點：新聞\n標題：Weatherford International (NASDAQ:WFRD) Stock Price Up 4.8% - Here's What Happened - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUE9OaHlXeEh1b0tGZnliR1RpeDlUVk92TTVIWmVPWFZGeHZBNkNkZ25VOHJrU05RV0RVMHNVdWRwVDE5cDRTVmppMlFfSXpOYVJRNFYyRERyOFlnSldYN2l0VkhfTEpVWVhwQmsxd25iRktXbTBxejQwcEc5ZEg3UWV4ODJ1UXlKMHVOMjQ2WnlMUGFPdmM5ZFJveXRKVV9wOURPc0NyS0Fkd…\n來源：Google News:WFRD\n其他：Weatherford stock rises on deal to acquire Norway’s InflowC…",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUE9OaHlXeEh1b0tGZnliR1RpeDlUVk92TTVIWmVPWFZGeHZBNkNkZ25VOHJrU05RV0RVMHNVdWRwVDE5cDRTVmppMlFfSXpOYVJRNFYyRERyOFlnSldYN2l0VkhfTEpVWVhwQmsxd25iRktXbTBxejQwcEc5ZEg3UWV4ODJ1UXlKMHVOMjQ2WnlMUGFPdmM5ZFJveXRKVV9wOURPc0NyS0FkdWh3VjNWeEpuTkZCVERWZW5tcHFycDJVQ1ZXYlhPRkZiXzVabjFr?oc=5",
-      "source": "Google News:WFRD",
-      "kind": "news"
-    },
-    {
-      "n": 8,
-      "symbol": "A",
-      "short": "A — AI相關、宏觀：‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate h…",
-      "detail": "A\n重點：AI相關、宏觀\n標題：‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike\n摘要：Traders expect the Fed to raise rates this week, but with a stock market on edge and AI capex growth set to slow, some market experts expect a bond rally.\n來源：CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
-      "source": "CNBC Markets",
-      "kind": "news"
-    },
-    {
-      "n": 9,
       "symbol": "ANET",
-      "short": "ANET — AI相關：AMAT, ANET, EQIX Stocks Make TD Cowen’s 2027 Best Ideas List On AI Infrastructure Bets",
-      "detail": "ANET\n重點：AI相關\n標題：AMAT, ANET, EQIX Stocks Make TD Cowen’s 2027 Best Ideas List On AI Infrastructure Bets\n摘要：TD Cowen maintained its ‘Buy’ rating and $500 price target on Applied Materials, citing its exposure to semiconductor equipment demand and an attractive valuation.\n來源：Yahoo Finance:ANET",
-      "url": "https://stocktwits.com/news-articles/markets/equity/amat-anet-eqix-stocks-make-td-cowen-2027-best-ideas-list-on-ai-infrastructure-bets/cN50MvTR9Hk?.tsrc=rss",
+      "short": "ANET — 業績／指引：Arista Networks Just Gained 13% in Roughly a Month. What Will It Take to Get Back to It…",
+      "detail": "ANET\n重點：業績／指引\n標題：Arista Networks Just Gained 13% in Roughly a Month. What Will It Take to Get Back to Its October High?\n摘要：Key TakeawaysArista Networks (ANET) has recovered from its November lows, and management is standing by its $18. 5 billion 2027 revenue outlook.\n來源：Yahoo Finance:ANET",
+      "url": "https://www.tikr.com/blog/arista-networks-just-gained-13-in-roughly-a-month-what-will-it-take-to-get-back-to-its-october-high?ref=yahoofinance&tlnk=yf-261208-pv5r23rj&.tsrc=rss",
       "source": "Yahoo Finance:ANET",
       "kind": "news"
     },
     {
-      "n": 10,
-      "symbol": "COF",
-      "short": "COF — Capital One Financial (NYSE:COF) Hits New 52-Week Low After Analyst Downgrade - MarketB…",
-      "detail": "COF\n重點：新聞\n標題：Capital One Financial (NYSE:COF) Hits New 52-Week Low After Analyst Downgrade - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRFVvNk04LWVESzl1a0hKWEdIa0JtbnY1M3FJQklCTHhYbFR3VlFtd0JuTVdoazZ1aXdJblNYXzBSckRhSWt6c3NRYU40NXBzQXRQT3g0RnJEbXpqeFNFemFnemdPeU0wNkhoZTdva2pweUNPa0JrZEJ3TFdrc2lENDJPekozbU9ocWJKSHFSZmNJbkNtYmJQcUVySTB4TnhmTVZkYjZXQlR2e…\n來源：Google News:COF",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRFVvNk04LWVESzl1a0hKWEdIa0JtbnY1M3FJQklCTHhYbFR3VlFtd0JuTVdoazZ1aXdJblNYXzBSckRhSWt6c3NRYU40NXBzQXRQT3g0RnJEbXpqeFNFemFnemdPeU0wNkhoZTdva2pweUNPa0JrZEJ3TFdrc2lENDJPekozbU9ocWJKSHFSZmNJbkNtYmJQcUVySTB4TnhmTVZkYjZXQlR2enlCUFhkWjRQZ0pnaGtVZDJfRWZYT3VLbEs0VnFfeXBHUWtXYXF6?oc=5",
-      "source": "Google News:COF",
+      "n": 3,
+      "symbol": "FTNT",
+      "short": "FTNT — AI相關：Fortinet (FTNT) Jumps 10% Ahead of Business Updates Next Week",
+      "detail": "FTNT\n重點：AI相關\n標題：Fortinet (FTNT) Jumps 10% Ahead of Business Updates Next Week\n摘要：Fortinet Inc. (NASDAQ:FTNT) is one of the 10 Stocks Racking Up Massive Gains Despite Market Jitters. Shares in Fortinet grew by 9.6 percent on Tuesday to close at $184.56 apiece, as investors gobbled up shares in cybersecurity stocks on growth optimism amid the threats posed by …\n來源：Yahoo Finance:FTNT",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-ftnt-jumps-10-ahead-052241877.html?.tsrc=rss",
+      "source": "Yahoo Finance:FTNT",
       "kind": "news"
     },
     {
-      "n": 11,
-      "symbol": "DNLI",
-      "short": "DNLI — DNLI's Sanfilippo Syndrome Drug Meets Primary Goal in Phase I/II Study",
-      "detail": "DNLI\n重點：新聞\n標題：DNLI's Sanfilippo Syndrome Drug Meets Primary Goal in Phase I/II Study\n摘要：Denali's positive zafinofusp alfa data for Sanfilippo syndrome type A set the stage for a planned FDA filing in 2027.\n來源：Yahoo Finance:DNLI",
-      "url": "https://finance.yahoo.com/news/dnlis-sanfilippo-syndrome-drug-meets-164200860.html?.tsrc=rss",
-      "source": "Yahoo Finance:DNLI",
+      "n": 4,
+      "symbol": "OKTA",
+      "short": "OKTA — AI相關：Okta (OKTA) Extends Identity Controls To Enterprise AI Agents",
+      "detail": "OKTA\n重點：AI相關\n標題：Okta (OKTA) Extends Identity Controls To Enterprise AI Agents\n摘要：Okta (NasdaqGS:OKTA) is now supported in Barndoor's Cross App Access framework for enterprise AI agents, expanding identity coverage to machine users. Barndoor's Okta-backed Cross App Access allows granular, auditable controls over how AI agents interact with internal applicatio…\n來源：Yahoo Finance:OKTA",
+      "url": "https://finance.yahoo.com/technology/ai/articles/okta-okta-extends-identity-controls-054240070.html?.tsrc=rss",
+      "source": "Yahoo Finance:OKTA",
       "kind": "news"
     },
     {
-      "n": 12,
-      "symbol": "EL",
-      "short": "EL — 業績／指引：Estee Lauder (EL) Upgraded to Buy: Here's What You Should Know",
-      "detail": "EL\n重點：業績／指引\n標題：Estee Lauder (EL) Upgraded to Buy: Here's What You Should Know\n摘要：Estee Lauder (EL) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #2 (Buy).\n來源：Yahoo Finance:EL",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/estee-lauder-el-upgraded-buy-160005345.html?.tsrc=rss",
-      "source": "Yahoo Finance:EL",
+      "n": 5,
+      "symbol": "RITM",
+      "short": "RITM — 業績／指引：Rithm Capital (RITM) Stock May Trade At A Discount To Earnings - Simply Wall St",
+      "detail": "RITM\n重點：業績／指引\n標題：Rithm Capital (RITM) Stock May Trade At A Discount To Earnings - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRFQwN2F4eDR0QzhFOG9VM20ybW9WdWZSaHhMN3Bfd09UWkQtQzBrZnFxQTU2MXN5Y25OUWJuQ2ZKLWpiMm9mZlZ1aVJ4blRaNnMzX0JuSkozUW5neVV4a0xZajFpMl9rbVAxMzdCVWhnWU9MQzc5UmF4RjFpOWVRY01GSzdTRmJoQ3lNZUMwZkxKZkpIUzM3UW5CMGNzdzBQejZjMllURjRPO…\n來源：Google News:RITM",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRFQwN2F4eDR0QzhFOG9VM20ybW9WdWZSaHhMN3Bfd09UWkQtQzBrZnFxQTU2MXN5Y25OUWJuQ2ZKLWpiMm9mZlZ1aVJ4blRaNnMzX0JuSkozUW5neVV4a0xZajFpMl9rbVAxMzdCVWhnWU9MQzc5UmF4RjFpOWVRY01GSzdTRmJoQ3lNZUMwZkxKZkpIUzM3UW5CMGNzdzBQejZjMllURjRPOTJsd25nOGVTaEw2LWhoODgxNnAzb00wUGVrZWpIM0JzNHJUV25ZYVF6ZG9JanBWbzBS0gHiAUFVX3lxTE56YVAycnlWaXRwdEEtbUE3d3liQUNHZFR6dWJUNHk4dVBaak1KSU0tTWpDZkhyYk9sTDBick9WQ3FIS2xVYl9IcHBYcUppTF9HQ2I2ZUhPckdTcU9ySHFiOF9rMktMTUlKMVM5aHg5UlZ0VG90QjhQR2U3YUFoSl9TLXZVUF9ybExvTXhVRlJ5RERaYlRvSXI0RjR4Z1FPek9rdWZoRTI4RThOalN1UUp4YUNaZG5TUzZMUDhhbElqaTZlS2xVem5hTldHSmN6WElWZUllOVRjM2VMVlFpRFB3UWc?oc=5",
+      "source": "Google News:RITM",
       "kind": "news"
     }
   ]
