@@ -1,115 +1,52 @@
 {
-  "title": "FS新聞 12-10 20:33",
-  "list_name": "FirstScreen_2026-12-10_203347_comma.txt",
-  "created_at": "2026-12-10T20:33:55.583892+00:00",
+  "title": "FS新聞 12-11 03:08",
+  "list_name": "FirstScreen_2026-12-11_030818_comma.txt",
+  "created_at": "2026-12-11T03:08:25.651057+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "ANET",
-      "short": "ANET — AI相關：Verizon vs. Arista: Which Networking Stock is the Better Buy Now?",
-      "detail": "ANET\n重點：AI相關\n標題：Verizon vs. Arista: Which Networking Stock is the Better Buy Now?\n摘要：ANET's AI networking momentum and VZ's expanding fiber footprint offer distinct growth opportunities. Which networking stock holds the edge now?\n來源：Yahoo Finance:ANET",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/verizon-vs-arista-networking-stock-132300276.html?.tsrc=rss",
-      "source": "Yahoo Finance:ANET",
+      "symbol": "AEO",
+      "short": "AEO — AEO Inc. Declares a Regular Quarterly Dividend of $0.125 Per Share",
+      "detail": "AEO\n重點：新聞\n標題：AEO Inc. Declares a Regular Quarterly Dividend of $0.125 Per Share\n摘要：PITTSBURGH, December 10, 2026--American Eagle Outfitters, Inc. (NYSE: AEO) announced a quarterly cash dividend of $0.125 per share. The dividend was declared on December 10, 2026 and is payable on January 22, 2027 to stockholders of record at the close of business on January 8, …\n來源：Yahoo Finance:AEO\n其他：AEO Inc. Declares a Regular Quarterly Dividend of $0.125 Pe…",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/aeo-inc-declares-regular-quarterly-211500787.html?.tsrc=rss",
+      "source": "Yahoo Finance:AEO",
       "kind": "news"
     },
     {
       "n": 2,
-      "symbol": "BNY",
-      "short": "BNY — 宏觀：Can Normalized Rates and Rising Global Wealth Unlock Bank of New York Mellon’s (BNY) Ne…",
-      "detail": "BNY\n重點：宏觀\n標題：Can Normalized Rates and Rising Global Wealth Unlock Bank of New York Mellon’s (BNY) Next Growth Phase?\n摘要：Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. In the quarter, the Gabelli Value 25 Fund fell 0.56% compared to the S&amp;P 500 Index’s 2.30% return. The letter can be downloaded here. The fund benefited from its longs…\n來源：Yahoo Finance:BNY",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/normalized-rates-rising-global-wealth-160018256.html?.tsrc=rss",
-      "source": "Yahoo Finance:BNY",
+      "symbol": "BHP",
+      "short": "BHP — Vicuña Project Approval Could Be A Game Changer For BHP Stock (ASX:BHP) - Simply Wall St",
+      "detail": "BHP\n重點：新聞\n標題：Vicuña Project Approval Could Be A Game Changer For BHP Stock (ASX:BHP) - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPajlRRVNpRERRT3ZLUWNxTHhFSnFRU2V0bFhtUHM2eDkyeDk4VnFBWWRCRVRoZTNyLXNhMV9jRENQMWV4YWNvZDVHc0s3Y01iTVBZa3JaRml4MC1pVzlIbEtUY3d4MVBBcXotVGpha0VPTEJNcy1WRGluTmdfLU0xMV9zY1BHTGNuUmJ5SVVKWV90QzlTLVptdG5kTUFqUlR1TVdORWhpVHctZ…\n來源：Google News:BHP",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPajlRRVNpRERRT3ZLUWNxTHhFSnFRU2V0bFhtUHM2eDkyeDk4VnFBWWRCRVRoZTNyLXNhMV9jRENQMWV4YWNvZDVHc0s3Y01iTVBZa3JaRml4MC1pVzlIbEtUY3d4MVBBcXotVGpha0VPTEJNcy1WRGluTmdfLU0xMV9zY1BHTGNuUmJ5SVVKWV90QzlTLVptdG5kTUFqUlR1TVdORWhpVHctZnlqYkUzcDRILWZYYm1MelhVQWtUYUxsQzF4WVM1cTQ0dWLSAdIBQVVfeXFMUDg2dGQtLWVTWHVWS0VwWVh0ODg0QVVMd25tMjJpaXJxVF93ZUY0NlRSNXFfaUtQNG9UVEVHWFhrMlNDRG5RTWE3TGt4WUEydW9sa0I3ZzQ5UGxuZzU5MVZ0NWk5aklhbzNKR1djRmkzejRsZ2Y3MFh0VkU5cnA1Y2ZmOUJabURrNllyQ1h3alZaYWZQcHROWUh1OVB5U09vcGtLUzRvb0N4N3NpeU9oYkEtSkswX1hwZ0MtSW90SW9fVGRzTmxINnZ4UWlOOXRpa1JB?oc=5",
+      "source": "Google News:BHP",
       "kind": "news"
     },
     {
       "n": 3,
-      "symbol": "BTG",
-      "short": "BTG — 業績／指引：Has BTG Stock Really Gotten Cheaper?",
-      "detail": "BTG\n重點：業績／指引\n標題：Has BTG Stock Really Gotten Cheaper?\n摘要：By the usual rule of thumb, a lower price-to-earnings multiple, what you pay for each dollar of a company's profit, means a cheaper stock. B2Gold's multiple was 13.3 three years ago, and it was 5.7 at the Dec 9 close. So has the stock become cheaper.\n來源：Yahoo Finance:BTG",
-      "url": "https://www.trefis.com/stock/btg/articles/633655/has-btg-stock-really-gotten-cheaper/2026-12-10?.tsrc=rss",
-      "source": "Yahoo Finance:BTG",
-      "kind": "news"
-    },
-    {
-      "n": 4,
       "symbol": "CRM",
-      "short": "CRM — AI相關、業績／指引：Salesforce Bets on Hybrid AI Pricing as It Targets $63 Billion in Revenue",
-      "detail": "CRM\n重點：AI相關、業績／指引\n標題：Salesforce Bets on Hybrid AI Pricing as It Targets $63 Billion in Revenue\n摘要：Salesforce (NYSE:CRM) expects a combination of traditional software subscriptions and consumption-based artificial intelligence products to support growth, Chief Operating and Financial Officer Robin Washington said at an investor conference. Washington said customers still valu…\n來源：Yahoo Finance:CRM",
-      "url": "https://www.marketbeat.com/instant-alerts/event-salesforce-bets-on-hybrid-ai-pricing-as-it-targets-63-billion-in-revenue-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "short": "CRM — 業績／指引：Salesforce vs ServiceNow valuation: which stock offers better value now",
+      "detail": "CRM\n重點：業績／指引\n標題：Salesforce vs ServiceNow valuation: which stock offers better value now\n摘要：Investing.com -- On today’s numbers, Salesforce Inc (CRM) is the cheaper stock on earnings and cash flow. ServiceNow Inc (NOW) is the faster grower and has the bigger rebound upside in analyst targets. Prices are from Dec 10, 2026, 3:07 PM EST. News on what drove the selloff has…\n來源：Yahoo Finance:CRM",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-vs-servicenow-valuation-stock-205527195.html?.tsrc=rss",
       "source": "Yahoo Finance:CRM",
       "kind": "news"
     },
     {
+      "n": 4,
+      "symbol": "NTNX",
+      "short": "NTNX — Will Expanded DRaaS Partnership Change Nutanix (NTNX) Stock Narrative - Simply Wall St",
+      "detail": "NTNX\n重點：新聞\n標題：Will Expanded DRaaS Partnership Change Nutanix (NTNX) Stock Narrative - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPZHBKWHNZdmZkcGl3RzR6SklTSDB4VFNlQW9DaEp2RHRfVGtkOGNmbTFWZXd5TDJmdmZVanVMbVpScmJwZ1lLS3NSdDluSkR5NWw5TVhWOUhZQUxQNHBPbGtZM0xQbGVFazd6STJnVjBGXzRNZ3U4UXhoU01nbmFtWUowdW50MUMxZXI3OGctVE5RVTFJYVhNOUVRajVGOXpuRldLSGRCSFNGd…\n來源：Google News:NTNX",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZHBKWHNZdmZkcGl3RzR6SklTSDB4VFNlQW9DaEp2RHRfVGtkOGNmbTFWZXd5TDJmdmZVanVMbVpScmJwZ1lLS3NSdDluSkR5NWw5TVhWOUhZQUxQNHBPbGtZM0xQbGVFazd6STJnVjBGXzRNZ3U4UXhoU01nbmFtWUowdW50MUMxZXI3OGctVE5RVTFJYVhNOUVRajVGOXpuRldLSGRCSFNGd3czTlFlM3cwamxJeF9kSFVkWVFDQWI5RVow0gHKAUFVX3lxTFBSYnEtSElvWXNPSHN2Ry04QVN2emlsbW9OdEwxQXdkTHBKTDBYNXZPY0F4cHBFTFNOWDhPdzJSNGlrS0IxMVBwT1FrWV9HWlIzUnBuVkhCN2I2NENjRlNxZlEySjlNbFBUTFlNRm9Wamp6d3paY2F2djZzVjc4b1cxcDBucTM4NjM4dFFGS1hQVjZmeUF3UXRBcnZ2eE1ZWTdZNS1QQWJsQlp2S1ltZGNIMGtPbjUyWlA2bHY5YTlJS0lQY2ZIQmgyenc?oc=5",
+      "source": "Google News:NTNX",
+      "kind": "news"
+    },
+    {
       "n": 5,
-      "symbol": "FDX",
-      "short": "FDX — 業績／指引：FedEx vs UPS: risks, valuation, and fundamentals compared",
-      "detail": "FDX\n重點：業績／指引\n標題：FedEx vs UPS: risks, valuation, and fundamentals compared\n摘要：Investing.com -- FedEx Corporation (FDX) currently offers the stronger growth-and-valuation combination. United Parcel Service Inc (UPS) offers the stronger income profile, but its earnings and cash flow have deteriorated more sharply.\n來源：Yahoo Finance:FDX",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/fedex-vs-ups-risks-valuation-135634384.html?.tsrc=rss",
-      "source": "Yahoo Finance:FDX",
-      "kind": "news"
-    },
-    {
-      "n": 6,
-      "symbol": "FSK",
-      "short": "FSK — FS KKR Capital: Deep Discount But Dividend At Risk Again (NYSE:FSK) - Seeking Alpha",
-      "detail": "FSK\n重點：新聞\n標題：FS KKR Capital: Deep Discount But Dividend At Risk Again (NYSE:FSK) - Seeking Alpha\n摘要：<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPbmpsdjZMd0FEY1hQREFxSnRSaUIwXzhZbTNpdjNJdnJHVDE0RW9KdzhodTNsM1E5N0ZmTXBRVDU4a3RRQ1ZRdXF1X3dDZUQ3SEZ2cjFfbVFFaU1JM2lQUVJULWVPQ19UdkxRampUSU5mN2JfVUJDMmNINElCaWdfMzBPYUV1RFZBSkRkWEh0TzdSSU43Y3VWSmFvR28?oc=5\" target=\"_bl…\n來源：Google News:FSK",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbmpsdjZMd0FEY1hQREFxSnRSaUIwXzhZbTNpdjNJdnJHVDE0RW9KdzhodTNsM1E5N0ZmTXBRVDU4a3RRQ1ZRdXF1X3dDZUQ3SEZ2cjFfbVFFaU1JM2lQUVJULWVPQ19UdkxRampUSU5mN2JfVUJDMmNINElCaWdfMzBPYUV1RFZBSkRkWEh0TzdSSU43Y3VWSmFvR28?oc=5",
-      "source": "Google News:FSK",
-      "kind": "news"
-    },
-    {
-      "n": 7,
-      "symbol": "LQDA",
-      "short": "LQDA — 業績／指引：Why Is Liquidia Corporation (LQDA) Up 16.1% Since Last Earnings Report?",
-      "detail": "LQDA\n重點：業績／指引\n標題：Why Is Liquidia Corporation (LQDA) Up 16.1% Since Last Earnings Report?\n摘要：Liquidia Corporation (LQDA) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.\n來源：Yahoo Finance:LQDA",
-      "url": "https://finance.yahoo.com/healthcare/articles/why-liquidia-corporation-lqda-16-153005766.html?.tsrc=rss",
-      "source": "Yahoo Finance:LQDA",
-      "kind": "news"
-    },
-    {
-      "n": 8,
-      "symbol": "MRK",
-      "short": "MRK — Merck (NYSE:MRK) Wins FDA Review For A Chemotherapy-Free Keytruda Option - Kalkine Media",
-      "detail": "MRK\n重點：新聞\n標題：Merck (NYSE:MRK) Wins FDA Review For A Chemotherapy-Free Keytruda Option - Kalkine Media\n摘要：<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOcjVheHAxanFrb2EzVW9KNG9DY1E0SzBFYlBubVB6TFItR2NudFd0Sm5Qb0Q0eV9WSm9Va3FBN1FPSzBtbE1RSDVRaXdCQ1d4aHVXdmZ5VXNSeFdQdzRJckNjSDkwUmZMclVRUS1NRGlSZlVRV25qNWVvRmxreVExcEpOdU90LUVwbDRocWp0RVlrNEZGQzBuZTFyUXotZjhrcXF3Q2liaXZJM…\n來源：Google News:MRK",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcjVheHAxanFrb2EzVW9KNG9DY1E0SzBFYlBubVB6TFItR2NudFd0Sm5Qb0Q0eV9WSm9Va3FBN1FPSzBtbE1RSDVRaXdCQ1d4aHVXdmZ5VXNSeFdQdzRJckNjSDkwUmZMclVRUS1NRGlSZlVRV25qNWVvRmxreVExcEpOdU90LUVwbDRocWp0RVlrNEZGQzBuZTFyUXotZjhrcXF3Q2liaXZJMDZMbGw2QlAwejBFUQ?oc=5",
-      "source": "Google News:MRK",
-      "kind": "news"
-    },
-    {
-      "n": 9,
-      "symbol": "OBDC",
-      "short": "OBDC — 業績／指引：Here's Why Blue Owl Capital Corporation (OBDC) Is a Great 'Buy the Bottom' Stock Now",
-      "detail": "OBDC\n重點：業績／指引\n標題：Here's Why Blue Owl Capital Corporation (OBDC) Is a Great 'Buy the Bottom' Stock Now\n摘要：Blue Owl Capital Corporation (OBDC) appears to have found support after losing some value lately, as indicated by the formation of a hammer chart. In addition to this technical chart pattern, strong agreement among Wall Street analysts in revising earnings estimates higher enhan…\n來源：Yahoo Finance:OBDC",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-blue-owl-capital-135502116.html?.tsrc=rss",
-      "source": "Yahoo Finance:OBDC",
-      "kind": "news"
-    },
-    {
-      "n": 10,
-      "symbol": "OXY",
-      "short": "OXY — TD Cowen Begins Coverage on Occidental Petroleum (NYSE:OXY) - MarketBeat",
-      "detail": "OXY\n重點：新聞\n標題：TD Cowen Begins Coverage on Occidental Petroleum (NYSE:OXY) - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcVYydGtjRndyNEVrd1I3NGMtaHU0c1V0VkpRV1pwckYtTGh3QThiNVgybGNxRGRhMXpBdjJlckpERktfUGtNNUo2Ukc5dldDQnZlMlV4TnBWLWp6c1JfQTBrVk80czVZTjN6SGttQUhZeGZqN0NFa1NxVGZ0TmVBa3lkTXpmdVNTLVVuUXNLa2ZVamFMc0dQM18zZFJUbmR4NEVWT3dkLTBpU…\n來源：Google News:OXY",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcVYydGtjRndyNEVrd1I3NGMtaHU0c1V0VkpRV1pwckYtTGh3QThiNVgybGNxRGRhMXpBdjJlckpERktfUGtNNUo2Ukc5dldDQnZlMlV4TnBWLWp6c1JfQTBrVk80czVZTjN6SGttQUhZeGZqN0NFa1NxVGZ0TmVBa3lkTXpmdVNTLVVuUXNLa2ZVamFMc0dQM18zZFJUbmR4NEVWT3dkLTBpUmFCUENqTDl5QzYyblBNbjRB?oc=5",
-      "source": "Google News:OXY",
-      "kind": "news"
-    },
-    {
-      "n": 11,
-      "symbol": "PR",
-      "short": "PR — Permian Resources (NYSE:PR) Stock Picked Up by Analysts at TD Cowen - MarketBeat",
-      "detail": "PR\n重點：新聞\n標題：Permian Resources (NYSE:PR) Stock Picked Up by Analysts at TD Cowen - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxORjlZcHBnYVZQNTZvQTlrazRCRW1nVHVlOEh2c01BanRGa25KOW1VLVZrUWRjNklrZFVWOWhLOUQ5ZjN1MUN2Y0NmSkFzbU9JOGN0aUM2WGRINjdKX0dMS08zQi1sTUlPN3BwODNCTkluZ0R1Ml9LZmo2N3NHWWQyMmVodEVnY3ZzVjh5OVBYTFlWdFJNaXVHdDdwQzVpSnRMZmhHQXlkNXhuV…\n來源：Google News:PR",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORjlZcHBnYVZQNTZvQTlrazRCRW1nVHVlOEh2c01BanRGa25KOW1VLVZrUWRjNklrZFVWOWhLOUQ5ZjN1MUN2Y0NmSkFzbU9JOGN0aUM2WGRINjdKX0dMS08zQi1sTUlPN3BwODNCTkluZ0R1Ml9LZmo2N3NHWWQyMmVodEVnY3ZzVjh5OVBYTFlWdFJNaXVHdDdwQzVpSnRMZmhHQXlkNXhuVVJZRHM0UTRxTU9aZFVnWHJNSHdfR012bDFvYnc?oc=5",
-      "source": "Google News:PR",
-      "kind": "news"
-    },
-    {
-      "n": 12,
-      "symbol": "ROST",
-      "short": "ROST — Ross Stores (NASDAQ:ROST) Draws Bargain Hunters In Droves And Raises Its Targets - Kalk…",
-      "detail": "ROST\n重點：新聞\n標題：Ross Stores (NASDAQ:ROST) Draws Bargain Hunters In Droves And Raises Its Targets - Kalkine Media\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbno1TEpyZmU4LU5FTnNDYUk1bkRyeXFRVkxsRFVZd2VlZlhILUlrbnpqOGctVG8xaFd5ZVJ4UWdVSXNvajVPUWVTOGNZNlNqYzVZaEtJRkt0Y3A2QmsweVV4cHhNWUxTdjEzU2VhZ0N2T0ZDTzN0M0lkcG1rc0x0TVQ4SE9CajF6Uy1Md2VwX0E2WkN6aEluTl9SdktUQU9SaEpUNGN2eC1uZ…\n來源：Google News:ROST",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbno1TEpyZmU4LU5FTnNDYUk1bkRyeXFRVkxsRFVZd2VlZlhILUlrbnpqOGctVG8xaFd5ZVJ4UWdVSXNvajVPUWVTOGNZNlNqYzVZaEtJRkt0Y3A2QmsweVV4cHhNWUxTdjEzU2VhZ0N2T0ZDTzN0M0lkcG1rc0x0TVQ4SE9CajF6Uy1Md2VwX0E2WkN6aEluTl9SdktUQU9SaEpUNGN2eC1uZTNWcGpmNzBUTmdwMkdOdXh3?oc=5",
-      "source": "Google News:ROST",
+      "symbol": "YETI",
+      "short": "YETI — YETI (NYSE:YETI) Hits New 12-Month Low - Here's Why - MarketBeat",
+      "detail": "YETI\n重點：新聞\n標題：YETI (NYSE:YETI) Hits New 12-Month Low - Here's Why - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTW5oeElvUUtjbjc4Y21yUE10RGZIWklGMVZmVlZsOGpsNzhNbkZhS2F1OF9MTkhvNXA1WHFNSERRLWROdGRXNlBsZW9ramtNUTVManZBUFd4LVc2aFRYTERNMjNScWtSM1N2WU5najVHZVo0dDJpbEpDTE16ZXpFOXUwRk0xcWdYbW8wZ04zTEcxUkJtY3gtLUNIY3NySEJGOXpwNE01SldKU…\n來源：Google News:YETI",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTW5oeElvUUtjbjc4Y21yUE10RGZIWklGMVZmVlZsOGpsNzhNbkZhS2F1OF9MTkhvNXA1WHFNSERRLWROdGRXNlBsZW9ramtNUTVManZBUFd4LVc2aFRYTERNMjNScWtSM1N2WU5najVHZVo0dDJpbEpDTE16ZXpFOXUwRk0xcWdYbW8wZ04zTEcxUkJtY3gtLUNIY3NySEJGOXpwNE01SldKUQ?oc=5",
+      "source": "Google News:YETI",
       "kind": "news"
     }
   ]
