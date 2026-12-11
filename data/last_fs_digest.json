@@ -1,52 +1,97 @@
 {
-  "title": "FS新聞 12-11 03:08",
-  "list_name": "FirstScreen_2026-12-11_030818_comma.txt",
-  "created_at": "2026-12-11T03:08:25.651057+00:00",
+  "title": "FS新聞 12-11 15:28",
+  "list_name": "FirstScreen_2026-12-11_152838_comma.txt",
+  "created_at": "2026-12-11T15:28:44.824725+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
       "symbol": "AEO",
-      "short": "AEO — AEO Inc. Declares a Regular Quarterly Dividend of $0.125 Per Share",
-      "detail": "AEO\n重點：新聞\n標題：AEO Inc. Declares a Regular Quarterly Dividend of $0.125 Per Share\n摘要：PITTSBURGH, December 10, 2026--American Eagle Outfitters, Inc. (NYSE: AEO) announced a quarterly cash dividend of $0.125 per share. The dividend was declared on December 10, 2026 and is payable on January 22, 2027 to stockholders of record at the close of business on January 8, …\n來源：Yahoo Finance:AEO\n其他：AEO Inc. Declares a Regular Quarterly Dividend of $0.125 Pe…",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/aeo-inc-declares-regular-quarterly-211500787.html?.tsrc=rss",
-      "source": "Yahoo Finance:AEO",
+      "short": "AEO — American Eagle Outfitters, Inc. (NYSE:AEO) to Issue Quarterly Dividend of $0.12 - Marke…",
+      "detail": "AEO\n重點：新聞\n標題：American Eagle Outfitters, Inc. (NYSE:AEO) to Issue Quarterly Dividend of $0.12 - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNlJDM29OZmQ1V1ZWeXZLdDNoYXVGbmJRZHdJNjk5b2k0TmpvQnlvV2xaNjRvaS1DQXJsMkpsSV91NGoycElfRDNKWE4wcXdobldVRG8xTGtoZlBJY2JjNHd2RTZjbEx4QVZUdnZLc3JHRktHLTlhYmRCaU9jV2NzQTNka3B2d0dkdUpsUWlIbnFWc1Vna2tBbmhVSG1xNkx1UGZDTHVLdjF2M…\n來源：Google News:AEO",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNlJDM29OZmQ1V1ZWeXZLdDNoYXVGbmJRZHdJNjk5b2k0TmpvQnlvV2xaNjRvaS1DQXJsMkpsSV91NGoycElfRDNKWE4wcXdobldVRG8xTGtoZlBJY2JjNHd2RTZjbEx4QVZUdnZLc3JHRktHLTlhYmRCaU9jV2NzQTNka3B2d0dkdUpsUWlIbnFWc1Vna2tBbmhVSG1xNkx1UGZDTHVLdjF2M21QNHVMN1hhZ0QyNVV6azBpZkNSU3BkZkdOYkZoUTNWcmVnNzl1VWc?oc=5",
+      "source": "Google News:AEO",
       "kind": "news"
     },
     {
       "n": 2,
-      "symbol": "BHP",
-      "short": "BHP — Vicuña Project Approval Could Be A Game Changer For BHP Stock (ASX:BHP) - Simply Wall St",
-      "detail": "BHP\n重點：新聞\n標題：Vicuña Project Approval Could Be A Game Changer For BHP Stock (ASX:BHP) - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPajlRRVNpRERRT3ZLUWNxTHhFSnFRU2V0bFhtUHM2eDkyeDk4VnFBWWRCRVRoZTNyLXNhMV9jRENQMWV4YWNvZDVHc0s3Y01iTVBZa3JaRml4MC1pVzlIbEtUY3d4MVBBcXotVGpha0VPTEJNcy1WRGluTmdfLU0xMV9zY1BHTGNuUmJ5SVVKWV90QzlTLVptdG5kTUFqUlR1TVdORWhpVHctZ…\n來源：Google News:BHP",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPajlRRVNpRERRT3ZLUWNxTHhFSnFRU2V0bFhtUHM2eDkyeDk4VnFBWWRCRVRoZTNyLXNhMV9jRENQMWV4YWNvZDVHc0s3Y01iTVBZa3JaRml4MC1pVzlIbEtUY3d4MVBBcXotVGpha0VPTEJNcy1WRGluTmdfLU0xMV9zY1BHTGNuUmJ5SVVKWV90QzlTLVptdG5kTUFqUlR1TVdORWhpVHctZnlqYkUzcDRILWZYYm1MelhVQWtUYUxsQzF4WVM1cTQ0dWLSAdIBQVVfeXFMUDg2dGQtLWVTWHVWS0VwWVh0ODg0QVVMd25tMjJpaXJxVF93ZUY0NlRSNXFfaUtQNG9UVEVHWFhrMlNDRG5RTWE3TGt4WUEydW9sa0I3ZzQ5UGxuZzU5MVZ0NWk5aklhbzNKR1djRmkzejRsZ2Y3MFh0VkU5cnA1Y2ZmOUJabURrNllyQ1h3alZaYWZQcHROWUh1OVB5U09vcGtLUzRvb0N4N3NpeU9oYkEtSkswX1hwZ0MtSW90SW9fVGRzTmxINnZ4UWlOOXRpa1JB?oc=5",
-      "source": "Google News:BHP",
+      "symbol": "ALSN",
+      "short": "ALSN — Allison Transmission and Huta Stalowa Wola S.A. Enter Agreement to Localize Production …",
+      "detail": "ALSN\n重點：新聞\n標題：Allison Transmission and Huta Stalowa Wola S.A. Enter Agreement to Localize Production of Cross-Drive Transmissions in Poland\n摘要：Allison Transmission Holdings, Inc. (NYSE: ALSN) (\"Allison\"), a global leader in high-performance mobility and work solutions, and Huta Stalowa Wola S.A. (HSW), a subsidiary of Polska Grupa Zbrojeniowa S.A. (PGZ) and a leading Polish manufacturer of combat vehicles, today announ…\n來源：Yahoo Finance:ALSN",
+      "url": "https://finance.yahoo.com/technology/articles/allison-transmission-huta-stalowa-wola-133000135.html?.tsrc=rss",
+      "source": "Yahoo Finance:ALSN",
       "kind": "news"
     },
     {
       "n": 3,
-      "symbol": "CRM",
-      "short": "CRM — 業績／指引：Salesforce vs ServiceNow valuation: which stock offers better value now",
-      "detail": "CRM\n重點：業績／指引\n標題：Salesforce vs ServiceNow valuation: which stock offers better value now\n摘要：Investing.com -- On today’s numbers, Salesforce Inc (CRM) is the cheaper stock on earnings and cash flow. ServiceNow Inc (NOW) is the faster grower and has the bigger rebound upside in analyst targets. Prices are from Dec 10, 2026, 3:07 PM EST. News on what drove the selloff has…\n來源：Yahoo Finance:CRM",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-vs-servicenow-valuation-stock-205527195.html?.tsrc=rss",
-      "source": "Yahoo Finance:CRM",
+      "symbol": "ANET",
+      "short": "ANET — Can Arista's Advanced Cloud Networking Offerings Drive Future Growth?",
+      "detail": "ANET\n重點：新聞\n標題：Can Arista's Advanced Cloud Networking Offerings Drive Future Growth?\n摘要：ANET's EOS, CloudVision and CloudEOS help manage networking across data centers and cloud environments.\n來源：Yahoo Finance:ANET",
+      "url": "https://finance.yahoo.com/technology/articles/aristas-advanced-cloud-networking-offerings-135300983.html?.tsrc=rss",
+      "source": "Yahoo Finance:ANET",
       "kind": "news"
     },
     {
       "n": 4,
-      "symbol": "NTNX",
-      "short": "NTNX — Will Expanded DRaaS Partnership Change Nutanix (NTNX) Stock Narrative - Simply Wall St",
-      "detail": "NTNX\n重點：新聞\n標題：Will Expanded DRaaS Partnership Change Nutanix (NTNX) Stock Narrative - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPZHBKWHNZdmZkcGl3RzR6SklTSDB4VFNlQW9DaEp2RHRfVGtkOGNmbTFWZXd5TDJmdmZVanVMbVpScmJwZ1lLS3NSdDluSkR5NWw5TVhWOUhZQUxQNHBPbGtZM0xQbGVFazd6STJnVjBGXzRNZ3U4UXhoU01nbmFtWUowdW50MUMxZXI3OGctVE5RVTFJYVhNOUVRajVGOXpuRldLSGRCSFNGd…\n來源：Google News:NTNX",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZHBKWHNZdmZkcGl3RzR6SklTSDB4VFNlQW9DaEp2RHRfVGtkOGNmbTFWZXd5TDJmdmZVanVMbVpScmJwZ1lLS3NSdDluSkR5NWw5TVhWOUhZQUxQNHBPbGtZM0xQbGVFazd6STJnVjBGXzRNZ3U4UXhoU01nbmFtWUowdW50MUMxZXI3OGctVE5RVTFJYVhNOUVRajVGOXpuRldLSGRCSFNGd3czTlFlM3cwamxJeF9kSFVkWVFDQWI5RVow0gHKAUFVX3lxTFBSYnEtSElvWXNPSHN2Ry04QVN2emlsbW9OdEwxQXdkTHBKTDBYNXZPY0F4cHBFTFNOWDhPdzJSNGlrS0IxMVBwT1FrWV9HWlIzUnBuVkhCN2I2NENjRlNxZlEySjlNbFBUTFlNRm9Wamp6d3paY2F2djZzVjc4b1cxcDBucTM4NjM4dFFGS1hQVjZmeUF3UXRBcnZ2eE1ZWTdZNS1QQWJsQlp2S1ltZGNIMGtPbjUyWlA2bHY5YTlJS0lQY2ZIQmgyenc?oc=5",
-      "source": "Google News:NTNX",
+      "symbol": "BHP",
+      "short": "BHP — Jefferies Financial Group Upgrades BHP Group (NYSE:BHP) to \"Buy\" - MarketBeat",
+      "detail": "BHP\n重點：新聞\n標題：Jefferies Financial Group Upgrades BHP Group (NYSE:BHP) to \"Buy\" - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPUS0wVVphWlBmcEo2dGNJR2w1Z2pJSVZGYkNoQ1pXR21yMzhaZmdQLUtiQXBRWFhJV0V2dVIzalN5dXdzTjltUUhleDJrVjZPcEJEc1pkT3NYWWJFeGtKcnd2bll6c2JpUDh2LVIzS21BTVVKNFZCU2pOb2JQaFIxZHF0LVdsNTZvSWhKVWNWcjk0SEpOU0xlMjE0V2ZqN0YxR3JrME04UjZRM…\n來源：Google News:BHP",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUS0wVVphWlBmcEo2dGNJR2w1Z2pJSVZGYkNoQ1pXR21yMzhaZmdQLUtiQXBRWFhJV0V2dVIzalN5dXdzTjltUUhleDJrVjZPcEJEc1pkT3NYWWJFeGtKcnd2bll6c2JpUDh2LVIzS21BTVVKNFZCU2pOb2JQaFIxZHF0LVdsNTZvSWhKVWNWcjk0SEpOU0xlMjE0V2ZqN0YxR3JrME04UjZRMjBxYTVlQ1dqNFNpSmdEdmZHR1B6Yw?oc=5",
+      "source": "Google News:BHP",
       "kind": "news"
     },
     {
       "n": 5,
-      "symbol": "YETI",
-      "short": "YETI — YETI (NYSE:YETI) Hits New 12-Month Low - Here's Why - MarketBeat",
-      "detail": "YETI\n重點：新聞\n標題：YETI (NYSE:YETI) Hits New 12-Month Low - Here's Why - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTW5oeElvUUtjbjc4Y21yUE10RGZIWklGMVZmVlZsOGpsNzhNbkZhS2F1OF9MTkhvNXA1WHFNSERRLWROdGRXNlBsZW9ramtNUTVManZBUFd4LVc2aFRYTERNMjNScWtSM1N2WU5najVHZVo0dDJpbEpDTE16ZXpFOXUwRk0xcWdYbW8wZ04zTEcxUkJtY3gtLUNIY3NySEJGOXpwNE01SldKU…\n來源：Google News:YETI",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTW5oeElvUUtjbjc4Y21yUE10RGZIWklGMVZmVlZsOGpsNzhNbkZhS2F1OF9MTkhvNXA1WHFNSERRLWROdGRXNlBsZW9ramtNUTVManZBUFd4LVc2aFRYTERNMjNScWtSM1N2WU5najVHZVo0dDJpbEpDTE16ZXpFOXUwRk0xcWdYbW8wZ04zTEcxUkJtY3gtLUNIY3NySEJGOXpwNE01SldKUQ?oc=5",
-      "source": "Google News:YETI",
+      "symbol": "BKNG",
+      "short": "BKNG — AI相關：Booking Holdings: AI Needs Booking More Than Booking Fears AI (NASDAQ:BKNG) - Seeking A…",
+      "detail": "BKNG\n重點：AI相關\n標題：Booking Holdings: AI Needs Booking More Than Booking Fears AI (NASDAQ:BKNG) - Seeking Alpha\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOUEVFNkNvNGdiUEViWmVOZDgxakk1WldvT2cxeWY0WWRtQlJmeHAzTE84SFhEU09DbGxMRXVkcDRUd2cyQUtKRG5RTEtUQUxtSkp1bUphZkpEODJBNTlVd2RfVHpDejNRNWxxT2Fhd010d2loa05xcEU0ckxmNUVuYUxxNFZMWWFDdnZBamotZmF6YnVIckRWSXJwTUwxU2pPQmhF?oc=5\" ta…\n來源：Google News:BKNG",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUEVFNkNvNGdiUEViWmVOZDgxakk1WldvT2cxeWY0WWRtQlJmeHAzTE84SFhEU09DbGxMRXVkcDRUd2cyQUtKRG5RTEtUQUxtSkp1bUphZkpEODJBNTlVd2RfVHpDejNRNWxxT2Fhd010d2loa05xcEU0ckxmNUVuYUxxNFZMWWFDdnZBamotZmF6YnVIckRWSXJwTUwxU2pPQmhF?oc=5",
+      "source": "Google News:BKNG",
+      "kind": "news"
+    },
+    {
+      "n": 6,
+      "symbol": "CRM",
+      "short": "CRM — AI相關：Why Salesforce, Inc. (CRM) Could Be One of the Best AI Stocks to Buy After the Selloff",
+      "detail": "CRM\n重點：AI相關\n標題：Why Salesforce, Inc. (CRM) Could Be One of the Best AI Stocks to Buy After the Selloff\n摘要：We just published our list, 10 Blue-Chip Stocks Smart Money Is Buying While Retail Investors Fall for This Market Trick, and Salesforce, Inc. ranked 6th on this list. Retail investors are increasingly pulling back from the US stock market as economic uncertainty, elevated valuat…\n來源：Yahoo Finance:CRM",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-salesforce-inc-crm-could-143205761.html?.tsrc=rss",
+      "source": "Yahoo Finance:CRM",
+      "kind": "news"
+    },
+    {
+      "n": 7,
+      "symbol": "EL",
+      "short": "EL — 業績／指引：Estée Lauder Companies (EL) Dropped, So What Is Drawing Attention Now?",
+      "detail": "EL\n重點：業績／指引\n標題：Estée Lauder Companies (EL) Dropped, So What Is Drawing Attention Now?\n摘要：Earnings Beat Puts Estée Lauder Back in Focus Estée Lauder Companies (EL) moved back onto investors’ radar after earnings surpassed Wall Street expectations and management issued a positive full-year adjusted EPS outlook tied to its Beauty Reimagined program. The company is emph…\n來源：Yahoo Finance:EL",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/est-e-lauder-companies-el-121219733.html?.tsrc=rss",
+      "source": "Yahoo Finance:EL",
+      "kind": "news"
+    },
+    {
+      "n": 8,
+      "symbol": "HP",
+      "short": "HP — Helmerich & Payne (NYSE:HP) Stock Rated \"Buy\" in New Coverage at The Goldman Sachs Grou…",
+      "detail": "HP\n重點：新聞\n標題：Helmerich & Payne (NYSE:HP) Stock Rated \"Buy\" in New Coverage at The Goldman Sachs Group - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeFpJV1pVODEyRlFVM21US2RLRW9fVlhMYjdwUV81dER0c1c0RTZlbHNxblZiQkZkV1VrQnlyVVB3RFowRDc5S0FRY2J1aDhDaEJkWWpuUVItXzQ3bUI4eDhNWm9YSHBFaFJ1NFVZaFhHY3hBU2VkdmdXdHRrVWtYSUkySG9hOVYwR204ajZwYjBCMU5qaVdSbW9CSlZVak14a3ZHcHhMd0FNR…\n來源：Google News:HP",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeFpJV1pVODEyRlFVM21US2RLRW9fVlhMYjdwUV81dER0c1c0RTZlbHNxblZiQkZkV1VrQnlyVVB3RFowRDc5S0FRY2J1aDhDaEJkWWpuUVItXzQ3bUI4eDhNWm9YSHBFaFJ1NFVZaFhHY3hBU2VkdmdXdHRrVWtYSUkySG9hOVYwR204ajZwYjBCMU5qaVdSbW9CSlZVak14a3ZHcHhMd0FNRFp5TW52ZWE1aWNzMVVfc3RxaFdhOXdBRWM0U0ozejN3UEtrbHhJMG96V0x6bDdqVmto?oc=5",
+      "source": "Google News:HP",
+      "kind": "news"
+    },
+    {
+      "n": 9,
+      "symbol": "TTE",
+      "short": "TTE — What Could TotalEnergies (ENXTPA:TTE) Risk In Germany's Offshore Wind Dispute?",
+      "detail": "TTE\n重點：新聞\n標題：What Could TotalEnergies (ENXTPA:TTE) Risk In Germany's Offshore Wind Dispute?\n摘要：TotalEnergies (ENXTPA:TTE) is preparing legal action against the German government over planned offshore wind policy reform affecting recent licenses. The disagreement centers on proposed rules that would place existing projects into direct competition with new state subsidized …\n來源：Yahoo Finance:TTE",
+      "url": "https://finance.yahoo.com/energy/articles/could-totalenergies-enxtpa-tte-risk-131519896.html?.tsrc=rss",
+      "source": "Yahoo Finance:TTE",
+      "kind": "news"
+    },
+    {
+      "n": 10,
+      "symbol": "WFRD",
+      "short": "WFRD — Weatherford International (NASDAQ:WFRD) Stock Picked Up by Analysts at The Goldman Sach…",
+      "detail": "WFRD\n重點：新聞\n標題：Weatherford International (NASDAQ:WFRD) Stock Picked Up by Analysts at The Goldman Sachs Group - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaTh5cFpfMkpIbnI3Xy1pLWlvS1dXSFVnSkpHMDNhTjViZlBHTTNyUldwdXhFRlctLVFsbFU0RFJ5Z3hkWDVuOVJnQnlyVERhZjdsRDNZRElBdWdBTlozRU9Dc1NJNms5dkRGV1lHdWxCMXNKc1J2ZDdqZ0VKX3VjbU83RVNJY2VvRC04MjFDQzQySkVDSkpaanZMMVJTS3FqYzhGejZ3MmNha…\n來源：Google News:WFRD",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaTh5cFpfMkpIbnI3Xy1pLWlvS1dXSFVnSkpHMDNhTjViZlBHTTNyUldwdXhFRlctLVFsbFU0RFJ5Z3hkWDVuOVJnQnlyVERhZjdsRDNZRElBdWdBTlozRU9Dc1NJNms5dkRGV1lHdWxCMXNKc1J2ZDdqZ0VKX3VjbU83RVNJY2VvRC04MjFDQzQySkVDSkpaanZMMVJTS3FqYzhGejZ3MmNhamNtRmxVeXpXemhSZm1oaHFXSXVkVGJrQ2tSN0xYNHZJX1VlektaVzJWUUtYdWVfYXZCcTlRdGRXZ0x3MW9OZkE?oc=5",
+      "source": "Google News:WFRD",
       "kind": "news"
     }
   ]
