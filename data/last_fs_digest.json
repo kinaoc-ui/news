@@ -1,7 +1,7 @@
 {
-  "title": "FS新聞 12-11 15:28",
-  "list_name": "FirstScreen_2026-12-11_152838_comma.txt",
-  "created_at": "2026-12-11T15:28:44.824725+00:00",
+  "title": "FS新聞 12-11 21:42",
+  "list_name": "FirstScreen_2026-12-11_214151_comma.txt",
+  "created_at": "2026-12-11T21:42:00.585606+00:00",
   "x_note": "",
   "items": [
     {
@@ -15,15 +15,6 @@
     },
     {
       "n": 2,
-      "symbol": "ALSN",
-      "short": "ALSN — Allison Transmission and Huta Stalowa Wola S.A. Enter Agreement to Localize Production …",
-      "detail": "ALSN\n重點：新聞\n標題：Allison Transmission and Huta Stalowa Wola S.A. Enter Agreement to Localize Production of Cross-Drive Transmissions in Poland\n摘要：Allison Transmission Holdings, Inc. (NYSE: ALSN) (\"Allison\"), a global leader in high-performance mobility and work solutions, and Huta Stalowa Wola S.A. (HSW), a subsidiary of Polska Grupa Zbrojeniowa S.A. (PGZ) and a leading Polish manufacturer of combat vehicles, today announ…\n來源：Yahoo Finance:ALSN",
-      "url": "https://finance.yahoo.com/technology/articles/allison-transmission-huta-stalowa-wola-133000135.html?.tsrc=rss",
-      "source": "Yahoo Finance:ALSN",
-      "kind": "news"
-    },
-    {
-      "n": 3,
       "symbol": "ANET",
       "short": "ANET — Can Arista's Advanced Cloud Networking Offerings Drive Future Growth?",
       "detail": "ANET\n重點：新聞\n標題：Can Arista's Advanced Cloud Networking Offerings Drive Future Growth?\n摘要：ANET's EOS, CloudVision and CloudEOS help manage networking across data centers and cloud environments.\n來源：Yahoo Finance:ANET",
@@ -32,21 +23,30 @@
       "kind": "news"
     },
     {
-      "n": 4,
+      "n": 3,
       "symbol": "BHP",
-      "short": "BHP — Jefferies Financial Group Upgrades BHP Group (NYSE:BHP) to \"Buy\" - MarketBeat",
-      "detail": "BHP\n重點：新聞\n標題：Jefferies Financial Group Upgrades BHP Group (NYSE:BHP) to \"Buy\" - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPUS0wVVphWlBmcEo2dGNJR2w1Z2pJSVZGYkNoQ1pXR21yMzhaZmdQLUtiQXBRWFhJV0V2dVIzalN5dXdzTjltUUhleDJrVjZPcEJEc1pkT3NYWWJFeGtKcnd2bll6c2JpUDh2LVIzS21BTVVKNFZCU2pOb2JQaFIxZHF0LVdsNTZvSWhKVWNWcjk0SEpOU0xlMjE0V2ZqN0YxR3JrME04UjZRM…\n來源：Google News:BHP",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUS0wVVphWlBmcEo2dGNJR2w1Z2pJSVZGYkNoQ1pXR21yMzhaZmdQLUtiQXBRWFhJV0V2dVIzalN5dXdzTjltUUhleDJrVjZPcEJEc1pkT3NYWWJFeGtKcnd2bll6c2JpUDh2LVIzS21BTVVKNFZCU2pOb2JQaFIxZHF0LVdsNTZvSWhKVWNWcjk0SEpOU0xlMjE0V2ZqN0YxR3JrME04UjZRMjBxYTVlQ1dqNFNpSmdEdmZHR1B6Yw?oc=5",
+      "short": "BHP — 宏觀：BHP Group (NYSE:BHP) Backs Major Copper Project Amid Cost Inflation - Kalkine Media",
+      "detail": "BHP\n重點：宏觀\n標題：BHP Group (NYSE:BHP) Backs Major Copper Project Amid Cost Inflation - Kalkine Media\n摘要：<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXhPQzdhbXZHai13bHljSjdEc2dhZHJ3ZDhaNW5XMWFFNEhzXzJXRVZ2WDd3WHU2RUZGaTFtTGs4c1NQOURjaGd6TXB1ZmlCUHdGaFNxYlptOGdtS0ZPS0Y2YkUxWWlsd0pyUDVPY200eVlpYkNjb3V2UE5aSFFLSnNBVy1BQjRPcWhteDVCdktRcVQwaTROamE2SEdnbHM4WG1KUlJwb3YtZ…\n來源：Google News:BHP",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXhPQzdhbXZHai13bHljSjdEc2dhZHJ3ZDhaNW5XMWFFNEhzXzJXRVZ2WDd3WHU2RUZGaTFtTGs4c1NQOURjaGd6TXB1ZmlCUHdGaFNxYlptOGdtS0ZPS0Y2YkUxWWlsd0pyUDVPY200eVlpYkNjb3V2UE5aSFFLSnNBVy1BQjRPcWhteDVCdktRcVQwaTROamE2SEdnbHM4WG1KUlJwb3YtZngxMVNDUmVjZk5GQUk?oc=5",
       "source": "Google News:BHP",
       "kind": "news"
     },
     {
-      "n": 5,
+      "n": 4,
       "symbol": "BKNG",
       "short": "BKNG — AI相關：Booking Holdings: AI Needs Booking More Than Booking Fears AI (NASDAQ:BKNG) - Seeking A…",
       "detail": "BKNG\n重點：AI相關\n標題：Booking Holdings: AI Needs Booking More Than Booking Fears AI (NASDAQ:BKNG) - Seeking Alpha\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOUEVFNkNvNGdiUEViWmVOZDgxakk1WldvT2cxeWY0WWRtQlJmeHAzTE84SFhEU09DbGxMRXVkcDRUd2cyQUtKRG5RTEtUQUxtSkp1bUphZkpEODJBNTlVd2RfVHpDejNRNWxxT2Fhd010d2loa05xcEU0ckxmNUVuYUxxNFZMWWFDdnZBamotZmF6YnVIckRWSXJwTUwxU2pPQmhF?oc=5\" ta…\n來源：Google News:BKNG",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUEVFNkNvNGdiUEViWmVOZDgxakk1WldvT2cxeWY0WWRtQlJmeHAzTE84SFhEU09DbGxMRXVkcDRUd2cyQUtKRG5RTEtUQUxtSkp1bUphZkpEODJBNTlVd2RfVHpDejNRNWxxT2Fhd010d2loa05xcEU0ckxmNUVuYUxxNFZMWWFDdnZBamotZmF6YnVIckRWSXJwTUwxU2pPQmhF?oc=5",
       "source": "Google News:BKNG",
+      "kind": "news"
+    },
+    {
+      "n": 5,
+      "symbol": "COF",
+      "short": "COF — 併購／交易、業績／指引：Capital One Financial Nears Post-Discover Earnings Target Ahead of Schedule, CEO Says",
+      "detail": "COF\n重點：併購／交易、業績／指引\n標題：Capital One Financial Nears Post-Discover Earnings Target Ahead of Schedule, CEO Says\n摘要：Capital One Financial (NYSE:COF) is approaching the earnings power it projected for after its Discover acquisition integration, Chairman and CEO Richard Fairbank said, even as the company continues to migrate customers and work to reverse a decline in the acquired card portfolio…\n來源：Yahoo Finance:COF",
+      "url": "https://www.marketbeat.com/instant-alerts/event-capital-one-financial-nears-post-discover-earnings-target-ahead-of-schedule-ceo-says-2026-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "source": "Yahoo Finance:COF",
       "kind": "news"
     },
     {
@@ -60,33 +60,51 @@
     },
     {
       "n": 7,
-      "symbol": "EL",
-      "short": "EL — 業績／指引：Estée Lauder Companies (EL) Dropped, So What Is Drawing Attention Now?",
-      "detail": "EL\n重點：業績／指引\n標題：Estée Lauder Companies (EL) Dropped, So What Is Drawing Attention Now?\n摘要：Earnings Beat Puts Estée Lauder Back in Focus Estée Lauder Companies (EL) moved back onto investors’ radar after earnings surpassed Wall Street expectations and management issued a positive full-year adjusted EPS outlook tied to its Beauty Reimagined program. The company is emph…\n來源：Yahoo Finance:EL",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/est-e-lauder-companies-el-121219733.html?.tsrc=rss",
-      "source": "Yahoo Finance:EL",
-      "kind": "news"
-    },
-    {
-      "n": 8,
       "symbol": "HP",
-      "short": "HP — Helmerich & Payne (NYSE:HP) Stock Rated \"Buy\" in New Coverage at The Goldman Sachs Grou…",
-      "detail": "HP\n重點：新聞\n標題：Helmerich & Payne (NYSE:HP) Stock Rated \"Buy\" in New Coverage at The Goldman Sachs Group - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeFpJV1pVODEyRlFVM21US2RLRW9fVlhMYjdwUV81dER0c1c0RTZlbHNxblZiQkZkV1VrQnlyVVB3RFowRDc5S0FRY2J1aDhDaEJkWWpuUVItXzQ3bUI4eDhNWm9YSHBFaFJ1NFVZaFhHY3hBU2VkdmdXdHRrVWtYSUkySG9hOVYwR204ajZwYjBCMU5qaVdSbW9CSlZVak14a3ZHcHhMd0FNR…\n來源：Google News:HP",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeFpJV1pVODEyRlFVM21US2RLRW9fVlhMYjdwUV81dER0c1c0RTZlbHNxblZiQkZkV1VrQnlyVVB3RFowRDc5S0FRY2J1aDhDaEJkWWpuUVItXzQ3bUI4eDhNWm9YSHBFaFJ1NFVZaFhHY3hBU2VkdmdXdHRrVWtYSUkySG9hOVYwR204ajZwYjBCMU5qaVdSbW9CSlZVak14a3ZHcHhMd0FNRFp5TW52ZWE1aWNzMVVfc3RxaFdhOXdBRWM0U0ozejN3UEtrbHhJMG96V0x6bDdqVmto?oc=5",
+      "short": "HP — UBS Group Has Lowered Expectations for Helmerich & Payne (NYSE:HP) Stock Price - Market…",
+      "detail": "HP\n重點：新聞\n標題：UBS Group Has Lowered Expectations for Helmerich & Payne (NYSE:HP) Stock Price - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNalVMMzd5QWJNb29TN3BvVTI4OWRpUUpnQlYwWFl1VWI2a1d6ZVhzejRTcW5tTE85ems1b3FYNjB2Q2JrZTI3VE5rNnB2b2RUWEtodGVRYU9Iblh4a0dLeWJiY3REWFl2WGdwWW1fa2lpa0llOTN0dmQzNkFjSy1LanByZDVNSzRiTEl6eml1Qy1La1ZVaW5NWk9JdHVrbUNEMmdlMXVkXzNia…\n來源：Google News:HP",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNalVMMzd5QWJNb29TN3BvVTI4OWRpUUpnQlYwWFl1VWI2a1d6ZVhzejRTcW5tTE85ems1b3FYNjB2Q2JrZTI3VE5rNnB2b2RUWEtodGVRYU9Iblh4a0dLeWJiY3REWFl2WGdwWW1fa2lpa0llOTN0dmQzNkFjSy1LanByZDVNSzRiTEl6eml1Qy1La1ZVaW5NWk9JdHVrbUNEMmdlMXVkXzNialFCd1BlTUtLLTQ4LW9yUDJhcUtmS1JwQXAwNll5QkpPOG5XYThQaVE?oc=5",
       "source": "Google News:HP",
       "kind": "news"
     },
     {
+      "n": 8,
+      "symbol": "MICC",
+      "short": "MICC — 併購／交易、業績／指引：Magnum Ice Cream Rises on Takeover Interest; RH Tumbles on Revenue Miss | Stock Movers",
+      "detail": "MICC\n重點：併購／交易、業績／指引\n標題：Magnum Ice Cream Rises on Takeover Interest; RH Tumbles on Revenue Miss | Stock Movers\n摘要：On this episode of Stock Movers: - RH (RH) shares tumble after the upscale furniture firm reported net revenue for the third quarter that missed the average analyst estimate. - Magnum Ice Cream Company (MICC) shares rise the most since May, after Reuters reported the firm has \"a…\n來源：Yahoo Finance:MICC",
+      "url": "https://finance.yahoo.com/video/magnum-ice-cream-rises-takeover-160344238.html?.tsrc=rss",
+      "source": "Yahoo Finance:MICC",
+      "kind": "news"
+    },
+    {
       "n": 9,
-      "symbol": "TTE",
-      "short": "TTE — What Could TotalEnergies (ENXTPA:TTE) Risk In Germany's Offshore Wind Dispute?",
-      "detail": "TTE\n重點：新聞\n標題：What Could TotalEnergies (ENXTPA:TTE) Risk In Germany's Offshore Wind Dispute?\n摘要：TotalEnergies (ENXTPA:TTE) is preparing legal action against the German government over planned offshore wind policy reform affecting recent licenses. The disagreement centers on proposed rules that would place existing projects into direct competition with new state subsidized …\n來源：Yahoo Finance:TTE",
-      "url": "https://finance.yahoo.com/energy/articles/could-totalenergies-enxtpa-tte-risk-131519896.html?.tsrc=rss",
-      "source": "Yahoo Finance:TTE",
+      "symbol": "MRK",
+      "short": "MRK — Merck (MRK) Surges on Positive Phase III Melanoma Vaccine Data",
+      "detail": "MRK\n重點：新聞\n標題：Merck (MRK) Surges on Positive Phase III Melanoma Vaccine Data\n摘要：Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter cna be downloaded here. The Gabelli Dividend Growth Fund was up 1.6% in the quarter, trailing the S&amp;P 500 Index’s 2.3% and the Russell 1000 Value Index’s 2.…\n來源：Yahoo Finance:MRK",
+      "url": "https://finance.yahoo.com/healthcare/articles/merck-mrk-surges-positive-phase-173045258.html?.tsrc=rss",
+      "source": "Yahoo Finance:MRK",
       "kind": "news"
     },
     {
       "n": 10,
+      "symbol": "OKTA",
+      "short": "OKTA — AI相關：ServiceNow vs. Okta: Which Enterprise Software Stock Is a Better Buy for 2027?",
+      "detail": "OKTA\n重點：AI相關\n標題：ServiceNow vs. Okta: Which Enterprise Software Stock Is a Better Buy for 2027?\n摘要：ServiceNow's AI platform serves about 8,700 enterprise customers, while Okta's identity platform counts more than 20,000 customers, but valuation gaps and risk profiles tell very different stories.\n來源：Yahoo Finance:OKTA",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/11/servicenow-vs-okta-which-enterprise-software-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "source": "Yahoo Finance:OKTA",
+      "kind": "news"
+    },
+    {
+      "n": 11,
+      "symbol": "PR",
+      "short": "PR — 併購／交易：Why Is Permian Resources (NYSE:PR) Up About 3.9% After Hours on a Reported 2.1 Billion …",
+      "detail": "PR\n重點：併購／交易\n標題：Why Is Permian Resources (NYSE:PR) Up About 3.9% After Hours on a Reported 2.1 Billion Dollar Delaware Basin Acquisition? - kalkine.ca\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQW1xMmhjeFh3TXlpNXhlS3JhTm13aWtNd2tkVGM0ZE1VMFg4bThhSGdYa3dnUHdKQWY1UmRtcFBqTGc5endWajdteVJxSm5pWGlNRFBRTk05SHA5RFNxeVV5Mk9tNjRNcXVQVk91cDNta25TSlA2eDhwclU3R1ZUOFR1bXJwUmdDZ3dNNUZfZWNReTgtN1NXNTFlX2Q5WHNUaFRHdlNwYUh3Z…\n來源：Google News:PR",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQW1xMmhjeFh3TXlpNXhlS3JhTm13aWtNd2tkVGM0ZE1VMFg4bThhSGdYa3dnUHdKQWY1UmRtcFBqTGc5endWajdteVJxSm5pWGlNRFBRTk05SHA5RFNxeVV5Mk9tNjRNcXVQVk91cDNta25TSlA2eDhwclU3R1ZUOFR1bXJwUmdDZ3dNNUZfZWNReTgtN1NXNTFlX2Q5WHNUaFRHdlNwYUh3ZU9zWDJWd3lOa3d3cnJtelRzRjY1RURZRVBrUnNHanExWHZ2d1ZLeTlrTFlrZlNxSmdfb0E?oc=5",
+      "source": "Google News:PR",
+      "kind": "news"
+    },
+    {
+      "n": 12,
       "symbol": "WFRD",
       "short": "WFRD — Weatherford International (NASDAQ:WFRD) Stock Picked Up by Analysts at The Goldman Sach…",
       "detail": "WFRD\n重點：新聞\n標題：Weatherford International (NASDAQ:WFRD) Stock Picked Up by Analysts at The Goldman Sachs Group - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaTh5cFpfMkpIbnI3Xy1pLWlvS1dXSFVnSkpHMDNhTjViZlBHTTNyUldwdXhFRlctLVFsbFU0RFJ5Z3hkWDVuOVJnQnlyVERhZjdsRDNZRElBdWdBTlozRU9Dc1NJNms5dkRGV1lHdWxCMXNKc1J2ZDdqZ0VKX3VjbU83RVNJY2VvRC04MjFDQzQySkVDSkpaanZMMVJTS3FqYzhGejZ3MmNha…\n來源：Google News:WFRD",
