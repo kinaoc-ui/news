@@ -1,29 +1,11 @@
 {
-  "title": "FS新聞 12-11 21:42",
-  "list_name": "FirstScreen_2026-12-11_214151_comma.txt",
-  "created_at": "2026-12-11T21:42:00.585606+00:00",
+  "title": "FS新聞 12-12 03:06",
+  "list_name": "FirstScreen_2026-12-12_030619_comma.txt",
+  "created_at": "2026-12-12T03:06:26.958081+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "AEO",
-      "short": "AEO — American Eagle Outfitters, Inc. (NYSE:AEO) to Issue Quarterly Dividend of $0.12 - Marke…",
-      "detail": "AEO\n重點：新聞\n標題：American Eagle Outfitters, Inc. (NYSE:AEO) to Issue Quarterly Dividend of $0.12 - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNlJDM29OZmQ1V1ZWeXZLdDNoYXVGbmJRZHdJNjk5b2k0TmpvQnlvV2xaNjRvaS1DQXJsMkpsSV91NGoycElfRDNKWE4wcXdobldVRG8xTGtoZlBJY2JjNHd2RTZjbEx4QVZUdnZLc3JHRktHLTlhYmRCaU9jV2NzQTNka3B2d0dkdUpsUWlIbnFWc1Vna2tBbmhVSG1xNkx1UGZDTHVLdjF2M…\n來源：Google News:AEO",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNlJDM29OZmQ1V1ZWeXZLdDNoYXVGbmJRZHdJNjk5b2k0TmpvQnlvV2xaNjRvaS1DQXJsMkpsSV91NGoycElfRDNKWE4wcXdobldVRG8xTGtoZlBJY2JjNHd2RTZjbEx4QVZUdnZLc3JHRktHLTlhYmRCaU9jV2NzQTNka3B2d0dkdUpsUWlIbnFWc1Vna2tBbmhVSG1xNkx1UGZDTHVLdjF2M21QNHVMN1hhZ0QyNVV6azBpZkNSU3BkZkdOYkZoUTNWcmVnNzl1VWc?oc=5",
-      "source": "Google News:AEO",
-      "kind": "news"
-    },
-    {
-      "n": 2,
-      "symbol": "ANET",
-      "short": "ANET — Can Arista's Advanced Cloud Networking Offerings Drive Future Growth?",
-      "detail": "ANET\n重點：新聞\n標題：Can Arista's Advanced Cloud Networking Offerings Drive Future Growth?\n摘要：ANET's EOS, CloudVision and CloudEOS help manage networking across data centers and cloud environments.\n來源：Yahoo Finance:ANET",
-      "url": "https://finance.yahoo.com/technology/articles/aristas-advanced-cloud-networking-offerings-135300983.html?.tsrc=rss",
-      "source": "Yahoo Finance:ANET",
-      "kind": "news"
-    },
-    {
-      "n": 3,
       "symbol": "BHP",
       "short": "BHP — 宏觀：BHP Group (NYSE:BHP) Backs Major Copper Project Amid Cost Inflation - Kalkine Media",
       "detail": "BHP\n重點：宏觀\n標題：BHP Group (NYSE:BHP) Backs Major Copper Project Amid Cost Inflation - Kalkine Media\n摘要：<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXhPQzdhbXZHai13bHljSjdEc2dhZHJ3ZDhaNW5XMWFFNEhzXzJXRVZ2WDd3WHU2RUZGaTFtTGs4c1NQOURjaGd6TXB1ZmlCUHdGaFNxYlptOGdtS0ZPS0Y2YkUxWWlsd0pyUDVPY200eVlpYkNjb3V2UE5aSFFLSnNBVy1BQjRPcWhteDVCdktRcVQwaTROamE2SEdnbHM4WG1KUlJwb3YtZ…\n來源：Google News:BHP",
@@ -32,16 +14,7 @@
       "kind": "news"
     },
     {
-      "n": 4,
-      "symbol": "BKNG",
-      "short": "BKNG — AI相關：Booking Holdings: AI Needs Booking More Than Booking Fears AI (NASDAQ:BKNG) - Seeking A…",
-      "detail": "BKNG\n重點：AI相關\n標題：Booking Holdings: AI Needs Booking More Than Booking Fears AI (NASDAQ:BKNG) - Seeking Alpha\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOUEVFNkNvNGdiUEViWmVOZDgxakk1WldvT2cxeWY0WWRtQlJmeHAzTE84SFhEU09DbGxMRXVkcDRUd2cyQUtKRG5RTEtUQUxtSkp1bUphZkpEODJBNTlVd2RfVHpDejNRNWxxT2Fhd010d2loa05xcEU0ckxmNUVuYUxxNFZMWWFDdnZBamotZmF6YnVIckRWSXJwTUwxU2pPQmhF?oc=5\" ta…\n來源：Google News:BKNG",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUEVFNkNvNGdiUEViWmVOZDgxakk1WldvT2cxeWY0WWRtQlJmeHAzTE84SFhEU09DbGxMRXVkcDRUd2cyQUtKRG5RTEtUQUxtSkp1bUphZkpEODJBNTlVd2RfVHpDejNRNWxxT2Fhd010d2loa05xcEU0ckxmNUVuYUxxNFZMWWFDdnZBamotZmF6YnVIckRWSXJwTUwxU2pPQmhF?oc=5",
-      "source": "Google News:BKNG",
-      "kind": "news"
-    },
-    {
-      "n": 5,
+      "n": 2,
       "symbol": "COF",
       "short": "COF — 併購／交易、業績／指引：Capital One Financial Nears Post-Discover Earnings Target Ahead of Schedule, CEO Says",
       "detail": "COF\n重點：併購／交易、業績／指引\n標題：Capital One Financial Nears Post-Discover Earnings Target Ahead of Schedule, CEO Says\n摘要：Capital One Financial (NYSE:COF) is approaching the earnings power it projected for after its Discover acquisition integration, Chairman and CEO Richard Fairbank said, even as the company continues to migrate customers and work to reverse a decline in the acquired card portfolio…\n來源：Yahoo Finance:COF",
@@ -50,16 +23,7 @@
       "kind": "news"
     },
     {
-      "n": 6,
-      "symbol": "CRM",
-      "short": "CRM — AI相關：Why Salesforce, Inc. (CRM) Could Be One of the Best AI Stocks to Buy After the Selloff",
-      "detail": "CRM\n重點：AI相關\n標題：Why Salesforce, Inc. (CRM) Could Be One of the Best AI Stocks to Buy After the Selloff\n摘要：We just published our list, 10 Blue-Chip Stocks Smart Money Is Buying While Retail Investors Fall for This Market Trick, and Salesforce, Inc. ranked 6th on this list. Retail investors are increasingly pulling back from the US stock market as economic uncertainty, elevated valuat…\n來源：Yahoo Finance:CRM",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-salesforce-inc-crm-could-143205761.html?.tsrc=rss",
-      "source": "Yahoo Finance:CRM",
-      "kind": "news"
-    },
-    {
-      "n": 7,
+      "n": 3,
       "symbol": "HP",
       "short": "HP — UBS Group Has Lowered Expectations for Helmerich & Payne (NYSE:HP) Stock Price - Market…",
       "detail": "HP\n重點：新聞\n標題：UBS Group Has Lowered Expectations for Helmerich & Payne (NYSE:HP) Stock Price - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNalVMMzd5QWJNb29TN3BvVTI4OWRpUUpnQlYwWFl1VWI2a1d6ZVhzejRTcW5tTE85ems1b3FYNjB2Q2JrZTI3VE5rNnB2b2RUWEtodGVRYU9Iblh4a0dLeWJiY3REWFl2WGdwWW1fa2lpa0llOTN0dmQzNkFjSy1LanByZDVNSzRiTEl6eml1Qy1La1ZVaW5NWk9JdHVrbUNEMmdlMXVkXzNia…\n來源：Google News:HP",
@@ -68,25 +32,16 @@
       "kind": "news"
     },
     {
-      "n": 8,
-      "symbol": "MICC",
-      "short": "MICC — 併購／交易、業績／指引：Magnum Ice Cream Rises on Takeover Interest; RH Tumbles on Revenue Miss | Stock Movers",
-      "detail": "MICC\n重點：併購／交易、業績／指引\n標題：Magnum Ice Cream Rises on Takeover Interest; RH Tumbles on Revenue Miss | Stock Movers\n摘要：On this episode of Stock Movers: - RH (RH) shares tumble after the upscale furniture firm reported net revenue for the third quarter that missed the average analyst estimate. - Magnum Ice Cream Company (MICC) shares rise the most since May, after Reuters reported the firm has \"a…\n來源：Yahoo Finance:MICC",
-      "url": "https://finance.yahoo.com/video/magnum-ice-cream-rises-takeover-160344238.html?.tsrc=rss",
-      "source": "Yahoo Finance:MICC",
+      "n": 4,
+      "symbol": "MDT",
+      "short": "MDT — 業績／指引：Medtronic Targets 5% Annual Growth Through 2030, With Robotics and Heart Tech in Focus",
+      "detail": "MDT\n重點：業績／指引\n標題：Medtronic Targets 5% Annual Growth Through 2030, With Robotics and Heart Tech in Focus\n摘要：Medtronic (NYSE:MDT) expects to deliver more than 5% annual organic revenue growth and high-single-digit normalized earnings-per-share growth through fiscal 2030, as it invests in cardiac ablation, surgical robotics and other medical technologies. At a company event in Charlotte…\n來源：Yahoo Finance:MDT",
+      "url": "https://www.marketbeat.com/instant-alerts/event-medtronic-targets-5-annual-growth-through-2030-with-robotics-and-heart-tech-in-focus-2026-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "source": "Yahoo Finance:MDT",
       "kind": "news"
     },
     {
-      "n": 9,
-      "symbol": "MRK",
-      "short": "MRK — Merck (MRK) Surges on Positive Phase III Melanoma Vaccine Data",
-      "detail": "MRK\n重點：新聞\n標題：Merck (MRK) Surges on Positive Phase III Melanoma Vaccine Data\n摘要：Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter cna be downloaded here. The Gabelli Dividend Growth Fund was up 1.6% in the quarter, trailing the S&amp;P 500 Index’s 2.3% and the Russell 1000 Value Index’s 2.…\n來源：Yahoo Finance:MRK",
-      "url": "https://finance.yahoo.com/healthcare/articles/merck-mrk-surges-positive-phase-173045258.html?.tsrc=rss",
-      "source": "Yahoo Finance:MRK",
-      "kind": "news"
-    },
-    {
-      "n": 10,
+      "n": 5,
       "symbol": "OKTA",
       "short": "OKTA — AI相關：ServiceNow vs. Okta: Which Enterprise Software Stock Is a Better Buy for 2027?",
       "detail": "OKTA\n重點：AI相關\n標題：ServiceNow vs. Okta: Which Enterprise Software Stock Is a Better Buy for 2027?\n摘要：ServiceNow's AI platform serves about 8,700 enterprise customers, while Okta's identity platform counts more than 20,000 customers, but valuation gaps and risk profiles tell very different stories.\n來源：Yahoo Finance:OKTA",
@@ -95,21 +50,12 @@
       "kind": "news"
     },
     {
-      "n": 11,
-      "symbol": "PR",
-      "short": "PR — 併購／交易：Why Is Permian Resources (NYSE:PR) Up About 3.9% After Hours on a Reported 2.1 Billion …",
-      "detail": "PR\n重點：併購／交易\n標題：Why Is Permian Resources (NYSE:PR) Up About 3.9% After Hours on a Reported 2.1 Billion Dollar Delaware Basin Acquisition? - kalkine.ca\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQW1xMmhjeFh3TXlpNXhlS3JhTm13aWtNd2tkVGM0ZE1VMFg4bThhSGdYa3dnUHdKQWY1UmRtcFBqTGc5endWajdteVJxSm5pWGlNRFBRTk05SHA5RFNxeVV5Mk9tNjRNcXVQVk91cDNta25TSlA2eDhwclU3R1ZUOFR1bXJwUmdDZ3dNNUZfZWNReTgtN1NXNTFlX2Q5WHNUaFRHdlNwYUh3Z…\n來源：Google News:PR",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQW1xMmhjeFh3TXlpNXhlS3JhTm13aWtNd2tkVGM0ZE1VMFg4bThhSGdYa3dnUHdKQWY1UmRtcFBqTGc5endWajdteVJxSm5pWGlNRFBRTk05SHA5RFNxeVV5Mk9tNjRNcXVQVk91cDNta25TSlA2eDhwclU3R1ZUOFR1bXJwUmdDZ3dNNUZfZWNReTgtN1NXNTFlX2Q5WHNUaFRHdlNwYUh3ZU9zWDJWd3lOa3d3cnJtelRzRjY1RURZRVBrUnNHanExWHZ2d1ZLeTlrTFlrZlNxSmdfb0E?oc=5",
-      "source": "Google News:PR",
-      "kind": "news"
-    },
-    {
-      "n": 12,
-      "symbol": "WFRD",
-      "short": "WFRD — Weatherford International (NASDAQ:WFRD) Stock Picked Up by Analysts at The Goldman Sach…",
-      "detail": "WFRD\n重點：新聞\n標題：Weatherford International (NASDAQ:WFRD) Stock Picked Up by Analysts at The Goldman Sachs Group - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaTh5cFpfMkpIbnI3Xy1pLWlvS1dXSFVnSkpHMDNhTjViZlBHTTNyUldwdXhFRlctLVFsbFU0RFJ5Z3hkWDVuOVJnQnlyVERhZjdsRDNZRElBdWdBTlozRU9Dc1NJNms5dkRGV1lHdWxCMXNKc1J2ZDdqZ0VKX3VjbU83RVNJY2VvRC04MjFDQzQySkVDSkpaanZMMVJTS3FqYzhGejZ3MmNha…\n來源：Google News:WFRD",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaTh5cFpfMkpIbnI3Xy1pLWlvS1dXSFVnSkpHMDNhTjViZlBHTTNyUldwdXhFRlctLVFsbFU0RFJ5Z3hkWDVuOVJnQnlyVERhZjdsRDNZRElBdWdBTlozRU9Dc1NJNms5dkRGV1lHdWxCMXNKc1J2ZDdqZ0VKX3VjbU83RVNJY2VvRC04MjFDQzQySkVDSkpaanZMMVJTS3FqYzhGejZ3MmNhamNtRmxVeXpXemhSZm1oaHFXSXVkVGJrQ2tSN0xYNHZJX1VlektaVzJWUUtYdWVfYXZCcTlRdGRXZ0x3MW9OZkE?oc=5",
-      "source": "Google News:WFRD",
+      "n": 6,
+      "symbol": "STRC",
+      "short": "STRC — 宏觀：Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About …",
+      "detail": "STRC\n重點：宏觀\n標題：Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else”\n摘要：Key TakeawaysStrategy fell 6% as bitcoin slid after the Fed’s rate hike, and TeraWulf fell too. Strategy pays 12% a year on its STRC preferred stock, so rising rates are a bigger risk than the quantum scare.\n來源：Yahoo Finance:STRC",
+      "url": "https://www.tikr.com/blog/strategy-sinks-6-as-bitcoin-extends-slide-after-hawkish-fed-saylor-says-worry-about-everything-else?ref=yahoofinance&tlnk=yf-261211-wx633qx8&.tsrc=rss",
+      "source": "Yahoo Finance:STRC",
       "kind": "news"
     }
   ]
