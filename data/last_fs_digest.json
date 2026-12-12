@@ -1,61 +1,25 @@
 {
-  "title": "FS新聞 12-12 03:06",
-  "list_name": "FirstScreen_2026-12-12_030619_comma.txt",
-  "created_at": "2026-12-12T03:06:26.958081+00:00",
+  "title": "FS新聞 12-12 14:58",
+  "list_name": "FirstScreen_2026-12-12_145713_comma.txt",
+  "created_at": "2026-12-12T14:58:37.381433+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "BHP",
-      "short": "BHP — 宏觀：BHP Group (NYSE:BHP) Backs Major Copper Project Amid Cost Inflation - Kalkine Media",
-      "detail": "BHP\n重點：宏觀\n標題：BHP Group (NYSE:BHP) Backs Major Copper Project Amid Cost Inflation - Kalkine Media\n摘要：<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXhPQzdhbXZHai13bHljSjdEc2dhZHJ3ZDhaNW5XMWFFNEhzXzJXRVZ2WDd3WHU2RUZGaTFtTGs4c1NQOURjaGd6TXB1ZmlCUHdGaFNxYlptOGdtS0ZPS0Y2YkUxWWlsd0pyUDVPY200eVlpYkNjb3V2UE5aSFFLSnNBVy1BQjRPcWhteDVCdktRcVQwaTROamE2SEdnbHM4WG1KUlJwb3YtZ…\n來源：Google News:BHP",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXhPQzdhbXZHai13bHljSjdEc2dhZHJ3ZDhaNW5XMWFFNEhzXzJXRVZ2WDd3WHU2RUZGaTFtTGs4c1NQOURjaGd6TXB1ZmlCUHdGaFNxYlptOGdtS0ZPS0Y2YkUxWWlsd0pyUDVPY200eVlpYkNjb3V2UE5aSFFLSnNBVy1BQjRPcWhteDVCdktRcVQwaTROamE2SEdnbHM4WG1KUlJwb3YtZngxMVNDUmVjZk5GQUk?oc=5",
-      "source": "Google News:BHP",
+      "symbol": "BDX",
+      "short": "BDX — 業績／指引：Becton, Dickinson and Company Sets 2030 Growth Targets, Plans $4 Billion in Buybacks",
+      "detail": "BDX\n重點：業績／指引\n標題：Becton, Dickinson and Company Sets 2030 Growth Targets, Plans $4 Billion in Buybacks\n摘要：Becton, Dickinson and Company (NYSE:BDX) outlined a long-term plan for revenue growth above 4%, expanding margins and higher cash flow at its 2026 Investor Day, as executives highlighted new medical devices, automation and drug-delivery products. Chief Financial Officer Vitor Ro…\n來源：Yahoo Finance:BDX",
+      "url": "https://www.marketbeat.com/instant-alerts/event-becton-dickinson-and-company-sets-2030-growth-targets-plans-4-billion-in-buybacks-2026-12-12/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "source": "Yahoo Finance:BDX",
       "kind": "news"
     },
     {
       "n": 2,
-      "symbol": "COF",
-      "short": "COF — 併購／交易、業績／指引：Capital One Financial Nears Post-Discover Earnings Target Ahead of Schedule, CEO Says",
-      "detail": "COF\n重點：併購／交易、業績／指引\n標題：Capital One Financial Nears Post-Discover Earnings Target Ahead of Schedule, CEO Says\n摘要：Capital One Financial (NYSE:COF) is approaching the earnings power it projected for after its Discover acquisition integration, Chairman and CEO Richard Fairbank said, even as the company continues to migrate customers and work to reverse a decline in the acquired card portfolio…\n來源：Yahoo Finance:COF",
-      "url": "https://www.marketbeat.com/instant-alerts/event-capital-one-financial-nears-post-discover-earnings-target-ahead-of-schedule-ceo-says-2026-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "source": "Yahoo Finance:COF",
-      "kind": "news"
-    },
-    {
-      "n": 3,
-      "symbol": "HP",
-      "short": "HP — UBS Group Has Lowered Expectations for Helmerich & Payne (NYSE:HP) Stock Price - Market…",
-      "detail": "HP\n重點：新聞\n標題：UBS Group Has Lowered Expectations for Helmerich & Payne (NYSE:HP) Stock Price - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNalVMMzd5QWJNb29TN3BvVTI4OWRpUUpnQlYwWFl1VWI2a1d6ZVhzejRTcW5tTE85ems1b3FYNjB2Q2JrZTI3VE5rNnB2b2RUWEtodGVRYU9Iblh4a0dLeWJiY3REWFl2WGdwWW1fa2lpa0llOTN0dmQzNkFjSy1LanByZDVNSzRiTEl6eml1Qy1La1ZVaW5NWk9JdHVrbUNEMmdlMXVkXzNia…\n來源：Google News:HP",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNalVMMzd5QWJNb29TN3BvVTI4OWRpUUpnQlYwWFl1VWI2a1d6ZVhzejRTcW5tTE85ems1b3FYNjB2Q2JrZTI3VE5rNnB2b2RUWEtodGVRYU9Iblh4a0dLeWJiY3REWFl2WGdwWW1fa2lpa0llOTN0dmQzNkFjSy1LanByZDVNSzRiTEl6eml1Qy1La1ZVaW5NWk9JdHVrbUNEMmdlMXVkXzNialFCd1BlTUtLLTQ4LW9yUDJhcUtmS1JwQXAwNll5QkpPOG5XYThQaVE?oc=5",
-      "source": "Google News:HP",
-      "kind": "news"
-    },
-    {
-      "n": 4,
-      "symbol": "MDT",
-      "short": "MDT — 業績／指引：Medtronic Targets 5% Annual Growth Through 2030, With Robotics and Heart Tech in Focus",
-      "detail": "MDT\n重點：業績／指引\n標題：Medtronic Targets 5% Annual Growth Through 2030, With Robotics and Heart Tech in Focus\n摘要：Medtronic (NYSE:MDT) expects to deliver more than 5% annual organic revenue growth and high-single-digit normalized earnings-per-share growth through fiscal 2030, as it invests in cardiac ablation, surgical robotics and other medical technologies. At a company event in Charlotte…\n來源：Yahoo Finance:MDT",
-      "url": "https://www.marketbeat.com/instant-alerts/event-medtronic-targets-5-annual-growth-through-2030-with-robotics-and-heart-tech-in-focus-2026-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "source": "Yahoo Finance:MDT",
-      "kind": "news"
-    },
-    {
-      "n": 5,
-      "symbol": "OKTA",
-      "short": "OKTA — AI相關：ServiceNow vs. Okta: Which Enterprise Software Stock Is a Better Buy for 2027?",
-      "detail": "OKTA\n重點：AI相關\n標題：ServiceNow vs. Okta: Which Enterprise Software Stock Is a Better Buy for 2027?\n摘要：ServiceNow's AI platform serves about 8,700 enterprise customers, while Okta's identity platform counts more than 20,000 customers, but valuation gaps and risk profiles tell very different stories.\n來源：Yahoo Finance:OKTA",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/11/servicenow-vs-okta-which-enterprise-software-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "source": "Yahoo Finance:OKTA",
-      "kind": "news"
-    },
-    {
-      "n": 6,
-      "symbol": "STRC",
-      "short": "STRC — 宏觀：Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About …",
-      "detail": "STRC\n重點：宏觀\n標題：Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else”\n摘要：Key TakeawaysStrategy fell 6% as bitcoin slid after the Fed’s rate hike, and TeraWulf fell too. Strategy pays 12% a year on its STRC preferred stock, so rising rates are a bigger risk than the quantum scare.\n來源：Yahoo Finance:STRC",
-      "url": "https://www.tikr.com/blog/strategy-sinks-6-as-bitcoin-extends-slide-after-hawkish-fed-saylor-says-worry-about-everything-else?ref=yahoofinance&tlnk=yf-261211-wx633qx8&.tsrc=rss",
-      "source": "Yahoo Finance:STRC",
+      "symbol": "BHP",
+      "short": "BHP — BHP Group (ASX:BHP) Could Be 17% Above Fair Value Following Vicuña Approval",
+      "detail": "BHP\n重點：新聞\n標題：BHP Group (ASX:BHP) Could Be 17% Above Fair Value Following Vicuña Approval\n摘要：BHP Group (ASX:BHP) has signed off on a final investment decision for Stage 1 of the Vicuña copper gold project in Argentina, committing US$4.3b to its 50% share alongside Lundin Mining. The Vicuña decision comes after a softer period for BHP Group’s shares. The stock is down ov…\n來源：Yahoo Finance:BHP",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bhp-group-asx-bhp-could-080957828.html?.tsrc=rss",
+      "source": "Yahoo Finance:BHP",
       "kind": "news"
     }
   ]
