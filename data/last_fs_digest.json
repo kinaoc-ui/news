@@ -1,7 +1,17 @@
 {
-  "title": "FS新聞 12-13 19:42",
-  "list_name": "FirstScreen_2026-12-13_194228_comma.txt",
-  "created_at": "2026-12-13T19:42:35.936141+00:00",
+  "title": "FS新聞 12-14 01:39",
+  "list_name": "FirstScreen_2026-12-14_013923_comma.txt",
+  "created_at": "2026-12-14T01:39:31.006658+00:00",
   "x_note": "",
-  "items": []
+  "items": [
+    {
+      "n": 1,
+      "symbol": "GPC",
+      "short": "GPC — 業績／指引：Genuine Parts Targets Debt Reduction, 4%–6% Growth After Motion Spinoff",
+      "detail": "GPC\n重點：業績／指引\n標題：Genuine Parts Targets Debt Reduction, 4%–6% Growth After Motion Spinoff\n摘要：Genuine Parts (NYSE:GPC) outlined plans to reduce debt, modernize its U.S. distribution network and pursue medium-term annual revenue growth of 4% to 6% as it prepares to separate its Motion industrial business in early February 2027. At the company’s 2026 investor day, CEO-elec…\n來源：Yahoo Finance:GPC",
+      "url": "https://www.marketbeat.com/instant-alerts/event-genuine-parts-targets-debt-reduction-46-growth-after-motion-spinoff-2026-12-13/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "source": "Yahoo Finance:GPC",
+      "kind": "news"
+    }
+  ]
 }
