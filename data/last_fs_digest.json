@@ -1,74 +1,38 @@
 {
-  "title": "FS新聞 12-15 19:41",
-  "list_name": "FirstScreen_2026-12-15_194127_comma.txt",
-  "created_at": "2026-12-15T19:41:35.827613+00:00",
+  "title": "FS新聞 12-16 00:55",
+  "list_name": "FirstScreen_2026-12-16_005457_comma.txt",
+  "created_at": "2026-12-16T00:55:03.890464+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "SLB",
-      "short": "SLB — SLB Expands Water Stewardship With New Global Clean Water Partnership",
-      "detail": "SLB\n重點：新聞\n標題：SLB Expands Water Stewardship With New Global Clean Water Partnership\n摘要：SLB partners with charity: water to target safe water access for 100,000 people by 2030, building on its water stewardship efforts.\n來源：Yahoo Finance:SLB\n其他：Is SLB Stock Overvalued At 20 Times Earnings?; Is SLB Stock Overvalued At 20 Times Earnings? - Trefis; SLB OneSubsea Awarded Sixth Consecutive Umbilical Contract …",
-      "url": "https://finance.yahoo.com/energy/articles/slb-expands-water-stewardship-global-154900584.html?.tsrc=rss",
-      "source": "Yahoo Finance:SLB",
-      "kind": "news"
-    },
-    {
-      "n": 2,
       "symbol": "ARCC",
-      "short": "ARCC — Is Ares Capital (NASDAQ:ARCC) Sliding 2.78% Today Because the Dividend Record Date Has …",
-      "detail": "ARCC\n重點：新聞\n標題：Is Ares Capital (NASDAQ:ARCC) Sliding 2.78% Today Because the Dividend Record Date Has Arrived? - Kalkine\n摘要：<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNSzdPTXlpWUFHWkttN3RUSFlDWll2Tldla2xCQ0JGcVoxZV9UeEhPZHAzdFJUc1QyaVNKMElBVVRRek9GQ3AzQ3JjQnZnX0owX3JiX2k0VjN2YmgxMWxvWEFJckdpWVpRaTFfMXpjVTBJRUszNmVUNEZHSWVLN3VYc0hueDhNSThCWWRHOXJabUl6NTYtR1dHU3h0Tmd6MHNPS2tocm1kNVZmS…\n來源：Google News:ARCC\n其他：Does the USD 0.48 Dividend Record Date Explain Ares Capital…; Weeks After Announcing the MidCap Financial Purchase, Ares …; Ahead of a Planned MidCap Financial Takeover, Ares Capital …",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSzdPTXlpWUFHWkttN3RUSFlDWll2Tldla2xCQ0JGcVoxZV9UeEhPZHAzdFJUc1QyaVNKMElBVVRRek9GQ3AzQ3JjQnZnX0owX3JiX2k0VjN2YmgxMWxvWEFJckdpWVpRaTFfMXpjVTBJRUszNmVUNEZHSWVLN3VYc0hueDhNSThCWWRHOXJabUl6NTYtR1dHU3h0Tmd6MHNPS2tocm1kNVZmSWk1clhLLUMzc2ZyNHc3bi1PSzNPZEo4ZXBjZ3dDZ3g5VTBQZw?oc=5",
+      "short": "ARCC — Does the USD 0.48 Dividend Record Date Explain Ares Capital (NASDAQ:ARCC) Falling 2.78%…",
+      "detail": "ARCC\n重點：新聞\n標題：Does the USD 0.48 Dividend Record Date Explain Ares Capital (NASDAQ:ARCC) Falling 2.78% Today? - kalkine.ca\n摘要：<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQMUt1OVlHOWNMSUtDLVJQcWdBQlg1TmZUdERuTXpuaFdGOVRXWEpMeWxRREl2aUM2ZUhMdzBrZlItYnBSTUI2R2RfdFFmMkVhbDdwdmxWeVNSdk5aUjRNbFdGQVJuNjJ4dDVQRFBLeW53V21uaWlFOUg0ZzdFNDJIOXh3Rm93QUtyTmM3N3VmTUlTSzFnY1hmWjE5a1NaN0JSaENtbjRJT214c…\n來源：Google News:ARCC\n其他：Is the USD 0.48 Dividend Record Date Why Ares Capital (NASD…",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMUt1OVlHOWNMSUtDLVJQcWdBQlg1TmZUdERuTXpuaFdGOVRXWEpMeWxRREl2aUM2ZUhMdzBrZlItYnBSTUI2R2RfdFFmMkVhbDdwdmxWeVNSdk5aUjRNbFdGQVJuNjJ4dDVQRFBLeW53V21uaWlFOUg0ZzdFNDJIOXh3Rm93QUtyTmM3N3VmTUlTSzFnY1hmWjE5a1NaN0JSaENtbjRJT214cV82VkNZdjlTN0w4bjNaemYxNUpEZ2NQZDNDdFE?oc=5",
       "source": "Google News:ARCC",
       "kind": "news"
     },
     {
+      "n": 2,
+      "symbol": "IRDM",
+      "short": "IRDM — 併購／交易：RKLB, IRDM Stocks Edge Higher After FCC Clears Rocket Lab's $8B Iridium Takeover",
+      "detail": "IRDM\n重點：併購／交易\n標題：RKLB, IRDM Stocks Edge Higher After FCC Clears Rocket Lab's $8B Iridium Takeover\n摘要：The FCC approval covers the company’s acquisition of Iridium’s licenses covering 8 megahertz of L-band spectrum for direct-to-device services, its operational constellation of 66 low-Earth-orbit satellites and associated ground facilities.\n來源：Yahoo Finance:IRDM\n其他：FCC Approves Rocket Lab’s Acquisition of Iridium Communicat…",
+      "url": "https://stocktwits.com/news-articles/markets/equity/rklb-stock-edges-higher-after-fcc-clears-8-b-iridium-takeover/cN5yhqMRabU?.tsrc=rss",
+      "source": "Yahoo Finance:IRDM",
+      "kind": "news"
+    },
+    {
       "n": 3,
-      "symbol": "MRK",
-      "short": "MRK — Merck (NYSE:MRK) Stock: Today's Ex-Date for the USD 0.88 Dividend as Sales Climb 5% to …",
-      "detail": "MRK\n重點：新聞\n標題：Merck (NYSE:MRK) Stock: Today's Ex-Date for the USD 0.88 Dividend as Sales Climb 5% to USD 18.1 Billion - Kalkine\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVzRvQTdpV29KcEpkcGEySDBxVVBtLU01THppU2E3N0xWeFhrc2hqTDZmRGhSUXNmSXNoX1NraVNGd0RYX1RHdm9UaFEtYllreEd0NlVLOEZzaXJRelJzR2Q0V05GallBZ1RiVHJjdmVicXhiaE9SWHhyOXIwYWhTZjR2WkstSFVNeHh5c0c2TU1sWWJoT2JvbG5aVS1URkxPYloycGlzcElTa…\n來源：Google News:MRK\n其他：Merck (NYSE:MRK) Stock: Ex-Dividend Today on USD 0.88 Payou…; Gilead, Merck Gain FDA, EMA Review for Once-Weekly HIV Pill; Merck’s Tulisokibart Met Primary and Ranked Secondary Endpo…",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVzRvQTdpV29KcEpkcGEySDBxVVBtLU01THppU2E3N0xWeFhrc2hqTDZmRGhSUXNmSXNoX1NraVNGd0RYX1RHdm9UaFEtYllreEd0NlVLOEZzaXJRelJzR2Q0V05GallBZ1RiVHJjdmVicXhiaE9SWHhyOXIwYWhTZjR2WkstSFVNeHh5c0c2TU1sWWJoT2JvbG5aVS1URkxPYloycGlzcElTak5yVEgtejQtNWR5bkxZOTVyTGZlM185aVc0bVNJb2Nyd0xtNWxOa2VJa0FR?oc=5",
-      "source": "Google News:MRK",
+      "symbol": "BXSL",
+      "short": "BXSL — Blackstone Secured Lending Fund (NYSE:BXSL) Sets New 12-Month Low - What's Next? - Mark…",
+      "detail": "BXSL\n重點：新聞\n標題：Blackstone Secured Lending Fund (NYSE:BXSL) Sets New 12-Month Low - What's Next? - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNMFlnNndMaDRCWWR3dU1lV2tqMWtrUFFXUmtUc3VQUE5tdFZ1eElpSWVrVkwwaDc5MktjZkdraTdoRFF1VF9EQi1rWWhfbkU1Q1hrZ21jQUdGMjNCSmxibWJOdXdpajU4eHlCa3VYTzZxUmpSNUNPRW1faTAxUVgyTUtqUGQzc3pHQUw1Q0RSN0hwOU1SaHB5YVpqNlBIZ1BrTW5XOXU3Y0Rvc…\n來源：Google News:BXSL",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMFlnNndMaDRCWWR3dU1lV2tqMWtrUFFXUmtUc3VQUE5tdFZ1eElpSWVrVkwwaDc5MktjZkdraTdoRFF1VF9EQi1rWWhfbkU1Q1hrZ21jQUdGMjNCSmxibWJOdXdpajU4eHlCa3VYTzZxUmpSNUNPRW1faTAxUVgyTUtqUGQzc3pHQUw1Q0RSN0hwOU1SaHB5YVpqNlBIZ1BrTW5XOXU3Y0RvcUhtMkJ2TnZuc2swbXh4QXR5Q1NacExGYTdFNk1BYWV4NXVWWnM?oc=5",
+      "source": "Google News:BXSL",
       "kind": "news"
     },
     {
       "n": 4,
-      "symbol": "A",
-      "short": "A — MicroStrategy Shareholders Are Paying $3.7 Billion to Fix a Stock Sale Gone Wrong",
-      "detail": "A\n重點：新聞\n標題：MicroStrategy Shareholders Are Paying $3.7 Billion to Fix a Stock Sale Gone Wrong\n摘要：MicroStrategy admits it oversold STRC. Common shareholders now fund a $3.7B buyback as Bitcoin buying shrinks.\n來源：Yahoo Finance:STRC\n其他：Earnings Growth & Price Strength Make Target (TGT) a Stock …",
-      "url": "https://beincrypto.com/microstrategy-shareholders-pay-strc-buyback/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "source": "Yahoo Finance:STRC",
-      "kind": "news"
-    },
-    {
-      "n": 5,
-      "symbol": "HCA",
-      "short": "HCA — HCA Healthcare (HCA) Stock May Be 47% Undervalued As Fraud Probe Follows Outlook Cut - …",
-      "detail": "HCA\n重點：新聞\n標題：HCA Healthcare (HCA) Stock May Be 47% Undervalued As Fraud Probe Follows Outlook Cut - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQV2wwYkdOeVNWZEk5R0IzTlAyQzJVdGQtTk41MzRld2Nyb3hiZlhYdEN6RERzT3lQbTNSdDBicGtoMDlsWlRyODdvSWE0N29zYWprellfeW1BUzhDSlJQU2FPanBpMmlUTFpDUkprMzFTbG1OMkYwMjBLMzM4S05sMFppeXk1eWVQdFdRX2VNR1YtSjZnWmh1WkJCOUdUekJGTTUxYW15dU4zU…\n來源：Google News:HCA\n其他：HCA Healthcare (NYSE:HCA) Trades Ex-Dividend Today on a USD…",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV2wwYkdOeVNWZEk5R0IzTlAyQzJVdGQtTk41MzRld2Nyb3hiZlhYdEN6RERzT3lQbTNSdDBicGtoMDlsWlRyODdvSWE0N29zYWprellfeW1BUzhDSlJQU2FPanBpMmlUTFpDUkprMzFTbG1OMkYwMjBLMzM4S05sMFppeXk1eWVQdFdRX2VNR1YtSjZnWmh1WkJCOUdUekJGTTUxYW15dU4zUlYxWHZOQVd5b2lIN1d4LV9vLW15a1JDMzVkRnpIanNZMlHSAdIBQVVfeXFMT0ZuQ3RFRnVXX2gwU0RRWHRyM3pDcHRWTVRnOFBlSHJyNFlva04tdllCRHZUY1dCbFN1eTlDVXdXaVAtRFdJbUZaM3dwdUYyTVFVa2l2X0xra0R4OUZkYVR1b3FxdUZ0ak0xR2N4clZROWtxWW03Rl9OT2xZc2VUNVZKTDJ6X0QyaEpwTEZIYXdaT3ozR284ZkhEUDgzSmt2Ql9wbW1WQUxfaENHT0VGenNsdXhldDVpZTJNRGp3Tzk3YUZ0RUM0a09DNmJ5aGcxNFl3?oc=5",
-      "source": "Google News:HCA",
-      "kind": "news"
-    },
-    {
-      "n": 6,
-      "symbol": "STRC",
-      "short": "STRC — Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
-      "detail": "STRC\n重點：新聞\n標題：Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying\n摘要：Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant.\n來源：Yahoo Finance:STRC\n其他：MicroStrategy Shareholders Are Paying $3.7 Billion to Fix a…",
-      "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying?.tsrc=rss",
-      "source": "Yahoo Finance:STRC",
-      "kind": "news"
-    },
-    {
-      "n": 7,
-      "symbol": "ANET",
-      "short": "ANET — AI相關：Continued Strength in AI and Cloud Networking Infrastructure Demand Fueled Arista Netwo…",
-      "detail": "ANET\n重點：AI相關\n標題：Continued Strength in AI and Cloud Networking Infrastructure Demand Fueled Arista Networks’ (ANET) Outperformance\n摘要：Brown Advisory, an investment management company, released its third-quarter 2026 investor letter for “Brown Advisory Large-Cap Growth Strategy.” The letter can be downloaded here. The Strategy outperformed its benchmark during the quarter, returning 3.2%, net of fees, compared …\n來源：Yahoo Finance:ANET",
-      "url": "https://finance.yahoo.com/technology/articles/continued-strength-ai-cloud-networking-142727410.html?.tsrc=rss",
-      "source": "Yahoo Finance:ANET",
-      "kind": "news"
-    },
-    {
-      "n": 8,
       "symbol": "COF",
       "short": "COF — 業績／指引：Zacks Industry Outlook Highlights Capital One Financial, Enova International and Encore…",
       "detail": "COF\n重點：業績／指引\n標題：Zacks Industry Outlook Highlights Capital One Financial, Enova International and Encore Capital\n摘要：COF, ENVA and ECPG stand out amid consumer lending headwinds, supported by business expansion, digital innovation and strong earnings growth prospects.\n來源：Yahoo Finance:COF",
@@ -77,7 +41,7 @@
       "kind": "news"
     },
     {
-      "n": 9,
+      "n": 5,
       "symbol": "CRM",
       "short": "CRM — AI相關：Salesforce (CRM) Ties Up With Google Cloud As Its AI Narrative Tests Value",
       "detail": "CRM\n重點：AI相關\n標題：Salesforce (CRM) Ties Up With Google Cloud As Its AI Narrative Tests Value\n摘要：Salesforce (CRM) just deepened its ties with Google Cloud through Geminiforce, plugging Salesforce, Slack and Tableau directly into Google’s Gemini agent, a move that could matter for how investors view Salesforce’s role in AI. That context lands in a tricky moment for Salesforc…\n來源：Yahoo Finance:CRM",
@@ -86,30 +50,66 @@
       "kind": "news"
     },
     {
+      "n": 6,
+      "symbol": "GH",
+      "short": "GH — Guardant Health Announces Partnership with Pheast Therapeutics to Guide Early Clinical …",
+      "detail": "GH\n重點：新聞\n標題：Guardant Health Announces Partnership with Pheast Therapeutics to Guide Early Clinical Development with Insights from Guardant Infinity™ Platform\n摘要：PALO ALTO, Calif., December 15, 2026--Guardant Health, Inc. (Nasdaq: GH), a leading precision oncology company, today announced a partnership with Pheast Therapeutics, a clinical-stage biotechnology company using the latest advances in cancer biology and antibody drug engineerin…\n來源：Yahoo Finance:GH",
+      "url": "https://finance.yahoo.com/healthcare/articles/guardant-health-announces-partnership-pheast-213000182.html?.tsrc=rss",
+      "source": "Yahoo Finance:GH",
+      "kind": "news"
+    },
+    {
+      "n": 7,
+      "symbol": "GSAT",
+      "short": "GSAT — Globalstar (NASDAQ:GSAT) Stock: Insider L Barbee Iv Ponder Sells 11,610 Shares - Market…",
+      "detail": "GSAT\n重點：新聞\n標題：Globalstar (NASDAQ:GSAT) Stock: Insider L Barbee Iv Ponder Sells 11,610 Shares - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTS1ISTktMzhFMi00LXhHY2szNUN3R0NUbUU3bm9VSjVHS0FtQ0dqSTdCZTFLMUhDZ1Y2SHJ1SlN3SkpEclhQeXcxTlpDRXJLZjVsSkN1bVlOdXVncmt2Y2w5YWxtVUl5Zkh6c0NudlRiZEo4UTNSSkRXb3hyR3RnZkdnWGJzSUJ4dTBvZXVnWkF4Qm5vYVVZd2FibldCLU01eXpWeUMxZ2owU…\n來源：Google News:GSAT",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTS1ISTktMzhFMi00LXhHY2szNUN3R0NUbUU3bm9VSjVHS0FtQ0dqSTdCZTFLMUhDZ1Y2SHJ1SlN3SkpEclhQeXcxTlpDRXJLZjVsSkN1bVlOdXVncmt2Y2w5YWxtVUl5Zkh6c0NudlRiZEo4UTNSSkRXb3hyR3RnZkdnWGJzSUJ4dTBvZXVnWkF4Qm5vYVVZd2FibldCLU01eXpWeUMxZ2owUGZ4M21ldTdUTFNSY0tqVEJKT19Odjg4UEJLN2pZakVDSHQ4eGhUbnc?oc=5",
+      "source": "Google News:GSAT",
+      "kind": "news"
+    },
+    {
+      "n": 8,
+      "symbol": "HCA",
+      "short": "HCA — Outpatient Clinics Market Forecast to Grow from $41.2 Billion (2025) to $50.9 Billion b…",
+      "detail": "HCA\n重點：新聞\n標題：Outpatient Clinics Market Forecast to Grow from $41.2 Billion (2025) to $50.9 Billion by 2032, Profiling HCA Healthcare, Kaiser Permanente, DaVita & 16 Other Key Players\n摘要：Care is shifting from hospitals to primary care, community and specialty outpatient settings as providers adopt telehealth and digital scheduling, with China forecast to grow at a 5.2% CAGR.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Outpatient Clinics - Global Strategic Business…\n來源：Yahoo Finance:HCA",
+      "url": "https://finance.yahoo.com/healthcare/articles/outpatient-clinics-market-forecast-grow-202700907.html?.tsrc=rss",
+      "source": "Yahoo Finance:HCA",
+      "kind": "news"
+    },
+    {
+      "n": 9,
+      "symbol": "OKTA",
+      "short": "OKTA — AI相關：Cross App Access Could Expand Okta Stock AI Agent Appeal - Simply Wall St",
+      "detail": "OKTA\n重點：AI相關\n標題：Cross App Access Could Expand Okta Stock AI Agent Appeal - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUU5BMDJoNHV5NnNFYzZ3WVphQXJvbjJHNE9HZnRISmlLdE5ETklqU205VGs4c2tOQ3JVXzctanVkS0VUaVhRWV9fZUpDS2M4N3lfb2ZXSDZlTkJNWGlseG1abHZsbHRYekpnV3Awc0xqdnFiUjVYT3V4VWxUMXl4dVhpRURnX0VSVUZZbTFmUVY4Wl9fNlZ4dUdkYWNvWl9jUUloSWNiQ05od…\n來源：Google News:OKTA",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUU5BMDJoNHV5NnNFYzZ3WVphQXJvbjJHNE9HZnRISmlLdE5ETklqU205VGs4c2tOQ3JVXzctanVkS0VUaVhRWV9fZUpDS2M4N3lfb2ZXSDZlTkJNWGlseG1abHZsbHRYekpnV3Awc0xqdnFiUjVYT3V4VWxUMXl4dVhpRURnX0VSVUZZbTFmUVY4Wl9fNlZ4dUdkYWNvWl9jUUloSWNiQ05od0xJM0NSdllGdGxINHd2ZVl30gHAAUFVX3lxTE9yVFJDU0hRRHJOek9PV19SLUtDcmU1Z2lobmpfT1A0dkhfQWphZGpiMGV0c196ZjJ4anUzeWwxY2VCdG9mbDdrYkFQdEhYUEdiX3pSWG5ISHB3Tms5QS1VWGhtZkRFcDdBdGU2NWZmbjkxNU5vQWk3Qm5DdFl5eHpQN3hzaWZPSXMzUlN5ZjRXSHJ0TVBtanFCTVMyRERFOVBmV1FhNGdXZURQTFdYTkViLXRDTEQzYUNXeFhUWWNiNA?oc=5",
+      "source": "Google News:OKTA",
+      "kind": "news"
+    },
+    {
       "n": 10,
-      "symbol": "DGX",
-      "short": "DGX — Quest Diagnostics Labs Now Available in the Apple Health App Nationwide",
-      "detail": "DGX\n重點：新聞\n標題：Quest Diagnostics Labs Now Available in the Apple Health App Nationwide\n摘要：Quest Diagnostics (NYSE: DGX) today announced that its tailored laboratory test panel with over 50 biomarkers is now available for purchase in the United States through the Apple Health app for $119. The redesigned Apple Health app on iPhone and iPad brings together a comprehens…\n來源：Yahoo Finance:DGX",
-      "url": "https://finance.yahoo.com/news/quest-diagnostics-labs-now-available-135200339.html?.tsrc=rss",
-      "source": "Yahoo Finance:DGX",
+      "symbol": "RITM",
+      "short": "RITM — 業績／指引：Rithm Capital (RITM) Stock May Still Look Cheap On Earnings Questions",
+      "detail": "RITM\n重點：業績／指引\n標題：Rithm Capital (RITM) Stock May Still Look Cheap On Earnings Questions\n摘要：Rithm Capital has had a tough stretch in 2026, with the share price weaker even as investors focus more closely on what they are paying for its earnings. That gap between recent performance and the underlying profit stream raises a simple question for you as a shareholder or pot…\n來源：Yahoo Finance:RITM",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rithm-capital-ritm-stock-may-001907236.html?.tsrc=rss",
+      "source": "Yahoo Finance:RITM",
       "kind": "news"
     },
     {
       "n": 11,
-      "symbol": "ECL",
-      "short": "ECL — Ecolab (NYSE:ECL) Shares Lose the USD 0.83 Dividend Today While CoolIT Lifts Both Sales…",
-      "detail": "ECL\n重點：新聞\n標題：Ecolab (NYSE:ECL) Shares Lose the USD 0.83 Dividend Today While CoolIT Lifts Both Sales and Debt - Kalkine\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZVZLd1ZCUEYtR2ZBeklzQThKOUdKRDMtY2tRM3ZGSUFyQks3bGtQUHI5N2FEbWh0dFRpM1NtRWJES2hoQ0RSeENHV2ZIR2Rmc0gzRGhZSWk2TXFxc2JKbkdwRGlFT1REOXNYMlRvRTV4Q2oyZC1nbnlFN3FubUJvS2gxQ2xXZWUteVNMcmd5OEhNbmNEVUZXaEFLRWVuZGdjYWI1YmhOR1A4R…\n來源：Google News:ECL",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZVZLd1ZCUEYtR2ZBeklzQThKOUdKRDMtY2tRM3ZGSUFyQks3bGtQUHI5N2FEbWh0dFRpM1NtRWJES2hoQ0RSeENHV2ZIR2Rmc0gzRGhZSWk2TXFxc2JKbkdwRGlFT1REOXNYMlRvRTV4Q2oyZC1nbnlFN3FubUJvS2gxQ2xXZWUteVNMcmd5OEhNbmNEVUZXaEFLRWVuZGdjYWI1YmhOR1A4RktXd1FwbFdoQXF0NHBwcE5Oak5SODRnZEhLalBrMG15OVlyNE85d3c?oc=5",
-      "source": "Google News:ECL",
+      "symbol": "SLB",
+      "short": "SLB — 業績／指引：SLB's Q4 Results Likely at Low End of Guidance on North America Weakness, UBS Says",
+      "detail": "SLB\n重點：業績／指引\n標題：SLB's Q4 Results Likely at Low End of Guidance on North America Weakness, UBS Says\n摘要：SLB's (SLB) Q4 results are likely to land at the low end of the company's guidance on weakness in No\n來源：Yahoo Finance:SLB",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/slb-apos-q4-results-likely-194037359.html?.tsrc=rss",
+      "source": "Yahoo Finance:SLB",
       "kind": "news"
     },
     {
       "n": 12,
-      "symbol": "IRDM",
-      "short": "IRDM — 併購／交易：Iridium Communications (NASDAQ:IRDM) Stock: What the USD 0.16 Ex-Dividend Date Means Wi…",
-      "detail": "IRDM\n重點：併購／交易\n標題：Iridium Communications (NASDAQ:IRDM) Stock: What the USD 0.16 Ex-Dividend Date Means With the Rocket Lab Merger Pending - Kalkine\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdVhYUnpjNERnc0JLS0o4LV8wZ3ZwVjkxcmN6V2EyMjZVY2hDT0lRVVpIbEVKU1I5aC1fa2tYN19nUU5LazBiZllCWHJmWmt6ckstdVdHZ1VsNWlNSlZSeE15dG1WNlB4c1hBZDduNkJzRnAxYTZvbURwbDJUempvbDZOMTQ2M2VqcWprZ0JLVzVBOTVCX1lDMFJjUXdlQmFZeG5RT0VTUXQxc…\n來源：Google News:IRDM",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdVhYUnpjNERnc0JLS0o4LV8wZ3ZwVjkxcmN6V2EyMjZVY2hDT0lRVVpIbEVKU1I5aC1fa2tYN19nUU5LazBiZllCWHJmWmt6ckstdVdHZ1VsNWlNSlZSeE15dG1WNlB4c1hBZDduNkJzRnAxYTZvbURwbDJUempvbDZOMTQ2M2VqcWprZ0JLVzVBOTVCX1lDMFJjUXdlQmFZeG5RT0VTUXQxc2laeENCSldTSUFEdTR3SkxpanF3d3IzRnBQVXBVZTRJTGZsNDdPdU52U2xVZ3FpcXJZZm9QVHZPNjJiNEJIclhQRHBWcw?oc=5",
-      "source": "Google News:IRDM",
+      "symbol": "STRC",
+      "short": "STRC — Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+      "detail": "STRC\n重點：新聞\n標題：Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying\n摘要：Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant.\n來源：Yahoo Finance:STRC",
+      "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying?.tsrc=rss",
+      "source": "Yahoo Finance:STRC",
       "kind": "news"
     }
   ]
