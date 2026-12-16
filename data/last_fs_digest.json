@@ -1,7 +1,7 @@
 {
-  "title": "FS新聞 12-16 15:47",
-  "list_name": "FirstScreen_2026-12-16_154704_comma.txt",
-  "created_at": "2026-12-16T15:47:12.098216+00:00",
+  "title": "FS新聞 12-16 19:50",
+  "list_name": "FirstScreen_2026-12-16_194958_comma.txt",
+  "created_at": "2026-12-16T19:50:06.019341+00:00",
   "x_note": "",
   "items": [
     {
@@ -15,42 +15,51 @@
     },
     {
       "n": 2,
+      "symbol": "CRM",
+      "short": "CRM — 業績／指引：December 17 Record Date for Salesforce (NYSE:CRM): USD 0.44 Dividend, Record Revenue an…",
+      "detail": "CRM\n重點：業績／指引\n標題：December 17 Record Date for Salesforce (NYSE:CRM): USD 0.44 Dividend, Record Revenue and Two Pending Deals - kalkine.ca\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZHVZeXpOb0ZoUllVV2hiQjRVTm93Sno0WDFVZVlsd0JUVTJOSzEtQzlrb0hPeXJjMi1UZW5pMFp2SnNQTVZad1VpdEZwT203NXdYaU05OXI1YlF1UUNuLUc2UUhKRFl0VkJHdEU0M1JvZW51UFQwbi10QWlqdUg0WUdtMmdDZi1qbUdGZVFkSnRCR0N3WnQ0c0hMQVhqeGxraDRTY0t1QUwtb…\n來源：Google News:CRM\n其他：Salesforce (CRM) Stock Fair Value Falls As Soft Guidance An…",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZHVZeXpOb0ZoUllVV2hiQjRVTm93Sno0WDFVZVlsd0JUVTJOSzEtQzlrb0hPeXJjMi1UZW5pMFp2SnNQTVZad1VpdEZwT203NXdYaU05OXI1YlF1UUNuLUc2UUhKRFl0VkJHdEU0M1JvZW51UFQwbi10QWlqdUg0WUdtMmdDZi1qbUdGZVFkSnRCR0N3WnQ0c0hMQVhqeGxraDRTY0t1QUwtbzVweDA2NDNkY1FLM0E1R3JKNkZuTTY1emF0czk2aFA0UVdkX0FRRDJWOVZGVQ?oc=5",
+      "source": "Google News:CRM",
+      "kind": "news"
+    },
+    {
+      "n": 3,
+      "symbol": "LNG",
+      "short": "LNG — 業績／指引：Venture Global Adds New 20-Year LNG Supply Deal With PetroChina",
+      "detail": "LNG\n重點：業績／指引\n標題：Venture Global Adds New 20-Year LNG Supply Deal With PetroChina\n摘要：VG adds a 20-year PetroChina LNG deal starting in 2030, strengthening revenue visibility as demand supports further contracting.\n來源：Yahoo Finance:LNG\n其他：TotalEnergies Targets Growing Marine Fuel Market With Sembc…",
+      "url": "https://finance.yahoo.com/energy/articles/venture-global-adds-20-lng-155200254.html?.tsrc=rss",
+      "source": "Yahoo Finance:LNG",
+      "kind": "news"
+    },
+    {
+      "n": 4,
+      "symbol": "MRK",
+      "short": "MRK — MRK's Tulisokibart Meets Goals in Phase III Ulcerative Colitis Study",
+      "detail": "MRK\n重點：新聞\n標題：MRK's Tulisokibart Meets Goals in Phase III Ulcerative Colitis Study\n摘要：Merck's tulisokibart meets key phase III ulcerative colitis goals, with positive remission results supporting potential regulatory filings ahead.\n來源：Yahoo Finance:MRK\n其他：Merck Strengthens Cardiovascular Portfolio with Encouraging…",
+      "url": "https://finance.yahoo.com/healthcare/articles/mrks-tulisokibart-meets-goals-phase-151300024.html?.tsrc=rss",
+      "source": "Yahoo Finance:MRK",
+      "kind": "news"
+    },
+    {
+      "n": 5,
+      "symbol": "RITM",
+      "short": "RITM — Rithm Capital (NYSE:RITM) Sets New 12-Month Low - Here's What Happened - MarketBeat",
+      "detail": "RITM\n重點：新聞\n標題：Rithm Capital (NYSE:RITM) Sets New 12-Month Low - Here's What Happened - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOFMwb21Xa1YzWjB6S0hoVks0Y2N3V3c5bFhWVS15eTlWUGs3NFVqSkFhXzQyNU9FX19waS0tNV90NUV2b3lGbzlGTGd3U2J3RlExamVIdXpYZjdoT09ES3czVTI1azNlZ1c2Rm4xa1RQRnZ3Nmw2eUs0NUl2SmM1TlFvMkJ1STBNT1ZCTjR5MGlxZHplTzJEMC16NWd1NlJrVVU0dlZBY2J6Q…\n來源：Google News:RITM\n其他：Crestline Investors Raises $1.25 Billion for Latest NAV Len…",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOFMwb21Xa1YzWjB6S0hoVks0Y2N3V3c5bFhWVS15eTlWUGs3NFVqSkFhXzQyNU9FX19waS0tNV90NUV2b3lGbzlGTGd3U2J3RlExamVIdXpYZjdoT09ES3czVTI1azNlZ1c2Rm4xa1RQRnZ3Nmw2eUs0NUl2SmM1TlFvMkJ1STBNT1ZCTjR5MGlxZHplTzJEMC16NWd1NlJrVVU0dlZBY2J6QWp2YkhWUVdDclpYRWlMcHVIM3prTGFWTVk?oc=5",
+      "source": "Google News:RITM",
+      "kind": "news"
+    },
+    {
+      "n": 6,
       "symbol": "ANET",
       "short": "ANET — AI相關：Arista Networks (ANET) Stock May Be Above Fair Value Following AI Demand News",
-      "detail": "ANET\n重點：AI相關\n標題：Arista Networks (ANET) Stock May Be Above Fair Value Following AI Demand News\n摘要：Arista Networks has delivered a very strong share price run over the past five years, and that kind of move naturally raises a simple question for you as an investor. Is today’s valuation still grounded in the cash the business can generate, or has the enthusiasm around its AI n…\n來源：Yahoo Finance:ANET\n其他：Zacks.com featured highlights include Parker-Hannifin, TE C…",
+      "detail": "ANET\n重點：AI相關\n標題：Arista Networks (ANET) Stock May Be Above Fair Value Following AI Demand News\n摘要：Arista Networks has delivered a very strong share price run over the past five years, and that kind of move naturally raises a simple question for you as an investor. Is today’s valuation still grounded in the cash the business can generate, or has the enthusiasm around its AI n…\n來源：Yahoo Finance:ANET",
       "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-stock-may-130952040.html?.tsrc=rss",
       "source": "Yahoo Finance:ANET",
       "kind": "news"
     },
     {
-      "n": 3,
-      "symbol": "EC",
-      "short": "EC — Ecopetrol (NYSE:EC) Stock Rating Cut to Hold at Zacks Research - MarketBeat",
-      "detail": "EC\n重點：新聞\n標題：Ecopetrol (NYSE:EC) Stock Rating Cut to Hold at Zacks Research - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNMDJxNUVrTk94dGVFdWFuWmVDVXZyaHNBakJNNnZBbkFFal92ekhBS2pZOWJoazRfaG85TTdfVERNbVFzc2pERGpuWWZjV2t6eDh6OUZhU2xralRZQ1hqWWF0OVFKY2R5Z1FySzJmZTRmYmJXYVRJQjBwNExqV19FU2pSOS1tdUJnalljcjlSVUZoemNBVXRBS1Q2UWNFcmdVMUZBb1F0ZUt6R…\n來源：Google News:EC\n其他：European Commission Approves ENFLONSIA® (clesrovimab) to He…",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMDJxNUVrTk94dGVFdWFuWmVDVXZyaHNBakJNNnZBbkFFal92ekhBS2pZOWJoazRfaG85TTdfVERNbVFzc2pERGpuWWZjV2t6eDh6OUZhU2xralRZQ1hqWWF0OVFKY2R5Z1FySzJmZTRmYmJXYVRJQjBwNExqV19FU2pSOS1tdUJnalljcjlSVUZoemNBVXRBS1Q2UWNFcmdVMUZBb1F0ZUt6RW5qbWxsZU9BREh1UFdNRlZWNktDOA?oc=5",
-      "source": "Google News:EC",
-      "kind": "news"
-    },
-    {
-      "n": 4,
-      "symbol": "TRMB",
-      "short": "TRMB — Why Trimble (TRMB) Stock Is Jumping Today: $2.2 Billion Asset Sale, $1.7 Billion Buybac…",
-      "detail": "TRMB\n重點：新聞\n標題：Why Trimble (TRMB) Stock Is Jumping Today: $2.2 Billion Asset Sale, $1.7 Billion Buyback - GuruFocus\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNamZkZS1nRnR5RE16cEdFT3dKZ29tdUtRUkFldHdNa21VdDdaYXZNcTZaTk8zLTVjbnNvZUpNbTB3dl96V204WTEzQVdpSnp4eDNaY0pYVjh4YTdHVndiUlF3aUZTNDF0TlZqRTJBS1dGZ0ZHMW5SZTh1TTViNzB5NFE0SV9hWUd0MUpYV2E3VmQ1cU4zeVJNTFdYZ2FHUktkb3JRX3RTN25wR…\n來源：Google News:TRMB\n其他：Trimble Strikes $2.2 Billion in Asset Sales, Unveils $1.7 B…",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNamZkZS1nRnR5RE16cEdFT3dKZ29tdUtRUkFldHdNa21VdDdaYXZNcTZaTk8zLTVjbnNvZUpNbTB3dl96V204WTEzQVdpSnp4eDNaY0pYVjh4YTdHVndiUlF3aUZTNDF0TlZqRTJBS1dGZ0ZHMW5SZTh1TTViNzB5NFE0SV9hWUd0MUpYV2E3VmQ1cU4zeVJNTFdYZ2FHUktkb3JRX3RTN25wRkRjWDdwVlZzRnk3QVZ6bFVN?oc=5",
-      "source": "Google News:TRMB",
-      "kind": "news"
-    },
-    {
-      "n": 5,
-      "symbol": "TTE",
-      "short": "TTE — TotalEnergies Targets Growing Marine Fuel Market With Sembcorp Partnership",
-      "detail": "TTE\n重點：新聞\n標題：TotalEnergies Targets Growing Marine Fuel Market With Sembcorp Partnership\n摘要：TotalEnergies SE (NYSE:TTE) announced Wednesday that it agreed to establish a 50:50 joint venture (JV) with Sembcorp Fuels to provide liquefied natural gas (LNG) bunkering services in Singapore, expanding its presence in the marine fuel market. The companies did not disclose fin…\n來源：Yahoo Finance:TTE\n其他：TotalEnergies (ENXTPA:TTE) Stock Still Looks Cheap Despite …",
-      "url": "https://finance.yahoo.com/energy/articles/totalenergies-targets-growing-marine-fuel-124604714.html?.tsrc=rss",
-      "source": "Yahoo Finance:TTE",
-      "kind": "news"
-    },
-    {
-      "n": 6,
+      "n": 7,
       "symbol": "BDX",
       "short": "BDX — Becton Dickinson (BDX) Stock May Trade Near Fair Value Following Investor Day Growth Ta…",
       "detail": "BDX\n重點：新聞\n標題：Becton Dickinson (BDX) Stock May Trade Near Fair Value Following Investor Day Growth Targets\n摘要：Becton Dickinson has delivered a strong 35.4% share price gain over the past year, even as the price has slipped in recent weeks. This puts a fresh spotlight on whether that move is aligned with the cash the business can generate over time. With a Discounted Cash Flow (DCF) view…\n來源：Yahoo Finance:BDX",
@@ -59,34 +68,34 @@
       "kind": "news"
     },
     {
-      "n": 7,
-      "symbol": "BNY",
-      "short": "BNY — Bank of New York Mellon Corporation (BNY) Pulls Back As ESOP Filing Tests The Undervalu…",
-      "detail": "BNY\n重點：新聞\n標題：Bank of New York Mellon Corporation (BNY) Pulls Back As ESOP Filing Tests The Undervalued View\n摘要：Bank of New York Mellon Corporation (BNY) recently filed a shelf registration for 250,000 common shares, a US$34.555 million ESOP related offering that subtly raises the question of how investors should think about future dilution and employee ownership. Short term, momentum has…\n來源：Yahoo Finance:BNY",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-york-mellon-corporation-bny-111014925.html?.tsrc=rss",
-      "source": "Yahoo Finance:BNY",
-      "kind": "news"
-    },
-    {
       "n": 8,
-      "symbol": "CRM",
-      "short": "CRM — AI相關、業績／指引：Will Data 360's Rising Adoption Strengthen Salesforce's AI Growth?",
-      "detail": "CRM\n重點：AI相關、業績／指引\n標題：Will Data 360's Rising Adoption Strengthen Salesforce's AI Growth?\n摘要：CRM's Data 360 adoption is surging alongside AI bookings and agentic usage, but can this momentum translate into sustained revenue growth?\n來源：Yahoo Finance:CRM",
-      "url": "https://finance.yahoo.com/technology/ai/articles/data-360s-rising-adoption-strengthen-121400547.html?.tsrc=rss",
-      "source": "Yahoo Finance:CRM",
+      "symbol": "EC",
+      "short": "EC — Ecopetrol (NYSE:EC) Stock Rating Cut to Hold at Zacks Research - MarketBeat",
+      "detail": "EC\n重點：新聞\n標題：Ecopetrol (NYSE:EC) Stock Rating Cut to Hold at Zacks Research - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNMDJxNUVrTk94dGVFdWFuWmVDVXZyaHNBakJNNnZBbkFFal92ekhBS2pZOWJoazRfaG85TTdfVERNbVFzc2pERGpuWWZjV2t6eDh6OUZhU2xralRZQ1hqWWF0OVFKY2R5Z1FySzJmZTRmYmJXYVRJQjBwNExqV19FU2pSOS1tdUJnalljcjlSVUZoemNBVXRBS1Q2UWNFcmdVMUZBb1F0ZUt6R…\n來源：Google News:EC",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMDJxNUVrTk94dGVFdWFuWmVDVXZyaHNBakJNNnZBbkFFal92ekhBS2pZOWJoazRfaG85TTdfVERNbVFzc2pERGpuWWZjV2t6eDh6OUZhU2xralRZQ1hqWWF0OVFKY2R5Z1FySzJmZTRmYmJXYVRJQjBwNExqV19FU2pSOS1tdUJnalljcjlSVUZoemNBVXRBS1Q2UWNFcmdVMUZBb1F0ZUt6RW5qbWxsZU9BREh1UFdNRlZWNktDOA?oc=5",
+      "source": "Google News:EC",
       "kind": "news"
     },
     {
       "n": 9,
-      "symbol": "FTNT",
-      "short": "FTNT — AI相關：Fortinet 2026 Security Awareness Report Reveals AI Threats Are Rising Faster Than Workf…",
-      "detail": "FTNT\n重點：AI相關\n標題：Fortinet 2026 Security Awareness Report Reveals AI Threats Are Rising Faster Than Workforce Readiness\n摘要：With AI making phishing and deepfakes more realistic than ever, only 37% of organizations say employees are highly trained and ready to handle AI-based cyberthreatsSUNNYVALE, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE) -- News Summary Fortinet® (NASDAQ: FTNT), a global cybersecurity …\n來源：Yahoo Finance:FTNT",
-      "url": "https://finance.yahoo.com/technology/ai/articles/fortinet-2026-security-awareness-report-140000323.html?.tsrc=rss",
-      "source": "Yahoo Finance:FTNT",
+      "symbol": "EL",
+      "short": "EL — Estee Lauder Companies (NYSE:EL) Stock Picked Up by Analysts at BNP Paribas Exane - Mar…",
+      "detail": "EL\n重點：新聞\n標題：Estee Lauder Companies (NYSE:EL) Stock Picked Up by Analysts at BNP Paribas Exane - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTk10bFJkc3U2SHR2ZWRXRGk3cUZJUXZZWTQ4bDJSdl8zbGFLMVVxeHRWQWVVQjUtMGRZMmtzYUN4SkQwd3NMVUpMSzhfdjF3R3V1NG5OMS1GLURFVjBMTHM1dlJqQjdUTzBpTlRvdXRKS2R5NUVzWHpYdVlGbkhZMzJna2dJWURaOUdWa3Y4cmctbnRBN3h3WC1VOU1yY2FWaGU1N0tWdUljV…\n來源：Google News:EL",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTk10bFJkc3U2SHR2ZWRXRGk3cUZJUXZZWTQ4bDJSdl8zbGFLMVVxeHRWQWVVQjUtMGRZMmtzYUN4SkQwd3NMVUpMSzhfdjF3R3V1NG5OMS1GLURFVjBMTHM1dlJqQjdUTzBpTlRvdXRKS2R5NUVzWHpYdVlGbkhZMzJna2dJWURaOUdWa3Y4cmctbnRBN3h3WC1VOU1yY2FWaGU1N0tWdUljVGVZa0VyUW1NdWhkN0o1Ri04ZGlBWm1zRk1Mby02LTlpTHQ4cmxiVjM2R29NVjU?oc=5",
+      "source": "Google News:EL",
       "kind": "news"
     },
     {
       "n": 10,
+      "symbol": "FTNT",
+      "short": "FTNT — AI相關、業績／指引：Earnings Beat Might Change The Case For Investing In Fortinet Stock (FTNT)",
+      "detail": "FTNT\n重點：AI相關、業績／指引\n標題：Earnings Beat Might Change The Case For Investing In Fortinet Stock (FTNT)\n摘要：Fortinet recently held an OT Security Deep Dive featuring ExxonMobil and reported strong Q3 results, with management raising full year 2026 revenue and earnings guidance after securing large integrated network security contracts. Operational technology security has become a mean…\n來源：Yahoo Finance:FTNT",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-beat-might-change-case-191314732.html?.tsrc=rss",
+      "source": "Yahoo Finance:FTNT",
+      "kind": "news"
+    },
+    {
+      "n": 11,
       "symbol": "INTU",
       "short": "INTU — Intuit (INTU) Puts Chime Deal In Focus Following An Undervalued View",
       "detail": "INTU\n重點：新聞\n標題：Intuit (INTU) Puts Chime Deal In Focus Following An Undervalued View\n摘要：Chime partnership puts TurboTax inside everyday banking Intuit (INTU) is back in focus after Chime Financial rolled out TurboTax-powered filing directly inside the Chime app for eligible Chime Prime and Chime Plus customers this tax season. The move brings TurboTax to an audienc…\n來源：Yahoo Finance:INTU",
@@ -95,21 +104,12 @@
       "kind": "news"
     },
     {
-      "n": 11,
+      "n": 12,
       "symbol": "IRDM",
       "short": "IRDM — Iridium Communications (IRDM) Partnership And Dividend News Keeps Undervalued Narrative…",
       "detail": "IRDM\n重點：新聞\n標題：Iridium Communications (IRDM) Partnership And Dividend News Keeps Undervalued Narrative In Focus\n摘要：Iridium Communications (IRDM) is in focus after two fresh headlines. The satellite operator extended its partnership with the National Geographic Society and also declared a regular quarterly dividend of US$0.16 per share. Recent trading reflects that story catching investors’ a…\n來源：Yahoo Finance:IRDM",
       "url": "https://finance.yahoo.com/markets/stocks/articles/iridium-communications-irdm-partnership-dividend-131106484.html?.tsrc=rss",
       "source": "Yahoo Finance:IRDM",
-      "kind": "news"
-    },
-    {
-      "n": 12,
-      "symbol": "LNG",
-      "short": "LNG — TotalEnergies Targets Growing Marine Fuel Market With Sembcorp Partnership",
-      "detail": "LNG\n重點：新聞\n標題：TotalEnergies Targets Growing Marine Fuel Market With Sembcorp Partnership\n摘要：TotalEnergies SE (NYSE:TTE) announced Wednesday that it agreed to establish a 50:50 joint venture (JV) with Sembcorp Fuels to provide liquefied natural gas (LNG) bunkering services in Singapore, expanding its presence in the marine fuel market. The companies did not disclose fin…\n來源：Yahoo Finance:TTE",
-      "url": "https://finance.yahoo.com/energy/articles/totalenergies-targets-growing-marine-fuel-124604714.html?.tsrc=rss",
-      "source": "Yahoo Finance:TTE",
       "kind": "news"
     }
   ]
