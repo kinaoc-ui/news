@@ -1,25 +1,25 @@
 {
-  "title": "FS新聞 12-16 00:55",
-  "list_name": "FirstScreen_2026-12-16_005457_comma.txt",
-  "created_at": "2026-12-16T00:55:03.890464+00:00",
+  "title": "FS新聞 12-16 04:41",
+  "list_name": "FirstScreen_2026-12-16_044111_comma.txt",
+  "created_at": "2026-12-16T04:41:19.544307+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "ARCC",
-      "short": "ARCC — Does the USD 0.48 Dividend Record Date Explain Ares Capital (NASDAQ:ARCC) Falling 2.78%…",
-      "detail": "ARCC\n重點：新聞\n標題：Does the USD 0.48 Dividend Record Date Explain Ares Capital (NASDAQ:ARCC) Falling 2.78% Today? - kalkine.ca\n摘要：<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQMUt1OVlHOWNMSUtDLVJQcWdBQlg1TmZUdERuTXpuaFdGOVRXWEpMeWxRREl2aUM2ZUhMdzBrZlItYnBSTUI2R2RfdFFmMkVhbDdwdmxWeVNSdk5aUjRNbFdGQVJuNjJ4dDVQRFBLeW53V21uaWlFOUg0ZzdFNDJIOXh3Rm93QUtyTmM3N3VmTUlTSzFnY1hmWjE5a1NaN0JSaENtbjRJT214c…\n來源：Google News:ARCC\n其他：Is the USD 0.48 Dividend Record Date Why Ares Capital (NASD…",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMUt1OVlHOWNMSUtDLVJQcWdBQlg1TmZUdERuTXpuaFdGOVRXWEpMeWxRREl2aUM2ZUhMdzBrZlItYnBSTUI2R2RfdFFmMkVhbDdwdmxWeVNSdk5aUjRNbFdGQVJuNjJ4dDVQRFBLeW53V21uaWlFOUg0ZzdFNDJIOXh3Rm93QUtyTmM3N3VmTUlTSzFnY1hmWjE5a1NaN0JSaENtbjRJT214cV82VkNZdjlTN0w4bjNaemYxNUpEZ2NQZDNDdFE?oc=5",
-      "source": "Google News:ARCC",
-      "kind": "news"
-    },
-    {
-      "n": 2,
       "symbol": "IRDM",
       "short": "IRDM — 併購／交易：RKLB, IRDM Stocks Edge Higher After FCC Clears Rocket Lab's $8B Iridium Takeover",
       "detail": "IRDM\n重點：併購／交易\n標題：RKLB, IRDM Stocks Edge Higher After FCC Clears Rocket Lab's $8B Iridium Takeover\n摘要：The FCC approval covers the company’s acquisition of Iridium’s licenses covering 8 megahertz of L-band spectrum for direct-to-device services, its operational constellation of 66 low-Earth-orbit satellites and associated ground facilities.\n來源：Yahoo Finance:IRDM\n其他：FCC Approves Rocket Lab’s Acquisition of Iridium Communicat…",
       "url": "https://stocktwits.com/news-articles/markets/equity/rklb-stock-edges-higher-after-fcc-clears-8-b-iridium-takeover/cN5yhqMRabU?.tsrc=rss",
       "source": "Yahoo Finance:IRDM",
+      "kind": "news"
+    },
+    {
+      "n": 2,
+      "symbol": "ALSN",
+      "short": "ALSN — Allison Transmission Holdings (ALSN) Expands In Poland On An Undervalued Narrative",
+      "detail": "ALSN\n重點：新聞\n標題：Allison Transmission Holdings (ALSN) Expands In Poland On An Undervalued Narrative\n摘要：Allison Transmission Holdings (ALSN) just expanded its defense footprint in Europe by signing a co production deal that lets Poland’s Huta Stalowa Wola build Allison cross drive transmissions for tracked vehicles. Investors have recently taken some heat out of Allison Transmissi…\n來源：Yahoo Finance:ALSN",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/allison-transmission-holdings-alsn-expands-011012359.html?.tsrc=rss",
+      "source": "Yahoo Finance:ALSN",
       "kind": "news"
     },
     {
@@ -33,24 +33,6 @@
     },
     {
       "n": 4,
-      "symbol": "COF",
-      "short": "COF — 業績／指引：Zacks Industry Outlook Highlights Capital One Financial, Enova International and Encore…",
-      "detail": "COF\n重點：業績／指引\n標題：Zacks Industry Outlook Highlights Capital One Financial, Enova International and Encore Capital\n摘要：COF, ENVA and ECPG stand out amid consumer lending headwinds, supported by business expansion, digital innovation and strong earnings growth prospects.\n來源：Yahoo Finance:COF",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-capital-172600474.html?.tsrc=rss",
-      "source": "Yahoo Finance:COF",
-      "kind": "news"
-    },
-    {
-      "n": 5,
-      "symbol": "CRM",
-      "short": "CRM — AI相關：Salesforce (CRM) Ties Up With Google Cloud As Its AI Narrative Tests Value",
-      "detail": "CRM\n重點：AI相關\n標題：Salesforce (CRM) Ties Up With Google Cloud As Its AI Narrative Tests Value\n摘要：Salesforce (CRM) just deepened its ties with Google Cloud through Geminiforce, plugging Salesforce, Slack and Tableau directly into Google’s Gemini agent, a move that could matter for how investors view Salesforce’s role in AI. That context lands in a tricky moment for Salesforc…\n來源：Yahoo Finance:CRM",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-ties-google-cloud-191019171.html?.tsrc=rss",
-      "source": "Yahoo Finance:CRM",
-      "kind": "news"
-    },
-    {
-      "n": 6,
       "symbol": "GH",
       "short": "GH — Guardant Health Announces Partnership with Pheast Therapeutics to Guide Early Clinical …",
       "detail": "GH\n重點：新聞\n標題：Guardant Health Announces Partnership with Pheast Therapeutics to Guide Early Clinical Development with Insights from Guardant Infinity™ Platform\n摘要：PALO ALTO, Calif., December 15, 2026--Guardant Health, Inc. (Nasdaq: GH), a leading precision oncology company, today announced a partnership with Pheast Therapeutics, a clinical-stage biotechnology company using the latest advances in cancer biology and antibody drug engineerin…\n來源：Yahoo Finance:GH",
@@ -59,7 +41,7 @@
       "kind": "news"
     },
     {
-      "n": 7,
+      "n": 5,
       "symbol": "GSAT",
       "short": "GSAT — Globalstar (NASDAQ:GSAT) Stock: Insider L Barbee Iv Ponder Sells 11,610 Shares - Market…",
       "detail": "GSAT\n重點：新聞\n標題：Globalstar (NASDAQ:GSAT) Stock: Insider L Barbee Iv Ponder Sells 11,610 Shares - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTS1ISTktMzhFMi00LXhHY2szNUN3R0NUbUU3bm9VSjVHS0FtQ0dqSTdCZTFLMUhDZ1Y2SHJ1SlN3SkpEclhQeXcxTlpDRXJLZjVsSkN1bVlOdXVncmt2Y2w5YWxtVUl5Zkh6c0NudlRiZEo4UTNSSkRXb3hyR3RnZkdnWGJzSUJ4dTBvZXVnWkF4Qm5vYVVZd2FibldCLU01eXpWeUMxZ2owU…\n來源：Google News:GSAT",
@@ -68,16 +50,7 @@
       "kind": "news"
     },
     {
-      "n": 8,
-      "symbol": "HCA",
-      "short": "HCA — Outpatient Clinics Market Forecast to Grow from $41.2 Billion (2025) to $50.9 Billion b…",
-      "detail": "HCA\n重點：新聞\n標題：Outpatient Clinics Market Forecast to Grow from $41.2 Billion (2025) to $50.9 Billion by 2032, Profiling HCA Healthcare, Kaiser Permanente, DaVita & 16 Other Key Players\n摘要：Care is shifting from hospitals to primary care, community and specialty outpatient settings as providers adopt telehealth and digital scheduling, with China forecast to grow at a 5.2% CAGR.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Outpatient Clinics - Global Strategic Business…\n來源：Yahoo Finance:HCA",
-      "url": "https://finance.yahoo.com/healthcare/articles/outpatient-clinics-market-forecast-grow-202700907.html?.tsrc=rss",
-      "source": "Yahoo Finance:HCA",
-      "kind": "news"
-    },
-    {
-      "n": 9,
+      "n": 6,
       "symbol": "OKTA",
       "short": "OKTA — AI相關：Cross App Access Could Expand Okta Stock AI Agent Appeal - Simply Wall St",
       "detail": "OKTA\n重點：AI相關\n標題：Cross App Access Could Expand Okta Stock AI Agent Appeal - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUU5BMDJoNHV5NnNFYzZ3WVphQXJvbjJHNE9HZnRISmlLdE5ETklqU205VGs4c2tOQ3JVXzctanVkS0VUaVhRWV9fZUpDS2M4N3lfb2ZXSDZlTkJNWGlseG1abHZsbHRYekpnV3Awc0xqdnFiUjVYT3V4VWxUMXl4dVhpRURnX0VSVUZZbTFmUVY4Wl9fNlZ4dUdkYWNvWl9jUUloSWNiQ05od…\n來源：Google News:OKTA",
@@ -86,7 +59,7 @@
       "kind": "news"
     },
     {
-      "n": 10,
+      "n": 7,
       "symbol": "RITM",
       "short": "RITM — 業績／指引：Rithm Capital (RITM) Stock May Still Look Cheap On Earnings Questions",
       "detail": "RITM\n重點：業績／指引\n標題：Rithm Capital (RITM) Stock May Still Look Cheap On Earnings Questions\n摘要：Rithm Capital has had a tough stretch in 2026, with the share price weaker even as investors focus more closely on what they are paying for its earnings. That gap between recent performance and the underlying profit stream raises a simple question for you as a shareholder or pot…\n來源：Yahoo Finance:RITM",
@@ -95,21 +68,12 @@
       "kind": "news"
     },
     {
-      "n": 11,
-      "symbol": "SLB",
-      "short": "SLB — 業績／指引：SLB's Q4 Results Likely at Low End of Guidance on North America Weakness, UBS Says",
-      "detail": "SLB\n重點：業績／指引\n標題：SLB's Q4 Results Likely at Low End of Guidance on North America Weakness, UBS Says\n摘要：SLB's (SLB) Q4 results are likely to land at the low end of the company's guidance on weakness in No\n來源：Yahoo Finance:SLB",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/slb-apos-q4-results-likely-194037359.html?.tsrc=rss",
-      "source": "Yahoo Finance:SLB",
-      "kind": "news"
-    },
-    {
-      "n": 12,
-      "symbol": "STRC",
-      "short": "STRC — Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
-      "detail": "STRC\n重點：新聞\n標題：Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying\n摘要：Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant.\n來源：Yahoo Finance:STRC",
-      "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying?.tsrc=rss",
-      "source": "Yahoo Finance:STRC",
+      "n": 8,
+      "symbol": "TRMB",
+      "short": "TRMB — Trimble Accelerates Growth as a Global Construction Technology Leader with $2.2 Billion…",
+      "detail": "TRMB\n重點：新聞\n標題：Trimble Accelerates Growth as a Global Construction Technology Leader with $2.2 Billion Sale of Transportation & Logistics Segment\n摘要：Trimble (Nasdaq: TRMB), a global construction technology leader operating at the intersection of the physical and digital worlds, today announced definitive agreements to sell its entire Transportation & Logistics (T&amp;L) segment in two separate transactions for a combined $2.…\n來源：Yahoo Finance:TRMB",
+      "url": "https://finance.yahoo.com/technology/articles/trimble-accelerates-growth-global-construction-210500717.html?.tsrc=rss",
+      "source": "Yahoo Finance:TRMB",
       "kind": "news"
     }
   ]
