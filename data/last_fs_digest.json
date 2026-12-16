@@ -1,29 +1,65 @@
 {
-  "title": "FS新聞 12-16 11:49",
-  "list_name": "FirstScreen_2026-12-16_114942_comma.txt",
-  "created_at": "2026-12-16T11:49:48.658790+00:00",
+  "title": "FS新聞 12-16 15:47",
+  "list_name": "FirstScreen_2026-12-16_154704_comma.txt",
+  "created_at": "2026-12-16T15:47:12.098216+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "A",
-      "short": "A — A stock slump, an activist, and the CEO's wife in meetings: PepsiCo's succession questi…",
-      "detail": "A\n重點：新聞\n標題：A stock slump, an activist, and the CEO's wife in meetings: PepsiCo's succession question gets urgent - Fortune\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTy0tMHdOMG1lUFdMcjJHWEFnVmVqNW40TlczbzZ2elVZRVA2MlE0dmdXd3FOYW5TalNIT1ZNdnRWSS1iam5LYnhVN19hTGNsOWZtY0N4VUNJaGd4b3hETTNRSTJ4SzhMeFh6bkhmZjN3cVYzclhlOXJDOXZXNkJ2VFpTOExnSFlpcEhR?oc=5\" target=\"_blank\">A stock slump, an …\n來源：Google News:A",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTy0tMHdOMG1lUFdMcjJHWEFnVmVqNW40TlczbzZ2elVZRVA2MlE0dmdXd3FOYW5TalNIT1ZNdnRWSS1iam5LYnhVN19hTGNsOWZtY0N4VUNJaGd4b3hETTNRSTJ4SzhMeFh6bkhmZjN3cVYzclhlOXJDOXZXNkJ2VFpTOExnSFlpcEhR?oc=5",
-      "source": "Google News:A",
+      "symbol": "JD",
+      "short": "JD — 業績／指引：JD.com (JD) Stock Looks Like A Bargain Based On Earnings",
+      "detail": "JD\n重點：業績／指引\n標題：JD.com (JD) Stock Looks Like A Bargain Based On Earnings\n摘要：JD.com has seen a mixed share price record, and that uneven history puts the focus squarely on what investors are paying for its earnings today. With a long term chart that includes deep declines as well as periods of recovery, the question now is how firmly the current valuatio…\n來源：Yahoo Finance:JD\n其他：JD.com (JD) Stock Looks Like A Bargain Based On Earnings - …; JD.com (JD) Launches Public Offer To Delist German Retailer; How Investors Are Reacting To JD.com (JD) Same Day Europe D…",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-jd-stock-looks-151146316.html?.tsrc=rss",
+      "source": "Yahoo Finance:JD",
       "kind": "news"
     },
     {
       "n": 2,
       "symbol": "ANET",
-      "short": "ANET — 業績／指引、宏觀：Zacks.com featured highlights include Parker-Hannifin, TE Connectivity, Arista Networks…",
-      "detail": "ANET\n重點：業績／指引、宏觀\n標題：Zacks.com featured highlights include Parker-Hannifin, TE Connectivity, Arista Networks, Host Hotels & Resorts and United Rentals\n摘要：PH, TEL, ANET, HST and URI stand out as high-ROE stocks offering attractive earnings growth prospects amid inflation concerns and market volatility.\n來源：Yahoo Finance:ANET",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-parker-075500817.html?.tsrc=rss",
+      "short": "ANET — AI相關：Arista Networks (ANET) Stock May Be Above Fair Value Following AI Demand News",
+      "detail": "ANET\n重點：AI相關\n標題：Arista Networks (ANET) Stock May Be Above Fair Value Following AI Demand News\n摘要：Arista Networks has delivered a very strong share price run over the past five years, and that kind of move naturally raises a simple question for you as an investor. Is today’s valuation still grounded in the cash the business can generate, or has the enthusiasm around its AI n…\n來源：Yahoo Finance:ANET\n其他：Zacks.com featured highlights include Parker-Hannifin, TE C…",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-stock-may-130952040.html?.tsrc=rss",
       "source": "Yahoo Finance:ANET",
       "kind": "news"
     },
     {
       "n": 3,
+      "symbol": "EC",
+      "short": "EC — Ecopetrol (NYSE:EC) Stock Rating Cut to Hold at Zacks Research - MarketBeat",
+      "detail": "EC\n重點：新聞\n標題：Ecopetrol (NYSE:EC) Stock Rating Cut to Hold at Zacks Research - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNMDJxNUVrTk94dGVFdWFuWmVDVXZyaHNBakJNNnZBbkFFal92ekhBS2pZOWJoazRfaG85TTdfVERNbVFzc2pERGpuWWZjV2t6eDh6OUZhU2xralRZQ1hqWWF0OVFKY2R5Z1FySzJmZTRmYmJXYVRJQjBwNExqV19FU2pSOS1tdUJnalljcjlSVUZoemNBVXRBS1Q2UWNFcmdVMUZBb1F0ZUt6R…\n來源：Google News:EC\n其他：European Commission Approves ENFLONSIA® (clesrovimab) to He…",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMDJxNUVrTk94dGVFdWFuWmVDVXZyaHNBakJNNnZBbkFFal92ekhBS2pZOWJoazRfaG85TTdfVERNbVFzc2pERGpuWWZjV2t6eDh6OUZhU2xralRZQ1hqWWF0OVFKY2R5Z1FySzJmZTRmYmJXYVRJQjBwNExqV19FU2pSOS1tdUJnalljcjlSVUZoemNBVXRBS1Q2UWNFcmdVMUZBb1F0ZUt6RW5qbWxsZU9BREh1UFdNRlZWNktDOA?oc=5",
+      "source": "Google News:EC",
+      "kind": "news"
+    },
+    {
+      "n": 4,
+      "symbol": "TRMB",
+      "short": "TRMB — Why Trimble (TRMB) Stock Is Jumping Today: $2.2 Billion Asset Sale, $1.7 Billion Buybac…",
+      "detail": "TRMB\n重點：新聞\n標題：Why Trimble (TRMB) Stock Is Jumping Today: $2.2 Billion Asset Sale, $1.7 Billion Buyback - GuruFocus\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNamZkZS1nRnR5RE16cEdFT3dKZ29tdUtRUkFldHdNa21VdDdaYXZNcTZaTk8zLTVjbnNvZUpNbTB3dl96V204WTEzQVdpSnp4eDNaY0pYVjh4YTdHVndiUlF3aUZTNDF0TlZqRTJBS1dGZ0ZHMW5SZTh1TTViNzB5NFE0SV9hWUd0MUpYV2E3VmQ1cU4zeVJNTFdYZ2FHUktkb3JRX3RTN25wR…\n來源：Google News:TRMB\n其他：Trimble Strikes $2.2 Billion in Asset Sales, Unveils $1.7 B…",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNamZkZS1nRnR5RE16cEdFT3dKZ29tdUtRUkFldHdNa21VdDdaYXZNcTZaTk8zLTVjbnNvZUpNbTB3dl96V204WTEzQVdpSnp4eDNaY0pYVjh4YTdHVndiUlF3aUZTNDF0TlZqRTJBS1dGZ0ZHMW5SZTh1TTViNzB5NFE0SV9hWUd0MUpYV2E3VmQ1cU4zeVJNTFdYZ2FHUktkb3JRX3RTN25wRkRjWDdwVlZzRnk3QVZ6bFVN?oc=5",
+      "source": "Google News:TRMB",
+      "kind": "news"
+    },
+    {
+      "n": 5,
+      "symbol": "TTE",
+      "short": "TTE — TotalEnergies Targets Growing Marine Fuel Market With Sembcorp Partnership",
+      "detail": "TTE\n重點：新聞\n標題：TotalEnergies Targets Growing Marine Fuel Market With Sembcorp Partnership\n摘要：TotalEnergies SE (NYSE:TTE) announced Wednesday that it agreed to establish a 50:50 joint venture (JV) with Sembcorp Fuels to provide liquefied natural gas (LNG) bunkering services in Singapore, expanding its presence in the marine fuel market. The companies did not disclose fin…\n來源：Yahoo Finance:TTE\n其他：TotalEnergies (ENXTPA:TTE) Stock Still Looks Cheap Despite …",
+      "url": "https://finance.yahoo.com/energy/articles/totalenergies-targets-growing-marine-fuel-124604714.html?.tsrc=rss",
+      "source": "Yahoo Finance:TTE",
+      "kind": "news"
+    },
+    {
+      "n": 6,
+      "symbol": "BDX",
+      "short": "BDX — Becton Dickinson (BDX) Stock May Trade Near Fair Value Following Investor Day Growth Ta…",
+      "detail": "BDX\n重點：新聞\n標題：Becton Dickinson (BDX) Stock May Trade Near Fair Value Following Investor Day Growth Targets\n摘要：Becton Dickinson has delivered a strong 35.4% share price gain over the past year, even as the price has slipped in recent weeks. This puts a fresh spotlight on whether that move is aligned with the cash the business can generate over time. With a Discounted Cash Flow (DCF) view…\n來源：Yahoo Finance:BDX",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/becton-dickinson-bdx-stock-may-151157136.html?.tsrc=rss",
+      "source": "Yahoo Finance:BDX",
+      "kind": "news"
+    },
+    {
+      "n": 7,
       "symbol": "BNY",
       "short": "BNY — Bank of New York Mellon Corporation (BNY) Pulls Back As ESOP Filing Tests The Undervalu…",
       "detail": "BNY\n重點：新聞\n標題：Bank of New York Mellon Corporation (BNY) Pulls Back As ESOP Filing Tests The Undervalued View\n摘要：Bank of New York Mellon Corporation (BNY) recently filed a shelf registration for 250,000 common shares, a US$34.555 million ESOP related offering that subtly raises the question of how investors should think about future dilution and employee ownership. Short term, momentum has…\n來源：Yahoo Finance:BNY",
@@ -32,38 +68,47 @@
       "kind": "news"
     },
     {
-      "n": 4,
-      "symbol": "EC",
-      "short": "EC — European Commission Approves ENFLONSIA® (clesrovimab) to Help Protect Children Up to 24…",
-      "detail": "EC\n重點：新聞\n標題：European Commission Approves ENFLONSIA® (clesrovimab) to Help Protect Children Up to 24 Months of Age Who Remain Vulnerable to Severe RSV Disease Through Their Second Season\n摘要：RAHWAY, N.J., December 16, 2026--Merck (NYSE: MRK), known as MSD outside of the United States and Canada, announced today that the European Commission (EC) has approved an expanded indication for ENFLONSIA® (clesrovimab) to include prevention of respiratory syncytial virus (RSV)…\n來源：Yahoo Finance:MRK",
-      "url": "https://finance.yahoo.com/healthcare/articles/european-commission-approves-enflonsia-clesrovimab-114000632.html?.tsrc=rss",
-      "source": "Yahoo Finance:MRK",
+      "n": 8,
+      "symbol": "CRM",
+      "short": "CRM — AI相關、業績／指引：Will Data 360's Rising Adoption Strengthen Salesforce's AI Growth?",
+      "detail": "CRM\n重點：AI相關、業績／指引\n標題：Will Data 360's Rising Adoption Strengthen Salesforce's AI Growth?\n摘要：CRM's Data 360 adoption is surging alongside AI bookings and agentic usage, but can this momentum translate into sustained revenue growth?\n來源：Yahoo Finance:CRM",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-360s-rising-adoption-strengthen-121400547.html?.tsrc=rss",
+      "source": "Yahoo Finance:CRM",
       "kind": "news"
     },
     {
-      "n": 5,
-      "symbol": "MRK",
-      "short": "MRK — European Commission Approves ENFLONSIA® (clesrovimab) to Help Protect Children Up to 24…",
-      "detail": "MRK\n重點：新聞\n標題：European Commission Approves ENFLONSIA® (clesrovimab) to Help Protect Children Up to 24 Months of Age Who Remain Vulnerable to Severe RSV Disease Through Their Second Season\n摘要：RAHWAY, N.J., December 16, 2026--Merck (NYSE: MRK), known as MSD outside of the United States and Canada, announced today that the European Commission (EC) has approved an expanded indication for ENFLONSIA® (clesrovimab) to include prevention of respiratory syncytial virus (RSV)…\n來源：Yahoo Finance:MRK",
-      "url": "https://finance.yahoo.com/healthcare/articles/european-commission-approves-enflonsia-clesrovimab-114000632.html?.tsrc=rss",
-      "source": "Yahoo Finance:MRK",
+      "n": 9,
+      "symbol": "FTNT",
+      "short": "FTNT — AI相關：Fortinet 2026 Security Awareness Report Reveals AI Threats Are Rising Faster Than Workf…",
+      "detail": "FTNT\n重點：AI相關\n標題：Fortinet 2026 Security Awareness Report Reveals AI Threats Are Rising Faster Than Workforce Readiness\n摘要：With AI making phishing and deepfakes more realistic than ever, only 37% of organizations say employees are highly trained and ready to handle AI-based cyberthreatsSUNNYVALE, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE) -- News Summary Fortinet® (NASDAQ: FTNT), a global cybersecurity …\n來源：Yahoo Finance:FTNT",
+      "url": "https://finance.yahoo.com/technology/ai/articles/fortinet-2026-security-awareness-report-140000323.html?.tsrc=rss",
+      "source": "Yahoo Finance:FTNT",
       "kind": "news"
     },
     {
-      "n": 6,
-      "symbol": "TRMB",
-      "short": "TRMB — Trimble Strikes $2.2 Billion in Asset Sales, Unveils $1.7 Billion Buyback",
-      "detail": "TRMB\n重點：新聞\n標題：Trimble Strikes $2.2 Billion in Asset Sales, Unveils $1.7 Billion Buyback\n摘要：Trimble (NASDAQ:TRMB) has agreed to sell its transportation and logistics businesses in two transactions for a combined $2.2 billion in cash, completing a multiyear effort to focus the company on construction technology. Advent and Generation Investment Management will acquire t…\n來源：Yahoo Finance:TRMB",
-      "url": "https://www.marketbeat.com/instant-alerts/event-trimble-strikes-22-billion-in-asset-sales-unveils-17-billion-buyback-2026-12-16/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "source": "Yahoo Finance:TRMB",
+      "n": 10,
+      "symbol": "INTU",
+      "short": "INTU — Intuit (INTU) Puts Chime Deal In Focus Following An Undervalued View",
+      "detail": "INTU\n重點：新聞\n標題：Intuit (INTU) Puts Chime Deal In Focus Following An Undervalued View\n摘要：Chime partnership puts TurboTax inside everyday banking Intuit (INTU) is back in focus after Chime Financial rolled out TurboTax-powered filing directly inside the Chime app for eligible Chime Prime and Chime Plus customers this tax season. The move brings TurboTax to an audienc…\n來源：Yahoo Finance:INTU",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intuit-intu-puts-chime-deal-130947178.html?.tsrc=rss",
+      "source": "Yahoo Finance:INTU",
       "kind": "news"
     },
     {
-      "n": 7,
-      "symbol": "TTE",
-      "short": "TTE — 業績／指引：TotalEnergies (ENXTPA:TTE) Stock Still Looks Cheap Despite Its 120% Run",
-      "detail": "TTE\n重點：業績／指引\n標題：TotalEnergies (ENXTPA:TTE) Stock Still Looks Cheap Despite Its 120% Run\n摘要：TotalEnergies has delivered a powerful run over the past few years, and that kind of performance naturally raises a question for you as an investor about whether the current share price is still in step with the earnings behind it. After a recent pullback, the stock now sits at …\n來源：Yahoo Finance:TTE",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/totalenergies-enxtpa-tte-stock-still-090942828.html?.tsrc=rss",
+      "n": 11,
+      "symbol": "IRDM",
+      "short": "IRDM — Iridium Communications (IRDM) Partnership And Dividend News Keeps Undervalued Narrative…",
+      "detail": "IRDM\n重點：新聞\n標題：Iridium Communications (IRDM) Partnership And Dividend News Keeps Undervalued Narrative In Focus\n摘要：Iridium Communications (IRDM) is in focus after two fresh headlines. The satellite operator extended its partnership with the National Geographic Society and also declared a regular quarterly dividend of US$0.16 per share. Recent trading reflects that story catching investors’ a…\n來源：Yahoo Finance:IRDM",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/iridium-communications-irdm-partnership-dividend-131106484.html?.tsrc=rss",
+      "source": "Yahoo Finance:IRDM",
+      "kind": "news"
+    },
+    {
+      "n": 12,
+      "symbol": "LNG",
+      "short": "LNG — TotalEnergies Targets Growing Marine Fuel Market With Sembcorp Partnership",
+      "detail": "LNG\n重點：新聞\n標題：TotalEnergies Targets Growing Marine Fuel Market With Sembcorp Partnership\n摘要：TotalEnergies SE (NYSE:TTE) announced Wednesday that it agreed to establish a 50:50 joint venture (JV) with Sembcorp Fuels to provide liquefied natural gas (LNG) bunkering services in Singapore, expanding its presence in the marine fuel market. The companies did not disclose fin…\n來源：Yahoo Finance:TTE",
+      "url": "https://finance.yahoo.com/energy/articles/totalenergies-targets-growing-marine-fuel-124604714.html?.tsrc=rss",
       "source": "Yahoo Finance:TTE",
       "kind": "news"
     }
