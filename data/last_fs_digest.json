@@ -1,56 +1,65 @@
 {
-  "title": "FS新聞 12-17 06:15",
-  "list_name": "FirstScreen_2026-12-17_061520_comma.txt",
-  "created_at": "2026-12-17T06:15:27.463645+00:00",
+  "title": "FS新聞 12-17 11:26",
+  "list_name": "FirstScreen_2026-12-17_112621_comma.txt",
+  "created_at": "2026-12-17T11:26:28.912520+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "A",
-      "short": "A — Viant Technology CFO sells $274,130 in class A stock - Investing.com",
-      "detail": "A\n重點：新聞\n標題：Viant Technology CFO sells $274,130 in class A stock - Investing.com\n摘要：<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQVnQ4dlgzWGJ6ZkhsNDlzTnhWSGh5Y1gyRGpyZF9qVmlYOGVXWDhmenVzNHpRZFhvOHJ2a0d2VHF3cllqVVN5cHpMbW96X2FpUXg0MUp1TDlNR1EtWkMySUV2aEdaSzhKUHlwWjRiNzMyU0hOeHpxRHduQS1QWjZRWWRJb3RoSUtjY2YyMVNyZ1piblNtdjREc25DTWFiclRsU21LVXNtaUxvS…\n來源：Google News:A",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVnQ4dlgzWGJ6ZkhsNDlzTnhWSGh5Y1gyRGpyZF9qVmlYOGVXWDhmenVzNHpRZFhvOHJ2a0d2VHF3cllqVVN5cHpMbW96X2FpUXg0MUp1TDlNR1EtWkMySUV2aEdaSzhKUHlwWjRiNzMyU0hOeHpxRHduQS1QWjZRWWRJb3RoSUtjY2YyMVNyZ1piblNtdjREc25DTWFiclRsU21LVXNtaUxvSEN4U1lWRldPMzFtZw?oc=5",
-      "source": "Google News:A",
+      "symbol": "EC",
+      "short": "EC — Ecopetrol announces adjustments to its organizational structure",
+      "detail": "EC\n重點：新聞\n標題：Ecopetrol announces adjustments to its organizational structure\n摘要：Ecopetrol S.A. (BVC: ECOPETROL; NYSE: EC) (\"Ecopetrol\") announces that its Board of Directors, in a meeting held today, approved adjustments to the first tier of Ecopetrol's organizational structure, which will take effect no later than January 15, 2027. The main adjustments are…\n來源：Yahoo Finance:EC\n其他：Ecopetrol Group unveils its new strategy: El Renacer, a new…",
+      "url": "https://finance.yahoo.com/energy/articles/ecopetrol-announces-adjustments-organizational-structure-062800871.html?.tsrc=rss",
+      "source": "Yahoo Finance:EC",
       "kind": "news"
     },
     {
       "n": 2,
-      "symbol": "BKNG",
-      "short": "BKNG — AI相關、業績／指引：Booking Holdings (BKNG) Stock Still Looks Like a Bargain On Its 57% Run",
-      "detail": "BKNG\n重點：AI相關、業績／指引\n標題：Booking Holdings (BKNG) Stock Still Looks Like a Bargain On Its 57% Run\n摘要：Booking Holdings has seen its share price slide in 2026, yet over a longer horizon the stock still shows a solid multi year gain. This puts fresh focus on whether today’s valuation is really supported by its earnings power. With the travel booking giant now trading near its 52 w…\n來源：Yahoo Finance:BKNG",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/booking-holdings-bkng-stock-still-001642808.html?.tsrc=rss",
-      "source": "Yahoo Finance:BKNG",
-      "kind": "news"
-    },
-    {
-      "n": 3,
-      "symbol": "BNY",
-      "short": "BNY — AI相關：Does AI Compliance Push Change The Bull Case For Bank of New York Mellon Corporation (B…",
-      "detail": "BNY\n重點：AI相關\n標題：Does AI Compliance Push Change The Bull Case For Bank of New York Mellon Corporation (BNY)?\n摘要：BNY recently filed a US$34.555 million shelf registration for 250,000 common shares tied to its employee plans and appointed veteran executive Kelly McElhaney to lead product and transformation at its Enterprise Onboarding Platform, including oversight of its Pittsburgh operatio…\n來源：Yahoo Finance:BNY",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/does-ai-compliance-push-change-232240958.html?.tsrc=rss",
-      "source": "Yahoo Finance:BNY",
-      "kind": "news"
-    },
-    {
-      "n": 4,
       "symbol": "FDX",
-      "short": "FDX — How Investors May Respond To FedEx (FDX) Vietnam Cargo Expansion",
-      "detail": "FDX\n重點：新聞\n標題：How Investors May Respond To FedEx (FDX) Vietnam Cargo Expansion\n摘要：FedEx signed air cargo and express terminal agreements with Vietnam Airlines in December 2026 to expand capacity, speed up cargo handling, and support long term logistics development at key Vietnamese airports, including future hubs. The Vietnam Airlines partnership gives FedEx …\n來源：Yahoo Finance:FDX",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-fedex-fdx-001707844.html?.tsrc=rss",
+      "short": "FDX — FedEx (FDX) Stock Could Be 38% Undervalued As Cargo Deal Builds",
+      "detail": "FDX\n重點：新聞\n標題：FedEx (FDX) Stock Could Be 38% Undervalued As Cargo Deal Builds\n摘要：FedEx has delivered a strong multiyear share price run, yet the real question for investors is whether the current valuation is properly grounded in the cash the business can generate. Recent news, from cargo partnerships to cost pressures and a sizeable tariff refund claim, put…\n來源：Yahoo Finance:FDX\n其他：FedEx (FDX) Stock Could Be 38% Undervalued As Cargo Deal Bu…",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fedex-fdx-stock-could-38-090952584.html?.tsrc=rss",
       "source": "Yahoo Finance:FDX",
       "kind": "news"
     },
     {
+      "n": 3,
+      "symbol": "MDT",
+      "short": "MDT — 併購／交易：Medtronic (MDT) Completes Contego Acquisition To Expand Carotid Therapy Portfolio",
+      "detail": "MDT\n重點：併購／交易\n標題：Medtronic (MDT) Completes Contego Acquisition To Expand Carotid Therapy Portfolio\n摘要：Medtronic (NYSE:MDT) has completed its acquisition of Contego Medical, adding FDA approved carotid revascularization solutions to its portfolio. The deal brings Contego's Neuroguard IEP system into Medtronic's suite of next generation carotid artery disease treatment products. M…\n來源：Yahoo Finance:MDT",
+      "url": "https://finance.yahoo.com/healthcare/articles/medtronic-mdt-completes-contego-acquisition-100817605.html?.tsrc=rss",
+      "source": "Yahoo Finance:MDT",
+      "kind": "news"
+    },
+    {
+      "n": 4,
+      "symbol": "NWS",
+      "short": "NWS — Rep. Gilbert Ray Cisneros, Jr. Unloads Shares of News Corporation (NASDAQ:NWS) - Market…",
+      "detail": "NWS\n重點：新聞\n標題：Rep. Gilbert Ray Cisneros, Jr. Unloads Shares of News Corporation (NASDAQ:NWS) - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNGtyNTRQNUhkNzBWbHdlM3VWRTA2Qm1nUllrc2hJQVNVRjJqSDU2VDBDRXFGMWhaRjRDYnNKUHFPcWlrSEktZGc4LUQ5bi1CTWRkX3luNjN5TWdDeGxYN2RsUUJvYjlHVE85T3dKQ3p4bFhkdnc2UnBXUGo1dTdkaXNQYW5pZ1VsS0QyZ0x6OENFSG9iUFZ2VzEzV1FsbzN4YmdhbERadGg3Z…\n來源：Google News:NWS",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNGtyNTRQNUhkNzBWbHdlM3VWRTA2Qm1nUllrc2hJQVNVRjJqSDU2VDBDRXFGMWhaRjRDYnNKUHFPcWlrSEktZGc4LUQ5bi1CTWRkX3luNjN5TWdDeGxYN2RsUUJvYjlHVE85T3dKQ3p4bFhkdnc2UnBXUGo1dTdkaXNQYW5pZ1VsS0QyZ0x6OENFSG9iUFZ2VzEzV1FsbzN4YmdhbERadGg3ZkZuenpnMGlmSlJuMzdCRlpvWVR4OTdBZDA2OW5mRHZFaldPdTFwUWc?oc=5",
+      "source": "Google News:NWS",
+      "kind": "news"
+    },
+    {
       "n": 5,
-      "symbol": "LULU",
-      "short": "LULU — LULU Stock Drop – Robbins LLP Reminds Investors They May Be - GlobeNewswire",
-      "detail": "LULU\n重點：新聞\n標題：LULU Stock Drop – Robbins LLP Reminds Investors They May Be - GlobeNewswire\n摘要：<a href=\"https://news.google.com/rss/articles/CBMisAJBVV95cUxPZ2hnWXhYOWR2R1loNjBPUTB5M3ZHRUtFY21UcFo2N1FLU3MtWktPejJFMzNmYmRManl3TjB0T3V5Yko5VmV3ZGZhbDRBR2dWSEVqTlY5RjdxaTZTbzBSd29OR3hyM1NzU2pHQXNkMW1Lc0dab3laMmpMVDVJTmRjRmpNNkItU2tKQWtJb2pCTEt1RTVvWi0wLTFUbGxkMno4Q1llMHdKam4zV…\n來源：Google News:LULU",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPZ2hnWXhYOWR2R1loNjBPUTB5M3ZHRUtFY21UcFo2N1FLU3MtWktPejJFMzNmYmRManl3TjB0T3V5Yko5VmV3ZGZhbDRBR2dWSEVqTlY5RjdxaTZTbzBSd29OR3hyM1NzU2pHQXNkMW1Lc0dab3laMmpMVDVJTmRjRmpNNkItU2tKQWtJb2pCTEt1RTVvWi0wLTFUbGxkMno4Q1llMHdKam4zVHhtbU84cWhQWXVkREdrMmNKVkt4XzlKUlNCUHRUZnU3b1E3NnFtdUttVVdId3VNTEtSV0x0TlJfT0FpSzdmVVctNmpjRjdfazhWRVJYdEVkVkNBTkxzZ2pBbkZOYnV5eW5USFFhaExhLWNNcjcwRUpSX2VZWDIwVVR1NXJpWVlmb0x2RlNR?oc=5",
-      "source": "Google News:LULU",
+      "symbol": "RITM",
+      "short": "RITM — Rithm Capital Sees Unusually High Options Volume (NYSE:RITM) - MarketBeat",
+      "detail": "RITM\n重點：新聞\n標題：Rithm Capital Sees Unusually High Options Volume (NYSE:RITM) - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNV2dVOU1nT19jUVRfOHk5RVhJYmdRVUVwaW8yWDVfcWR3Y1RIazZpbnlaQlRpTkY3TkVZd25adTBuVTFaWUtWenJWVEl0Q21LZmsxZkpfQmpjU1I0aVZsN1dRb1RRUWhFMng4QkRjT1BsTko3VHdHcUU3dXIyallHQ0NsMWowSmdEdjk2MEw2WTF5UzBrcDVmVEhQVWw3NEhhSHZhUDFRZ1NxU…\n來源：Google News:RITM",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV2dVOU1nT19jUVRfOHk5RVhJYmdRVUVwaW8yWDVfcWR3Y1RIazZpbnlaQlRpTkY3TkVZd25adTBuVTFaWUtWenJWVEl0Q21LZmsxZkpfQmpjU1I0aVZsN1dRb1RRUWhFMng4QkRjT1BsTko3VHdHcUU3dXIyallHQ0NsMWowSmdEdjk2MEw2WTF5UzBrcDVmVEhQVWw3NEhhSHZhUDFRZ1NxUEFxQjg1ejV3dU5lcUdpTnFxZQ?oc=5",
+      "source": "Google News:RITM",
       "kind": "news"
     },
     {
       "n": 6,
+      "symbol": "TTE",
+      "short": "TTE — Papua New Guinea: TotalEnergies Approves Final Investment Decision for Papua LNG",
+      "detail": "TTE\n重點：新聞\n標題：Papua New Guinea: TotalEnergies Approves Final Investment Decision for Papua LNG\n摘要：PARIS, December 17, 2026--TotalEnergies (Paris:TTE) (LSE:TTE) (NYSE:TTE), together with its partners, has taken the Final Investment Decision (FID) for the Papua LNG project in Papua New Guinea. The project is expected to produce an average 5.6 million metric tons of LNG per yea…\n來源：Yahoo Finance:TTE",
+      "url": "https://finance.yahoo.com/energy/articles/papua-guinea-totalenergies-approves-final-093400390.html?.tsrc=rss",
+      "source": "Yahoo Finance:TTE",
+      "kind": "news"
+    },
+    {
+      "n": 7,
       "symbol": "YETI",
       "short": "YETI — 業績／指引：Has YETI Holdings (YETI) Fallen Far Enough To Look Cheap?",
       "detail": "YETI\n重點：業績／指引\n標題：Has YETI Holdings (YETI) Fallen Far Enough To Look Cheap?\n摘要：YETI Holdings has seen its share price struggle in recent years, which puts fresh focus on whether the current US$33.31 level lines up with what the business earns. With the stock under pressure, the key issue for you is how much of the setback is already reflected in the market…\n來源：Yahoo Finance:YETI",
