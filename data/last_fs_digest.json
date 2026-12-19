@@ -1,97 +1,43 @@
 {
-  "title": "FS新聞 12-18 16:07",
-  "list_name": "FirstScreen_2026-12-18_160700_comma.txt",
-  "created_at": "2026-12-18T16:07:09.006208+00:00",
+  "title": "FS新聞 12-19 05:30",
+  "list_name": "FirstScreen_2026-12-19_053045_comma.txt",
+  "created_at": "2026-12-19T05:30:52.904469+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "AEO",
-      "short": "AEO — 併購／交易：Tapestry vs. American Eagle: Which Retail Stock Has More Upside?",
-      "detail": "AEO\n重點：併購／交易\n標題：Tapestry vs. American Eagle: Which Retail Stock Has More Upside?\n摘要：TPR and AEO are pursuing growth through brand innovation, customer acquisition and retail expansion, but which stock offers a more compelling investment case?\n來源：Yahoo Finance:AEO",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tapestry-vs-american-eagle-retail-140600139.html?.tsrc=rss",
-      "source": "Yahoo Finance:AEO",
+      "symbol": "A",
+      "short": "A — We Asked a Stock Broker Their Top Choices for 2027 - TheWrap",
+      "detail": "A\n重點：新聞\n標題：We Asked a Stock Broker Their Top Choices for 2027 - TheWrap\n摘要：<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNRmVnWlZBWmxBVHF2emJqeDdfNE9Zc0JIQ1dSdjJFczJjcFowTEFVemlYeG84MjhHYThHbC1WWklBZFl3LWRNeDItMEN6RlZNd1BuSUY3T2tWMnVJVmVFMS1rd3ZNUTNmWlM5dFl2WFBxOVNMX1pDTkQxS0xZRFVKek9GdWc5T0JGVXBpTmpzN2hnbEJFaDkyRGt6WWxBNXgxMGdVa2I0V0VXT…\n來源：Google News:A",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRmVnWlZBWmxBVHF2emJqeDdfNE9Zc0JIQ1dSdjJFczJjcFowTEFVemlYeG84MjhHYThHbC1WWklBZFl3LWRNeDItMEN6RlZNd1BuSUY3T2tWMnVJVmVFMS1rd3ZNUTNmWlM5dFl2WFBxOVNMX1pDTkQxS0xZRFVKek9GdWc5T0JGVXBpTmpzN2hnbEJFaDkyRGt6WWxBNXgxMGdVa2I0V0VXTkYyU1FCaElUenY?oc=5",
+      "source": "Google News:A",
       "kind": "news"
     },
     {
       "n": 2,
       "symbol": "ANET",
-      "short": "ANET — AI相關：Arista Networks (ANET) Stock Could Be 22% Overvalued As AI Demand Builds - Simply Wall …",
-      "detail": "ANET\n重點：AI相關\n標題：Arista Networks (ANET) Stock Could Be 22% Overvalued As AI Demand Builds - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQZkNNTmMtMHBzMVZMa251TVJMaTY1MDFsTmYtMG40TGFZcm9IWFNBdFg3LXAzY0FnS1VPSjk1ZC02OXhWVGlmbHNsYTZwdUEzZlN0UW51eEY4Z2VoVWVEclVRSkRMaklRMFRSOTRPaE8xeExFLW96Vi1Md2YyTnVnWTZmQUJGQmNvSEFVZ1hKNDJVYndpaDhydWpFdzh5b2RmZGFMeGtBam8te…\n來源：Google News:ANET",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZkNNTmMtMHBzMVZMa251TVJMaTY1MDFsTmYtMG40TGFZcm9IWFNBdFg3LXAzY0FnS1VPSjk1ZC02OXhWVGlmbHNsYTZwdUEzZlN0UW51eEY4Z2VoVWVEclVRSkRMaklRMFRSOTRPaE8xeExFLW96Vi1Md2YyTnVnWTZmQUJGQmNvSEFVZ1hKNDJVYndpaDhydWpFdzh5b2RmZGFMeGtBam8teDJvYnhXNVd0Smp2YUpmbnVMN2Z6R2ZjSVFRYl9n0gHMAUFVX3lxTE5SNnYzR01FOWh6V0puamRlSGJUei1LUTVVT2Q0NGViZE02YjBDdlljY29DX0hEVkc2QnF6NTY2b2dJY1VqVVhLaWw0UXpna1Yta1BxUTNRT0FSMzB0MTdUN0NUR0JmcENjTDNCakhScUhnZXdRclFZaFdQYnNmSXhwd2o2OFBiRDJ5dDd4R2NJVmFLcXJhN1A2d3dNbDU2YWh3clliczlYTzQydkx4Wkt3MkRSdFVlVFhsLTVTZDVKZndsOElueE1CMnJyYQ?oc=5",
-      "source": "Google News:ANET",
+      "short": "ANET — AI相關、業績／指引：What Arista Networks (ANET) Bulls Got Right Before A 76% Jump",
+      "detail": "ANET\n重點：AI相關、業績／指引\n標題：What Arista Networks (ANET) Bulls Got Right Before A 76% Jump\n摘要：If you only looked at Arista Networks’s latest quarterly headlines, with record Q3 revenue and fatter net margins, you might assume the share price simply tracked textbook business progress. Investors who held Arista Networks over the past year are up 76.3%, including dividends.…\n來源：Yahoo Finance:ANET",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-bulls-got-221120138.html?.tsrc=rss",
+      "source": "Yahoo Finance:ANET",
       "kind": "news"
     },
     {
       "n": 3,
-      "symbol": "BNY",
-      "short": "BNY — AI相關：How AI Compliance Push At Bank Of New York Mellon Corporation (BNY) Has Changed Its Inv…",
-      "detail": "BNY\n重點：AI相關\n標題：How AI Compliance Push At Bank Of New York Mellon Corporation (BNY) Has Changed Its Investment Story - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxON0JhSEVMZHhsRkg2WDZUOFVOcGhQcC1EcU9CdEVnVUtZUkdfT3gtZDBpYkZKYzRWSzNwSWMtMUtuejJkQV9kMTI3SWZVSlNCQTlpY3lfQVVFdGNzRHc5cDN4SXZoNVBzVnJBcnNRaWtEUWFPRVBuVGdkbG1oeTJtYVdxVzBpYUtDeGtYMGVUeE1fdUUzZjRDenM4S29hMlZUdnZCYkhlc0tlS…\n來源：Google News:BNY",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON0JhSEVMZHhsRkg2WDZUOFVOcGhQcC1EcU9CdEVnVUtZUkdfT3gtZDBpYkZKYzRWSzNwSWMtMUtuejJkQV9kMTI3SWZVSlNCQTlpY3lfQVVFdGNzRHc5cDN4SXZoNVBzVnJBcnNRaWtEUWFPRVBuVGdkbG1oeTJtYVdxVzBpYUtDeGtYMGVUeE1fdUUzZjRDenM4S29hMlZUdnZCYkhlc0tlSmhNamZlLURXaVNLWF9nX2xjNmUxdEU5MHVNR1RwNXRUN3Q2T1pFTTUtVDl1eFVXWDZNQVp4ZnpORW9mSDAx0gHuAUFVX3lxTE83bGpfV1ZQRmZtRzdwZTg3cm9FQUxiMnZCdG80N2JvcUZ4M01odlRELU4zbjNPZmdIY2hhMDUtZmF6MEVrTENSV0FreTJJa3FBX0VEdFU3NmZkVVFvR2NXNG1fQWpZSGNqbEdSMVNqMzE2ZkVPZ1JCb3pNNnNlTkFJX252QkpkdzJZMmx4Qi1pUUc0cWliWndwNFB1M1VJSUxrekJpYjVkUWhSUWRCV3RjRTUwQVQ4c2dTMHV3dUxXQWZSbFRnLXRwajVKNC1xV1dHQTVKQ1hrcTZJbWxJVHFUTE9jZmc4dy1LMHUyZFE?oc=5",
-      "source": "Google News:BNY",
+      "symbol": "EC",
+      "short": "EC — Moody's Affirms Ecopetrol's Global and Standalone Credit Ratings at Ba2 and b1, respect…",
+      "detail": "EC\n重點：新聞\n標題：Moody's Affirms Ecopetrol's Global and Standalone Credit Ratings at Ba2 and b1, respectively\n摘要：Ecopetrol S.A. (BVC: ECOPETROL; NYSE: EC) (\"Ecopetrol\" and together with its subsidiaries, the \"Ecopetrol Group\") announces that Moody's Ratings (\"Moody's\") has affirmed Ecopetrol's global credit rating at Ba2. Moody's also affirmed Ecopetrol's Baseline Credit Assessment (BCA), …\n來源：Yahoo Finance:EC",
+      "url": "https://finance.yahoo.com/energy/articles/moodys-affirms-ecopetrols-global-standalone-222100089.html?.tsrc=rss",
+      "source": "Yahoo Finance:EC",
       "kind": "news"
     },
     {
       "n": 4,
-      "symbol": "CRM",
-      "short": "CRM — AI相關：“Anyone That Claims They’re a System of Record Loses,” per Jason Lemkin. So Where Does …",
-      "detail": "CRM\n重點：AI相關\n標題：“Anyone That Claims They’re a System of Record Loses,” per Jason Lemkin. So Where Does That Leave Salesforce?\n摘要：Key TakeawaysJason Lemkin argues AI agents will leave customers using their CRM less rather than canceling it. Salesforce’s finance chief says human usage is stable while the number of agents using its system grew 6x, and Salesforce charges mostly per user.\n來源：Yahoo Finance:CRM",
-      "url": "https://www.tikr.com/blog/anyone-that-claims-theyre-a-system-of-record-loses-per-jason-lemkin-so-where-does-that-leave-salesforce?ref=yahoofinance&tlnk=yf-261218-qh48jrg8&.tsrc=rss",
-      "source": "Yahoo Finance:CRM",
-      "kind": "news"
-    },
-    {
-      "n": 5,
-      "symbol": "FRSH",
-      "short": "FRSH — Freshworks Inc. (NASDAQ:FRSH) Stock Rated \"Moderate Buy\" by Wall Street Brokerages - Ma…",
-      "detail": "FRSH\n重點：新聞\n標題：Freshworks Inc. (NASDAQ:FRSH) Stock Rated \"Moderate Buy\" by Wall Street Brokerages - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTjByYUw3MXl3ODJkeWFSYWZUUUcxTF93Q0xQVkcwaVg0Mm1FUzY2WTNRUm1sZHNXWEVqUUJDVVYtMWpDdWY0T3pYTjhKVEJpWm0xZXpNVUg1akRTN1BSX2JIVWZtQ1dhNTJfM1ZJckRzeTRlajQtLXMxVkx1eEhiSjQzSzEyWm5PLVdyQUZWM3gzaklfMU8weG9LTWE3cTBtUU9lLVg1cERfd…\n來源：Google News:FRSH",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTjByYUw3MXl3ODJkeWFSYWZUUUcxTF93Q0xQVkcwaVg0Mm1FUzY2WTNRUm1sZHNXWEVqUUJDVVYtMWpDdWY0T3pYTjhKVEJpWm0xZXpNVUg1akRTN1BSX2JIVWZtQ1dhNTJfM1ZJckRzeTRlajQtLXMxVkx1eEhiSjQzSzEyWm5PLVdyQUZWM3gzaklfMU8weG9LTWE3cTBtUU9lLVg1cERfd2d6TktJMjdsR2JBanpWWUFmWThMY3pURnprakpialF5Y3JyRVNydm13bmJraHk?oc=5",
-      "source": "Google News:FRSH",
-      "kind": "news"
-    },
-    {
-      "n": 6,
-      "symbol": "GPC",
-      "short": "GPC — Genuine Parts (NYSE:GPC) Downgraded by JPMorgan Chase & Co. to Neutral - MarketBeat",
-      "detail": "GPC\n重點：新聞\n標題：Genuine Parts (NYSE:GPC) Downgraded by JPMorgan Chase & Co. to Neutral - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQV24xNFFFUDlZNTRZY3h1RzZnMTZFVjlNeElmMlQtZU1zQjBrYXdsWW9Ed1IyQnJmMDNoT0dMbkp3bDhvNDR3SHcwQWZUXzNURXZfOVc5eU03N1pGQWJtanBqNXhTc29JOWdOVlhmZGlGNjhhajlRS0puZWFmeWJFR2psREw3MXFneFRIQjdFV3JwT00wY1ZGQi1abmsxUzdQY1pTdHhaWkx4e…\n來源：Google News:GPC",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV24xNFFFUDlZNTRZY3h1RzZnMTZFVjlNeElmMlQtZU1zQjBrYXdsWW9Ed1IyQnJmMDNoT0dMbkp3bDhvNDR3SHcwQWZUXzNURXZfOVc5eU03N1pGQWJtanBqNXhTc29JOWdOVlhmZGlGNjhhajlRS0puZWFmeWJFR2psREw3MXFneFRIQjdFV3JwT00wY1ZGQi1abmsxUzdQY1pTdHhaWkx4eWpBOEw2NjRpTFN1ZThfQjNpMDBNQktPdXFqSFE?oc=5",
-      "source": "Google News:GPC",
-      "kind": "news"
-    },
-    {
-      "n": 7,
-      "symbol": "JD",
-      "short": "JD — JD.com (NASDAQ:JD) Stock Rating Raised to Hold at Zacks Research - MarketBeat",
-      "detail": "JD\n重點：新聞\n標題：JD.com (NASDAQ:JD) Stock Rating Raised to Hold at Zacks Research - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxObFR0MHdiT3E3OGR2LW11SG9hLXQ5bm1Da0gtS1R4SDh6T1haa0NkSmNyOXUzTlBKY0V2eU1ka0htc3hWT0stVUtIZWVtaWtHOWY5bmV5Y2UtdWROSVpKbzMxeTdTSDJMN2p3MklQWjRFdW1Qb3lOSDJpOVFEQnFNYVFtSW1QZUhtR3F6emRndFNpaFk1czg0dlFKQWozaWVCdW9neml4RW1Wb…\n來源：Google News:JD",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObFR0MHdiT3E3OGR2LW11SG9hLXQ5bm1Da0gtS1R4SDh6T1haa0NkSmNyOXUzTlBKY0V2eU1ka0htc3hWT0stVUtIZWVtaWtHOWY5bmV5Y2UtdWROSVpKbzMxeTdTSDJMN2p3MklQWjRFdW1Qb3lOSDJpOVFEQnFNYVFtSW1QZUhtR3F6emRndFNpaFk1czg0dlFKQWozaWVCdW9neml4RW1WbTJpaFFwWnRwX3V0R041WFBhLUR5R3c?oc=5",
-      "source": "Google News:JD",
-      "kind": "news"
-    },
-    {
-      "n": 8,
-      "symbol": "OKTA",
-      "short": "OKTA — 併購／交易：Okta Just Gained 15% in a Month. Its CEO Says Cyber “Shouldn’t Get Paid on Hype and Fea…",
-      "detail": "OKTA\n重點：併購／交易\n標題：Okta Just Gained 15% in a Month. Its CEO Says Cyber “Shouldn’t Get Paid on Hype and Fear.” Take Profits?\n摘要：Key TakeawaysOkta stock is up 15% in the past month as Palo Alto Networks, CrowdStrike and other cybersecurity stocks rallied on fear headlines, from a Homeland Security warning to CrowdStrike’s acquisition deal. Okta’s own Dec.\n來源：Yahoo Finance:OKTA",
-      "url": "https://www.tikr.com/blog/okta-just-gained-15-in-a-month-its-ceo-says-cyber-shouldnt-get-paid-on-hype-and-fear-take-profits?ref=yahoofinance&tlnk=yf-261218-5hf8f488&.tsrc=rss",
-      "source": "Yahoo Finance:OKTA",
-      "kind": "news"
-    },
-    {
-      "n": 9,
-      "symbol": "STT",
-      "short": "STT — State Street (NYSE:STT) Rating Lowered to \"Market Perform\" at BMO Capital Markets - Mar…",
-      "detail": "STT\n重點：新聞\n標題：State Street (NYSE:STT) Rating Lowered to \"Market Perform\" at BMO Capital Markets - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSjFHZnVSOV9hMjZ4djFDUFMyU2pTOXQtOFNVOHZjRUwyeEoyWEEtOElOOGR1U2pDaEg1MXpSZEozUEhPdVF6UWFfbGRHb19uNWI3V1FhdTZxLUswY1BLQzlSUTZkR2JDdEszSHozWjlPWG5oNGs4WjNkeVdRd2xMTDJPRWxYdEZRVlZZNEhhaTFtQmhuSThZMlRjc21NNEhIWEw3eGYwSGpuL…\n來源：Google News:STT",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSjFHZnVSOV9hMjZ4djFDUFMyU2pTOXQtOFNVOHZjRUwyeEoyWEEtOElOOGR1U2pDaEg1MXpSZEozUEhPdVF6UWFfbGRHb19uNWI3V1FhdTZxLUswY1BLQzlSUTZkR2JDdEszSHozWjlPWG5oNGs4WjNkeVdRd2xMTDJPRWxYdEZRVlZZNEhhaTFtQmhuSThZMlRjc21NNEhIWEw3eGYwSGpuLTRFVEdkRlEwRFBrNTFCRmlIR1NDbk1zU0RqaGphVXh0cG9EZm1vRUtqN3Jn?oc=5",
-      "source": "Google News:STT",
-      "kind": "news"
-    },
-    {
-      "n": 10,
-      "symbol": "TGT",
-      "short": "TGT — AI相關：Walmart, Target and Costco Bet on AI to Drive Retail Growth in 2027",
-      "detail": "TGT\n重點：AI相關\n標題：Walmart, Target and Costco Bet on AI to Drive Retail Growth in 2027\n摘要：WMT, TGT and COST are investing in AI, digital commerce and faster delivery. Can these strategies translate into stronger retail growth and profitability in 2027?\n來源：Yahoo Finance:TGT",
-      "url": "https://finance.yahoo.com/technology/ai/articles/walmart-target-costco-bet-ai-130400471.html?.tsrc=rss",
-      "source": "Yahoo Finance:TGT",
+      "symbol": "LULU",
+      "short": "LULU — LULU Stock Slips Overnight: BMO Capital Sees 32% Downside For Lululemon Even As It Begi…",
+      "detail": "LULU\n重點：新聞\n標題：LULU Stock Slips Overnight: BMO Capital Sees 32% Downside For Lululemon Even As It Begins New CEO-Led Reset - Stocktwits\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbklIN09BelZSTC1sUmNMallQVW4zdEUybkpsNEZLTXFkb2tzMXVHUFV6bG5hUDNmaUo3V1RjeWVZUld2cXFHTlF0bVFqVU9kZDJ2dEpuTFRWTTdvMjFoWXpfTkx1TlVrYVBFbFdJRWxfZWRzMUVxX3ZNY3VTSXZvQURhRDM5MW1XaWtFY3B0SGdlcFc1TXdrbFlKalk1b2NvMk4wRndUSUtEN…\n來源：Google News:LULU",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbklIN09BelZSTC1sUmNMallQVW4zdEUybkpsNEZLTXFkb2tzMXVHUFV6bG5hUDNmaUo3V1RjeWVZUld2cXFHTlF0bVFqVU9kZDJ2dEpuTFRWTTdvMjFoWXpfTkx1TlVrYVBFbFdJRWxfZWRzMUVxX3ZNY3VTSXZvQURhRDM5MW1XaWtFY3B0SGdlcFc1TXdrbFlKalk1b2NvMk4wRndUSUtENVZuU0UwV2FyQVVuZGdKZjJxNUNITUdfRnN0TlRCTXBRaFJ3ZkpsMGFNU2ZzLXBMeWVuQks4bUh6SDFmWi0xNUI1cjNHYXkxYS1FNEdaaEJieU9FUQ?oc=5",
+      "source": "Google News:LULU",
       "kind": "news"
     }
   ]
