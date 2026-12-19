@@ -1,7 +1,7 @@
 {
-  "title": "FS新聞 12-19 10:27",
-  "list_name": "FirstScreen_2026-12-19_102718_comma.txt",
-  "created_at": "2026-12-19T10:27:25.905630+00:00",
+  "title": "FS新聞 12-19 15:24",
+  "list_name": "FirstScreen_2026-12-19_152444_comma.txt",
+  "created_at": "2026-12-19T15:24:53.335573+00:00",
   "x_note": "",
   "items": [
     {
@@ -11,6 +11,24 @@
       "detail": "CRSP\n重點：新聞\n標題：CRISPR Therapeutics (NASDAQ:CRSP) Stock Rating Lowered by Wall Street Zen - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxONFJoWmZuUUdPbWZlNTlma1laamRHYklYby1MYUx4MU5IQUFqckwzQ3h2T0ZmN3JXT2owd253VTBMb204R3R4Y2N1QkdlMWcyN2VFUnJQXzVidDNsNm9qM0hyN3ViVmlaV29TZmVXWjNYSEJWYnowRnh1T2FZMTNFcHZmZ3dfNm5nTnZtTVRuQXdpUTc5YmVXaWtmbVE5S3I0ZVM5QUNoa0JwV…\n來源：Google News:CRSP",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONFJoWmZuUUdPbWZlNTlma1laamRHYklYby1MYUx4MU5IQUFqckwzQ3h2T0ZmN3JXT2owd253VTBMb204R3R4Y2N1QkdlMWcyN2VFUnJQXzVidDNsNm9qM0hyN3ViVmlaV29TZmVXWjNYSEJWYnowRnh1T2FZMTNFcHZmZ3dfNm5nTnZtTVRuQXdpUTc5YmVXaWtmbVE5S3I0ZVM5QUNoa0JwVEFFOEx1R1pjU3o1Ui03R2ptc3oyVnR4TUNoZHg2UF9IcXZ6dw?oc=5",
       "source": "Google News:CRSP",
+      "kind": "news"
+    },
+    {
+      "n": 2,
+      "symbol": "NVCR",
+      "short": "NVCR — 業績／指引：NovoCure (NVCR) Stock Still Looks Undervalued On Its 85% Five Year Fall",
+      "detail": "NVCR\n重點：業績／指引\n標題：NovoCure (NVCR) Stock Still Looks Undervalued On Its 85% Five Year Fall\n摘要：NovoCure has seen its share price move around in recent years, and the question now is whether the current US$12.63 level still lines up with what its sales can reasonably support. With fresh regulatory setbacks and legal attention in the mix, investors are asking how much reven…\n來源：Yahoo Finance:NVCR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/novocure-nvcr-stock-still-looks-140814940.html?.tsrc=rss",
+      "source": "Yahoo Finance:NVCR",
+      "kind": "news"
+    },
+    {
+      "n": 3,
+      "symbol": "RITM",
+      "short": "RITM — Zacks Research Upgrades Rithm Capital (NYSE:RITM) to Strong-Buy - MarketBeat",
+      "detail": "RITM\n重點：新聞\n標題：Zacks Research Upgrades Rithm Capital (NYSE:RITM) to Strong-Buy - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxORTItSEVIeFVzbGpQM3dQVXZLMWQ4dmlGbEJHNVVGRk1iNlp6OXYzZV85UEhEQ0ROZThwcmwtQkJhcDY4M1ZKUnkxLXBqV25qYjZUbkFHYjRGUTF4ajlhOUZlVnVuaWp0WXRYRGF1Y3hwb29POGZKam5td1VVbzlYR2YxRXlVdVZGWDRRQzYxdGpwYUNWeThjRUZBeVhENlhjbTktN3Q3OGp1d…\n來源：Google News:RITM",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORTItSEVIeFVzbGpQM3dQVXZLMWQ4dmlGbEJHNVVGRk1iNlp6OXYzZV85UEhEQ0ROZThwcmwtQkJhcDY4M1ZKUnkxLXBqV25qYjZUbkFHYjRGUTF4ajlhOUZlVnVuaWp0WXRYRGF1Y3hwb29POGZKam5td1VVbzlYR2YxRXlVdVZGWDRRQzYxdGpwYUNWeThjRUZBeVhENlhjbTktN3Q3OGp1dUNYYlY5VTd1RHdtUFppYlpxeG0zS2E?oc=5",
+      "source": "Google News:RITM",
       "kind": "news"
     }
   ]
