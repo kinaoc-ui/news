@@ -1,43 +1,16 @@
 {
-  "title": "FS新聞 12-19 05:30",
-  "list_name": "FirstScreen_2026-12-19_053045_comma.txt",
-  "created_at": "2026-12-19T05:30:52.904469+00:00",
+  "title": "FS新聞 12-19 10:27",
+  "list_name": "FirstScreen_2026-12-19_102718_comma.txt",
+  "created_at": "2026-12-19T10:27:25.905630+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "A",
-      "short": "A — We Asked a Stock Broker Their Top Choices for 2027 - TheWrap",
-      "detail": "A\n重點：新聞\n標題：We Asked a Stock Broker Their Top Choices for 2027 - TheWrap\n摘要：<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNRmVnWlZBWmxBVHF2emJqeDdfNE9Zc0JIQ1dSdjJFczJjcFowTEFVemlYeG84MjhHYThHbC1WWklBZFl3LWRNeDItMEN6RlZNd1BuSUY3T2tWMnVJVmVFMS1rd3ZNUTNmWlM5dFl2WFBxOVNMX1pDTkQxS0xZRFVKek9GdWc5T0JGVXBpTmpzN2hnbEJFaDkyRGt6WWxBNXgxMGdVa2I0V0VXT…\n來源：Google News:A",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRmVnWlZBWmxBVHF2emJqeDdfNE9Zc0JIQ1dSdjJFczJjcFowTEFVemlYeG84MjhHYThHbC1WWklBZFl3LWRNeDItMEN6RlZNd1BuSUY3T2tWMnVJVmVFMS1rd3ZNUTNmWlM5dFl2WFBxOVNMX1pDTkQxS0xZRFVKek9GdWc5T0JGVXBpTmpzN2hnbEJFaDkyRGt6WWxBNXgxMGdVa2I0V0VXTkYyU1FCaElUenY?oc=5",
-      "source": "Google News:A",
-      "kind": "news"
-    },
-    {
-      "n": 2,
-      "symbol": "ANET",
-      "short": "ANET — AI相關、業績／指引：What Arista Networks (ANET) Bulls Got Right Before A 76% Jump",
-      "detail": "ANET\n重點：AI相關、業績／指引\n標題：What Arista Networks (ANET) Bulls Got Right Before A 76% Jump\n摘要：If you only looked at Arista Networks’s latest quarterly headlines, with record Q3 revenue and fatter net margins, you might assume the share price simply tracked textbook business progress. Investors who held Arista Networks over the past year are up 76.3%, including dividends.…\n來源：Yahoo Finance:ANET",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-bulls-got-221120138.html?.tsrc=rss",
-      "source": "Yahoo Finance:ANET",
-      "kind": "news"
-    },
-    {
-      "n": 3,
-      "symbol": "EC",
-      "short": "EC — Moody's Affirms Ecopetrol's Global and Standalone Credit Ratings at Ba2 and b1, respect…",
-      "detail": "EC\n重點：新聞\n標題：Moody's Affirms Ecopetrol's Global and Standalone Credit Ratings at Ba2 and b1, respectively\n摘要：Ecopetrol S.A. (BVC: ECOPETROL; NYSE: EC) (\"Ecopetrol\" and together with its subsidiaries, the \"Ecopetrol Group\") announces that Moody's Ratings (\"Moody's\") has affirmed Ecopetrol's global credit rating at Ba2. Moody's also affirmed Ecopetrol's Baseline Credit Assessment (BCA), …\n來源：Yahoo Finance:EC",
-      "url": "https://finance.yahoo.com/energy/articles/moodys-affirms-ecopetrols-global-standalone-222100089.html?.tsrc=rss",
-      "source": "Yahoo Finance:EC",
-      "kind": "news"
-    },
-    {
-      "n": 4,
-      "symbol": "LULU",
-      "short": "LULU — LULU Stock Slips Overnight: BMO Capital Sees 32% Downside For Lululemon Even As It Begi…",
-      "detail": "LULU\n重點：新聞\n標題：LULU Stock Slips Overnight: BMO Capital Sees 32% Downside For Lululemon Even As It Begins New CEO-Led Reset - Stocktwits\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbklIN09BelZSTC1sUmNMallQVW4zdEUybkpsNEZLTXFkb2tzMXVHUFV6bG5hUDNmaUo3V1RjeWVZUld2cXFHTlF0bVFqVU9kZDJ2dEpuTFRWTTdvMjFoWXpfTkx1TlVrYVBFbFdJRWxfZWRzMUVxX3ZNY3VTSXZvQURhRDM5MW1XaWtFY3B0SGdlcFc1TXdrbFlKalk1b2NvMk4wRndUSUtEN…\n來源：Google News:LULU",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbklIN09BelZSTC1sUmNMallQVW4zdEUybkpsNEZLTXFkb2tzMXVHUFV6bG5hUDNmaUo3V1RjeWVZUld2cXFHTlF0bVFqVU9kZDJ2dEpuTFRWTTdvMjFoWXpfTkx1TlVrYVBFbFdJRWxfZWRzMUVxX3ZNY3VTSXZvQURhRDM5MW1XaWtFY3B0SGdlcFc1TXdrbFlKalk1b2NvMk4wRndUSUtENVZuU0UwV2FyQVVuZGdKZjJxNUNITUdfRnN0TlRCTXBRaFJ3ZkpsMGFNU2ZzLXBMeWVuQks4bUh6SDFmWi0xNUI1cjNHYXkxYS1FNEdaaEJieU9FUQ?oc=5",
-      "source": "Google News:LULU",
+      "symbol": "CRSP",
+      "short": "CRSP — CRISPR Therapeutics (NASDAQ:CRSP) Stock Rating Lowered by Wall Street Zen - MarketBeat",
+      "detail": "CRSP\n重點：新聞\n標題：CRISPR Therapeutics (NASDAQ:CRSP) Stock Rating Lowered by Wall Street Zen - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxONFJoWmZuUUdPbWZlNTlma1laamRHYklYby1MYUx4MU5IQUFqckwzQ3h2T0ZmN3JXT2owd253VTBMb204R3R4Y2N1QkdlMWcyN2VFUnJQXzVidDNsNm9qM0hyN3ViVmlaV29TZmVXWjNYSEJWYnowRnh1T2FZMTNFcHZmZ3dfNm5nTnZtTVRuQXdpUTc5YmVXaWtmbVE5S3I0ZVM5QUNoa0JwV…\n來源：Google News:CRSP",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONFJoWmZuUUdPbWZlNTlma1laamRHYklYby1MYUx4MU5IQUFqckwzQ3h2T0ZmN3JXT2owd253VTBMb204R3R4Y2N1QkdlMWcyN2VFUnJQXzVidDNsNm9qM0hyN3ViVmlaV29TZmVXWjNYSEJWYnowRnh1T2FZMTNFcHZmZ3dfNm5nTnZtTVRuQXdpUTc5YmVXaWtmbVE5S3I0ZVM5QUNoa0JwVEFFOEx1R1pjU3o1Ui03R2ptc3oyVnR4TUNoZHg2UF9IcXZ6dw?oc=5",
+      "source": "Google News:CRSP",
       "kind": "news"
     }
   ]
