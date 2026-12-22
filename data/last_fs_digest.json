@@ -1,79 +1,52 @@
 {
-  "title": "FS新聞 12-21 19:43",
-  "list_name": "FirstScreen_2026-12-21_194316_comma.txt",
-  "created_at": "2026-12-21T19:43:25.584286+00:00",
+  "title": "FS新聞 12-22 06:53",
+  "list_name": "FirstScreen_2026-12-22_065304_comma.txt",
+  "created_at": "2026-12-22T06:53:12.308872+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "COF",
-      "short": "COF — Capital One (NYSE: COF) to acquire Cars.com for $993 mn to expand auto financing - Bein…",
-      "detail": "COF\n重點：新聞\n標題：Capital One (NYSE: COF) to acquire Cars.com for $993 mn to expand auto financing - Beinsure\n摘要：<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQdUxNUkpIOHBKN3IwUURUNkFnaG0yblVWU2F3VmUtdlFFUDBsWEpSeVlKaXNaRzhXcy1HR1JRUVp2ckpDM0JLbHVXcUVhenVEcGN1TzVfblFGblVkTFpHekl1QnV2XzFyZkVhWDE5Q2RwMEtyRmx5WjZ3QjgxVHRDVmkxc0dNU09rVjYwenM1MV91T2QyU1RQVmFZSGZ5MDVScnE1a2Fn?oc=5…\n來源：Google News:COF\n其他：Capital One Financial to Buy Cars.com in $993 Million Deal; Capital One Financial (COF) Agreed A $1 Billion All Cash Ac…",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdUxNUkpIOHBKN3IwUURUNkFnaG0yblVWU2F3VmUtdlFFUDBsWEpSeVlKaXNaRzhXcy1HR1JRUVp2ckpDM0JLbHVXcUVhenVEcGN1TzVfblFGblVkTFpHekl1QnV2XzFyZkVhWDE5Q2RwMEtyRmx5WjZ3QjgxVHRDVmkxc0dNU09rVjYwenM1MV91T2QyU1RQVmFZSGZ5MDVScnE1a2Fn?oc=5",
-      "source": "Google News:COF",
+      "symbol": "BHP",
+      "short": "BHP — This High-Yield Stock Could Lower Its Dividends in 2027. You Should Still Buy It.",
+      "detail": "BHP\n重點：新聞\n標題：This High-Yield Stock Could Lower Its Dividends in 2027. You Should Still Buy It.\n摘要：BHP Billiton's dividend for this fiscal year might be lower than the previous one. However, the stock still looks a buy following a 24% decline from its 2026 highs.\n來源：Yahoo Finance:BHP",
+      "url": "https://www.barchart.com/story/news/9387432/this-high-yield-stock-could-lower-its-dividends-in-2027-you-should-still-buy-it?.tsrc=rss",
+      "source": "Yahoo Finance:BHP",
       "kind": "news"
     },
     {
       "n": 2,
-      "symbol": "A",
-      "short": "A — AI相關：Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberr…",
-      "detail": "A\n重點：AI相關\n標題：Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi — hacked GA100 jumps from 56 to 112 SMs, out-speccing a stock A100 - Tom's Hardware\n摘要：<a href=\"https://news.google.com/rss/articles/CBMirgJBVV95cUxNb1FRcUF5N3NsQ2lvYXF4OXlRejd2RXNBYnVJQnFxZ3ZNRy1NNXFjMU8xV3dpb1VPc3d4OXhoTU5OSHVNQ1ZHTlNyUzNIRzZva1VfcXJBNFZ2Y2lrT2VjYVRPNjNrV3VuSzZ5ZDFfMC1XRTRSM0ctMVQtWXNJWVBYWEZCNFRqU3dMTXl5Q3ppVW5RTnlwQ2FRazVxS1RnQWdhZC0wRVh0Zmpsb…\n來源：Google News:A",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNb1FRcUF5N3NsQ2lvYXF4OXlRejd2RXNBYnVJQnFxZ3ZNRy1NNXFjMU8xV3dpb1VPc3d4OXhoTU5OSHVNQ1ZHTlNyUzNIRzZva1VfcXJBNFZ2Y2lrT2VjYVRPNjNrV3VuSzZ5ZDFfMC1XRTRSM0ctMVQtWXNJWVBYWEZCNFRqU3dMTXl5Q3ppVW5RTnlwQ2FRazVxS1RnQWdhZC0wRVh0Zmpsb3lHbkV2Z29oSThvOEVXWG1XUkN1MXd6WTh2Y09zd2l5S1BXVFE2a29yLVpsVndWVzQyNFU5d0E0aFhCZ0FOeFItV2w4RGRvaE5HRDN2NzVOWldxQlhIZ0JaMllfZ3pWMXV0YnRFLVZzNk5HUVNFX2VWeHQ1Z3VGa0xLa1dhbnVaYldIUQ?oc=5",
-      "source": "Google News:A",
+      "symbol": "GSAT",
+      "short": "GSAT — Globalstar (NASDAQ:GSAT) VP Timothy Evan Taylor Sells 70,543 Shares of Company Stock - …",
+      "detail": "GSAT\n重點：新聞\n標題：Globalstar (NASDAQ:GSAT) VP Timothy Evan Taylor Sells 70,543 Shares of Company Stock - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxORmFydHExQ2t4dzkyTklEbnVHcnJ2d3dSNVNOcU9JTV9QWjV5U0pfZ1F3cTVIZ3ZFRkpmRXNROWI3eWsxck1YZnZKUU1uMXNwVklpN0dEeXpOdkJPWUlVbC0xREpmN0RJQ1U5SzVBMk9uYUxycmY5UGQtSjdhUEFrTmJ5Mkx3NlhqWVZhcUpBR3JFWkxmc2dXSWpBMVNOdWswV0VsbXlIRmNWM…\n來源：Google News:GSAT",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORmFydHExQ2t4dzkyTklEbnVHcnJ2d3dSNVNOcU9JTV9QWjV5U0pfZ1F3cTVIZ3ZFRkpmRXNROWI3eWsxck1YZnZKUU1uMXNwVklpN0dEeXpOdkJPWUlVbC0xREpmN0RJQ1U5SzVBMk9uYUxycmY5UGQtSjdhUEFrTmJ5Mkx3NlhqWVZhcUpBR3JFWkxmc2dXSWpBMVNOdWswV0VsbXlIRmNWMlBRUE1DdHJBVjNSR0ZRRDJKMzQ0LWZGNEh2OC1sQmRXeHZ4OTk0SVl0X3pWcVJ0YUk?oc=5",
+      "source": "Google News:GSAT",
       "kind": "news"
     },
     {
       "n": 3,
-      "symbol": "MRK",
-      "short": "MRK — 業績／指引：BMY vs. MRK: Bristol-Myers edges out Merck on value and income",
-      "detail": "MRK\n重點：業績／指引\n標題：BMY vs. MRK: Bristol-Myers edges out Merck on value and income\n摘要：Investing.com -- For a value-and-income investor, Bristol-Myers Squibb Company (BMY) looks better today. Merck & Company Inc (MRK) owns the stronger growth profile, but its valuation assumes a cleaner earnings recovery.\n來源：Yahoo Finance:MRK",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bmy-vs-mrk-bristol-myers-130824994.html?.tsrc=rss",
-      "source": "Yahoo Finance:MRK",
+      "symbol": "HP",
+      "short": "HP — Helmerich And Payne (HP) Stock Could Be 48% Undervalued On Cash Flow",
+      "detail": "HP\n重點：新聞\n標題：Helmerich And Payne (HP) Stock Could Be 48% Undervalued On Cash Flow\n摘要：Helmerich & Payne has delivered a 70.3% share price gain over the past 5 years, which puts a spotlight on whether the current US$35.33 price is backed by the cash the business can generate. For anyone looking at the rig contractor today, the key puzzle is how that market perform…\n來源：Yahoo Finance:HP",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/helmerich-payne-hp-stock-could-020904831.html?.tsrc=rss",
+      "source": "Yahoo Finance:HP",
       "kind": "news"
     },
     {
       "n": 4,
       "symbol": "OXY",
-      "short": "OXY — Occidental Petroleum (NYSE:OXY) Raises Its Dividend As Its Debt Clean-Up Keeps Rolling …",
-      "detail": "OXY\n重點：新聞\n標題：Occidental Petroleum (NYSE:OXY) Raises Its Dividend As Its Debt Clean-Up Keeps Rolling - Kalkine Media\n摘要：<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPNXVnZlE4dzRGTzNFaTF4YkdNcGNGWW1FeUtaVFhTSjhjZW1mOERMb05ZMnk4YmNhcGRiaHBGTUtyUVFENUNTOF9xY2hCRXBfVEVMQUxGcnhkOWhLQlR0eWFPeGRJTFVnUWhncElFVWN1RHBZVzdNb2FKMzY3X2pzM3lVZ0ItbFVyT0JYc2xRRHBMeHRxenQ4Y0Z1QkFpTU1ORW5ZdVdvOGdTN…\n來源：Google News:OXY",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNXVnZlE4dzRGTzNFaTF4YkdNcGNGWW1FeUtaVFhTSjhjZW1mOERMb05ZMnk4YmNhcGRiaHBGTUtyUVFENUNTOF9xY2hCRXBfVEVMQUxGcnhkOWhLQlR0eWFPeGRJTFVnUWhncElFVWN1RHBZVzdNb2FKMzY3X2pzM3lVZ0ItbFVyT0JYc2xRRHBMeHRxenQ4Y0Z1QkFpTU1ORW5ZdVdvOGdTNHNzODVXMGtHVk54RC1zbWFsNGM1TVVmdFNw?oc=5",
+      "short": "OXY — S&P 500 Stock in Focus: Occidental Petroleum (NYSE:OXY) Sets Its Regular Quarterly Divi…",
+      "detail": "OXY\n重點：新聞\n標題：S&P 500 Stock in Focus: Occidental Petroleum (NYSE:OXY) Sets Its Regular Quarterly Dividend - Kalkine Media\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNFdVeWhGVnp3OVE1R2NHanVEd1FrTlZsc2pyeXhYbmZtVVo0VlE5SzdtU2lZSjczaUFSbno0OGtyUU9ycmJIX2syZnlGVGNNVy1qMzhrZ3kySFlYYzJHZHR3LV81RUVHMF94WUczUEZSRlhPT0hqM1MyeEM2TkZLck9QX2dIbmxQaUxvaWd6SmwxcTBLVUNUcVFfdnlyUzRIdFJKLVVzSDhHd…\n來源：Google News:OXY",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNFdVeWhGVnp3OVE1R2NHanVEd1FrTlZsc2pyeXhYbmZtVVo0VlE5SzdtU2lZSjczaUFSbno0OGtyUU9ycmJIX2syZnlGVGNNVy1qMzhrZ3kySFlYYzJHZHR3LV81RUVHMF94WUczUEZSRlhPT0hqM1MyeEM2TkZLck9QX2dIbmxQaUxvaWd6SmwxcTBLVUNUcVFfdnlyUzRIdFJKLVVzSDhHdjlnR29xQlQ3dHcxWnZlRzJHVEswMVRXNTFXWGpaZQ?oc=5",
       "source": "Google News:OXY",
       "kind": "news"
     },
     {
       "n": 5,
-      "symbol": "SLB",
-      "short": "SLB — Should Sixth Guyana Contract Require Action From SLB (SLB) Investors? - Simply Wall St",
-      "detail": "SLB\n重點：新聞\n標題：Should Sixth Guyana Contract Require Action From SLB (SLB) Investors? - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTURIM01zS3JIVXRiSDhPS0Iwdjk2MktJQWhpaWczMjA2a3VEdUNxd1dlakVhSXkzUjVaU2dEOGs2MzltRXVqdHNiQWsxZHR0ZXY5MDFJbC1LWk5kd3ZILVdxVUEya1FlakdIbkFsRFRGWmJFaU9XUEdMSVhXb1JDbC1GU0FVZFF3NHM1RHlaSDlfLVIzd2w5bzVTSDBMSnlzNkRYb1lOSkdBT…\n來源：Google News:SLB",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTURIM01zS3JIVXRiSDhPS0Iwdjk2MktJQWhpaWczMjA2a3VEdUNxd1dlakVhSXkzUjVaU2dEOGs2MzltRXVqdHNiQWsxZHR0ZXY5MDFJbC1LWk5kd3ZILVdxVUEya1FlakdIbkFsRFRGWmJFaU9XUEdMSVhXb1JDbC1GU0FVZFF3NHM1RHlaSDlfLVIzd2w5bzVTSDBMSnlzNkRYb1lOSkdBT3ZRM0VRMC1MSFA0ckNV0gG-AUFVX3lxTFBzcVdXSHVDd190dllfZVhTaDZsZXRHRHhvM1NDcTR4UkJYdzJiUjlFcG5RLUpDU0M2YTVKaEVSUDcycndydzlnR0VIZjlmb3luajE1WU5sbHBXQnUwQUxIZlVCSzVqV1FQaHFhR19CWnRENUpzYzR5RFdLU0ZqS0gtMUJ1WVU2LW5XdVpBWXFFZTZyWmZSamNSUDViR0gxRThPQXVoRjJQeTlBZ29UdGlQa3VrcVpCYzNTM0h1Vnc?oc=5",
-      "source": "Google News:SLB",
-      "kind": "news"
-    },
-    {
-      "n": 6,
-      "symbol": "SLG",
-      "short": "SLG — 業績／指引：SL Green Realty Corp. to Release Fourth Quarter 2026 Financial Results After Market Clo…",
-      "detail": "SLG\n重點：業績／指引\n標題：SL Green Realty Corp. to Release Fourth Quarter 2026 Financial Results After Market Close on January 27, 2027\n摘要：Conference Call to Be Held on January 28, 2027 at 2:00pm ETNEW YORK, Dec. 21, 2026 (GLOBE NEWSWIRE) -- SL Green Realty Corp. (NYSE: SLG), Manhattan’s largest office landlord, today announced that it will release its earnings for the fourth quarter of 2026 on Wednesday, January 2…\n來源：Yahoo Finance:SLG",
-      "url": "https://finance.yahoo.com/real-estate/articles/sl-green-realty-corp-release-123000136.html?.tsrc=rss",
-      "source": "Yahoo Finance:SLG",
-      "kind": "news"
-    },
-    {
-      "n": 7,
-      "symbol": "VLTO",
-      "short": "VLTO — 業績／指引：Should Investors Buy Veralto Stock Following its 40% Jump in 6 Months?",
-      "detail": "VLTO\n重點：業績／指引\n標題：Should Investors Buy Veralto Stock Following its 40% Jump in 6 Months?\n摘要：VLTO's water quality growth, cash generation and earnings outlook shape the case for the company as investors weigh its prospects.\n來源：Yahoo Finance:VLTO",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-buy-veralto-stock-following-154400290.html?.tsrc=rss",
-      "source": "Yahoo Finance:VLTO",
-      "kind": "news"
-    },
-    {
-      "n": 8,
-      "symbol": "YMM",
-      "short": "YMM — 業績／指引：Full Truck Alliance (YMM) Stock Still Looks Cheap As 49% Gain Draws Focus",
-      "detail": "YMM\n重點：業績／指引\n標題：Full Truck Alliance (YMM) Stock Still Looks Cheap As 49% Gain Draws Focus\n摘要：Full Truck Alliance has delivered a 3 year gain that would catch any investor's eye, yet the stock has fallen this year, which puts a sharper spotlight on whether its current price still lines up with the earnings power behind the platform. With the share price recently closing …\n來源：Yahoo Finance:YMM",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/full-truck-alliance-ymm-stock-140744962.html?.tsrc=rss",
-      "source": "Yahoo Finance:YMM",
+      "symbol": "TTE",
+      "short": "TTE — NYSE Composite Stock in Focus: TotalEnergies (NYSE:TTE) Expands Its Texas LNG Partnersh…",
+      "detail": "TTE\n重點：新聞\n標題：NYSE Composite Stock in Focus: TotalEnergies (NYSE:TTE) Expands Its Texas LNG Partnership - Kalkine Media\n摘要：<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOTUFTLW5wMkg4bEZEVFVjOWR5NUJzUEJQNUN6RzRKaGR4NFB1RVIySWZTX1kwcGEzYzJ3eFVKczZucVM2emk1NUNsbjRnYUwyZmtVNzd6VElzMEUzV01JNjU1YW5lZzFWQVN4TFJoT3FsNy1KeEZ0WnU4bVYwc3NGM2JHbDEzNzdFblV4LURlT1lkTjE5R19aUHJMN09ZRTJjM3NPaVpmbmpzO…\n來源：Google News:TTE",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTUFTLW5wMkg4bEZEVFVjOWR5NUJzUEJQNUN6RzRKaGR4NFB1RVIySWZTX1kwcGEzYzJ3eFVKczZucVM2emk1NUNsbjRnYUwyZmtVNzd6VElzMEUzV01JNjU1YW5lZzFWQVN4TFJoT3FsNy1KeEZ0WnU4bVYwc3NGM2JHbDEzNzdFblV4LURlT1lkTjE5R19aUHJMN09ZRTJjM3NPaVpmbmpzOVZULU02dXN1Z1NWQXFaVXl3N1RjdnVSclZMSmc?oc=5",
+      "source": "Google News:TTE",
       "kind": "news"
     }
   ]
