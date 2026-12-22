@@ -1,38 +1,74 @@
 {
-  "title": "FS新聞 12-22 12:24",
-  "list_name": "FirstScreen_2026-12-22_122400_comma.txt",
-  "created_at": "2026-12-22T12:24:07.466848+00:00",
+  "title": "FS新聞 12-22 17:27",
+  "list_name": "FirstScreen_2026-12-22_172733_comma.txt",
+  "created_at": "2026-12-22T17:27:41.938229+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "ANET",
-      "short": "ANET — AI相關：Jim Cramer Sees More Upside In CSCO, ANET Stocks After More Than 70% Rally This Year — …",
-      "detail": "ANET\n重點：AI相關\n標題：Jim Cramer Sees More Upside In CSCO, ANET Stocks After More Than 70% Rally This Year — Why This Strategist Is Buying Cisco For 2027\n摘要：CNBC’s Jim Cramer believes that Cisco and Arista have a strong cybersecurity opportunity alongside the AI buildout.\n來源：Yahoo Finance:ANET",
-      "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-sees-more-upside-in-csco-anet-stocks-after-more-than-70-rally-this-year/cNdh46vRa4E?.tsrc=rss",
-      "source": "Yahoo Finance:ANET",
-      "kind": "news"
-    },
-    {
-      "n": 2,
-      "symbol": "BKNG",
-      "short": "BKNG — Booking (NASDAQ:BKNG) Stock Purchase Revealed by Rep. Dan Newhouse - MarketBeat",
-      "detail": "BKNG\n重點：新聞\n標題：Booking (NASDAQ:BKNG) Stock Purchase Revealed by Rep. Dan Newhouse - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQM1FSVElNTGdULXVDUmRBSVhqeGNoRlE0MTNMYm9raW5zNTBMUDV5LTJNaG4yRnhTTktCTlR5RHQ3eldNbkxMWkdTZ2dTd0VuWEliR1h1QXl5RHFKSGNrQ0N4dFBxWVlDWEdFU0hnU2FnaW1jMDEyY2FMWDIyM2hLclRpRDNtM01GY05HSWtPV19OeVVmNlJZb2haOWNSZ0ppQzQ0anJYMEtJb…\n來源：Google News:BKNG",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM1FSVElNTGdULXVDUmRBSVhqeGNoRlE0MTNMYm9raW5zNTBMUDV5LTJNaG4yRnhTTktCTlR5RHQ3eldNbkxMWkdTZ2dTd0VuWEliR1h1QXl5RHFKSGNrQ0N4dFBxWVlDWEdFU0hnU2FnaW1jMDEyY2FMWDIyM2hLclRpRDNtM01GY05HSWtPV19OeVVmNlJZb2haOWNSZ0ppQzQ0anJYMEtJbFdlaF92azFTYkRzemc4NjdrRzJfdUlESUhO?oc=5",
-      "source": "Google News:BKNG",
-      "kind": "news"
-    },
-    {
-      "n": 3,
       "symbol": "LW",
-      "short": "LW — Lamb Weston (NYSE:LW) Rating Lowered to Hold (C-) at Weiss Ratings - MarketBeat",
-      "detail": "LW\n重點：新聞\n標題：Lamb Weston (NYSE:LW) Rating Lowered to Hold (C-) at Weiss Ratings - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEE3MHlmSmJvd296dG5odnI5dTA4aFJGMVROTnVEVjVqZExCUmphRklpNkJmSjByMWdQU2VXR0o1UkpRTFNVQ1YtaGdzQ19ncGdmLUxiNW1jWl8yUzhDOHdId2NMb0dLNDB0bTBWREhTT1pGYzR0Q2VEcGlUa1phWUZQcHVQOGpxRVoxNFJsZUJQSWcxNHdPOUFGWXFxT0pvZV9FZWJEWUpSU…\n來源：Google News:LW",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEE3MHlmSmJvd296dG5odnI5dTA4aFJGMVROTnVEVjVqZExCUmphRklpNkJmSjByMWdQU2VXR0o1UkpRTFNVQ1YtaGdzQ19ncGdmLUxiNW1jWl8yUzhDOHdId2NMb0dLNDB0bTBWREhTT1pGYzR0Q2VEcGlUa1phWUZQcHVQOGpxRVoxNFJsZUJQSWcxNHdPOUFGWXFxT0pvZV9FZWJEWUpSUGN6VFVaWnRxZmJ0ZWtiWTVxZEEzSHM?oc=5",
+      "short": "LW — 業績／指引：Lamb Weston: Earnings Recovery Is Taking Shape, And Valuation Is Attractive (NYSE:LW) -…",
+      "detail": "LW\n重點：業績／指引\n標題：Lamb Weston: Earnings Recovery Is Taking Shape, And Valuation Is Attractive (NYSE:LW) - Seeking Alpha\n摘要：<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVkzVXBweTg1SmJVVmZxV1NoODRKMkthWnhDTV9fWHZJMXdLU0ZLWG9yVWJmQTU2Q0JQWmw3b3JBTTlRVlRHWk5OalI0bTBtWGpCaFpJc3U0eXI5cXBkX1FYZHYzQWpHZWJMQ2VjRklOSlNqc0I3NUthdTdzbWFtVlo3eERnaWVydDBFdU42YkhQSXVUb1kwVFJ4dFU3d3JxcGxNWlBRMHFRa…\n來源：Google News:LW\n其他：Lamb Weston (NYSE:LW) Rating Lowered to Hold (C-) at Weiss …",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVkzVXBweTg1SmJVVmZxV1NoODRKMkthWnhDTV9fWHZJMXdLU0ZLWG9yVWJmQTU2Q0JQWmw3b3JBTTlRVlRHWk5OalI0bTBtWGpCaFpJc3U0eXI5cXBkX1FYZHYzQWpHZWJMQ2VjRklOSlNqc0I3NUthdTdzbWFtVlo3eERnaWVydDBFdU42YkhQSXVUb1kwVFJ4dFU3d3JxcGxNWlBRMHFRaEd4cUt6RVlQak0?oc=5",
       "source": "Google News:LW",
       "kind": "news"
     },
     {
+      "n": 2,
+      "symbol": "ANET",
+      "short": "ANET — AI相關：AI Networking Demand Might Change The Case For Investing In Arista Networks (ANET) - Si…",
+      "detail": "ANET\n重點：AI相關\n標題：AI Networking Demand Might Change The Case For Investing In Arista Networks (ANET) - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNaXdrOFNhc2FXcDdWZERMX0lxamVRQ2RTU0lLQ1dZU0N0M3BkaDhwejdfMGJadEpDLVo5clc0MFNqSWdVaENqUEd0V0dXSUV1eEM4Y0ZjMkJuQkpJYmxpNENiVmpDS0w5X1RFcDk4eWlOcUJLNDY2d2VCTzdnQUZLZVZqVkdRM1E1UU5KSTlzbGF4bThyLTFLbEoxWDRHbVh4YmFnNHRLZjA5V…\n來源：Google News:ANET",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaXdrOFNhc2FXcDdWZERMX0lxamVRQ2RTU0lLQ1dZU0N0M3BkaDhwejdfMGJadEpDLVo5clc0MFNqSWdVaENqUEd0V0dXSUV1eEM4Y0ZjMkJuQkpJYmxpNENiVmpDS0w5X1RFcDk4eWlOcUJLNDY2d2VCTzdnQUZLZVZqVkdRM1E1UU5KSTlzbGF4bThyLTFLbEoxWDRHbVh4YmFnNHRLZjA5VGJ6clNNNFJieFpwbXFxck1jemYyZDhGN0tLS0HSAcsBQVVfeXFMTWpYcnNDenhjLU9ibkZkTWRtdndqR2FRWlJBNVhMVmxUbktlOGZ3cUJ4aTBIVVFYdUpjSnNZemJwNXNfN1NYNFRmSEdtVW8zRGFOcnBnclQtVTgza1FWT0pwLTJpVzRKeE5Dbk10Q1JWaUo0cl92R0dBQVNCTU5jb1NFZ3hJMFpycTN3aUxpYzlkQVNoZXdxNm8zMjJPSGp0VXNGY1owc3lLejJ5SlpHODU4TlNER3hoQTdWMlhtS0RaakpvRm1QOTRIblk?oc=5",
+      "source": "Google News:ANET",
+      "kind": "news"
+    },
+    {
+      "n": 3,
+      "symbol": "COF",
+      "short": "COF — 併購／交易：Will the Cars.com Buyout Give COF a Competitive Edge in Auto Lending?",
+      "detail": "COF\n重點：併購／交易\n標題：Will the Cars.com Buyout Give COF a Competitive Edge in Auto Lending?\n摘要：Capital One's $993M Cars.com deal could connect 24M monthly visitors with financing, expanding its reach among vehicle shoppers and nearly 20,000 dealers.\n來源：Yahoo Finance:COF",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cars-com-buyout-cof-competitive-145200364.html?.tsrc=rss",
+      "source": "Yahoo Finance:COF",
+      "kind": "news"
+    },
+    {
       "n": 4,
+      "symbol": "CRM",
+      "short": "CRM — AI相關、業績／指引：Salesforce vs. Adobe: Which AI Software Stock Has the Edge?",
+      "detail": "CRM\n重點：AI相關、業績／指引\n標題：Salesforce vs. Adobe: Which AI Software Stock Has the Edge?\n摘要：CRM and ADBE are scaling AI, but growth, earnings revisions and valuation set them apart. Which software stock offers the stronger case?\n來源：Yahoo Finance:CRM",
+      "url": "https://finance.yahoo.com/technology/ai/articles/salesforce-vs-adobe-ai-software-124700092.html?.tsrc=rss",
+      "source": "Yahoo Finance:CRM",
+      "kind": "news"
+    },
+    {
+      "n": 5,
+      "symbol": "DEO",
+      "short": "DEO — Diageo plc (DEO) Shares Find Support Following Sweeping Cost Cuts",
+      "detail": "DEO\n重點：新聞\n標題：Diageo plc (DEO) Shares Find Support Following Sweeping Cost Cuts\n摘要：Troy Asset Management, a London-based investment management company, released its Q3 2026 investor letter for “Trojan Global Income Fund”. The letter can be downloaded here. In the third quarter, the Fund declined 3.0%, underperforming the peer group’s +1.1% and the MSCI World I…\n來源：Yahoo Finance:DEO",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/diageo-plc-deo-shares-support-145624523.html?.tsrc=rss",
+      "source": "Yahoo Finance:DEO",
+      "kind": "news"
+    },
+    {
+      "n": 6,
+      "symbol": "GAP",
+      "short": "GAP — Why Are Gap (NYSE:GAP) Cuts Reaching At Least 215 Jobs Across Its HQ and Store Network?…",
+      "detail": "GAP\n重點：新聞\n標題：Why Are Gap (NYSE:GAP) Cuts Reaching At Least 215 Jobs Across Its HQ and Store Network? - Kalkine\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ1ZVNUtZOGZNbzVDTDBqVDlDWkMwTVpaUmc1S2FmMjhYUGlkRTdXbjdya0ZjVXdjQ2h5dFhmb2ZxUTNUa2l4YkpwZ2FUU1plSWxEYVFsTlFSYl9zTkV5Y1lPQV92ZW80UllZbk8za2k0TTBTaXJxckp2bUx5Z3NZWkNFTk1JV1A0cUJBeG1lSWRHQ055cXdNNEdmY2RFejk3ZHZUVWV0THlpc…\n來源：Google News:GAP",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ1ZVNUtZOGZNbzVDTDBqVDlDWkMwTVpaUmc1S2FmMjhYUGlkRTdXbjdya0ZjVXdjQ2h5dFhmb2ZxUTNUa2l4YkpwZ2FUU1plSWxEYVFsTlFSYl9zTkV5Y1lPQV92ZW80UllZbk8za2k0TTBTaXJxckp2bUx5Z3NZWkNFTk1JV1A0cUJBeG1lSWRHQ055cXdNNEdmY2RFejk3ZHZUVWV0THlpcWRnR0RoOFBTNnpZV3Z1dFE?oc=5",
+      "source": "Google News:GAP",
+      "kind": "news"
+    },
+    {
+      "n": 7,
+      "symbol": "HCA",
+      "short": "HCA — AI相關：HCA Healthcare (HCA) Positioned to Benefit from Aging Demographic Tailwinds",
+      "detail": "HCA\n重點：AI相關\n標題：HCA Healthcare (HCA) Positioned to Benefit from Aging Demographic Tailwinds\n摘要：PM Capital, an investment management company, released its Q3 2026 investor letter for its “Global Opportunities Fund.” The letter can be downloaded here. The Fund returned 5.8% for the quarter and 25.8% over the past year. Interest rates dominated the September quarter, as elev…\n來源：Yahoo Finance:HCA",
+      "url": "https://finance.yahoo.com/healthcare/articles/hca-healthcare-hca-positioned-benefit-170912902.html?.tsrc=rss",
+      "source": "Yahoo Finance:HCA",
+      "kind": "news"
+    },
+    {
+      "n": 8,
       "symbol": "MRK",
       "short": "MRK — Merck and Moderna Receive U.S. FDA Priority Review for Intismeran Autogene Plus KEYTRUD…",
       "detail": "MRK\n重點：新聞\n標題：Merck and Moderna Receive U.S. FDA Priority Review for Intismeran Autogene Plus KEYTRUDA® (pembrolizumab) as Adjuvant Therapy for Completely Resected Stage IIB-IV Melanoma\n摘要：RAHWAY, N.J. & CAMBRIDGE, Mass., December 22, 2026--Merck (NYSE: MRK), known as MSD outside of the United States and Canada, and Moderna, Inc. (NASDAQ: MRNA) today announced the U.S. Food and Drug Administration (FDA) has accepted and granted priority review for a Biologics Lice…\n來源：Yahoo Finance:MRK",
@@ -41,12 +77,30 @@
       "kind": "news"
     },
     {
-      "n": 5,
+      "n": 9,
       "symbol": "NESR",
       "short": "NESR — Learn Why The Bull Case For NESR Stock Could Change Following $350 Million Contract Win…",
       "detail": "NESR\n重點：新聞\n標題：Learn Why The Bull Case For NESR Stock Could Change Following $350 Million Contract Wins - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTkZtNnhNdlZaSk9mdnIydXZCLUNwdTlQLUpIeUJ6STdfeXdMVlJtMC03Q0RSb0JPTlRiVWkzSGJzeDlyVmlidDZVNnZXVi0zcF9QVWJwWWZCX2l6UTR2UFdJRUNSWFZldVlNM3dwSWNKTGh2cnJ2ODIxUlpDbDFyVFZDMy1xR0hLaHZLVE14aXRkWGUzellQOHZfUFhUUnZXS3hjZ1dXbnM4M…\n來源：Google News:NESR",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTkZtNnhNdlZaSk9mdnIydXZCLUNwdTlQLUpIeUJ6STdfeXdMVlJtMC03Q0RSb0JPTlRiVWkzSGJzeDlyVmlidDZVNnZXVi0zcF9QVWJwWWZCX2l6UTR2UFdJRUNSWFZldVlNM3dwSWNKTGh2cnJ2ODIxUlpDbDFyVFZDMy1xR0hLaHZLVE14aXRkWGUzellQOHZfUFhUUnZXS3hjZ1dXbnM4MFZSR2I4cjBSY1AzM3ZRS2NWSU9JdGxwNl9XTjk2dDBpYzhnUHZvanFUeWVkWXY4dG45SGdZU2ZZTnNaaGvSAewBQVVfeXFMUFdQdVFWLTAzR1FvYTl1enFialBXSjdrMEF2U2c5eXpWLTQydTVjOW5neGdFZGZvSGFhdjBHQ2xFSktOUjZMUXY0MUtQbVdmNi1CSnpTbXg4R09iQTlLa192cjlfT1VXNDRNYy1DSkgxMUNOUjk2bGVrNlQ3bzNhaHE1bjJHTmV1S2lhQmZ2WWVJSlV0UUhVMFhOUk0zSGVfQkEtZk45dnBHUnQxV2VrUUgwMm4wbElBQUdVZGFFWmY2U2cwSlhKZEdpYWdzNWZ6Q08tdDdKSmViSDNLdnR0RzBLTzhPMVVWMFNULUQ?oc=5",
       "source": "Google News:NESR",
+      "kind": "news"
+    },
+    {
+      "n": 10,
+      "symbol": "OKTA",
+      "short": "OKTA — 業績／指引：Fresh Growth Catalysts Could Drive These 3 Names Higher in the New Year",
+      "detail": "OKTA\n重點：業績／指引\n標題：Fresh Growth Catalysts Could Drive These 3 Names Higher in the New Year\n摘要：Okta, United Natural Foods, and Tsakos Energy Navigation show strong earnings momentum and emerging catalysts, positioning the three stocks for potential growth heading into 2027.\n來源：Yahoo Finance:OKTA",
+      "url": "https://www.marketbeat.com/articles/fresh-growth-catalysts-could-drive-these-3-names-higher-in-the-new-year/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "source": "Yahoo Finance:OKTA",
+      "kind": "news"
+    },
+    {
+      "n": 11,
+      "symbol": "ROST",
+      "short": "ROST — Ross Stores' Comps Rise 8% in Q3: Can the Momentum Continue?",
+      "detail": "ROST\n重點：新聞\n標題：Ross Stores' Comps Rise 8% in Q3: Can the Momentum Continue?\n摘要：ROST's Q3 comps climb 8% on strong customer traffic and enhanced merchandise offerings. Can its value-focused strategy sustain the growth momentum?\n來源：Yahoo Finance:ROST",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ross-stores-comps-rise-8-154400357.html?.tsrc=rss",
+      "source": "Yahoo Finance:ROST",
       "kind": "news"
     }
   ]
