@@ -1,20 +1,29 @@
 {
-  "title": "FS新聞 12-23 11:59",
-  "list_name": "FirstScreen_2026-12-23_115911_comma.txt",
-  "created_at": "2026-12-23T11:59:18.150627+00:00",
+  "title": "FS新聞 12-23 17:06",
+  "list_name": "FirstScreen_2026-12-23_170649_comma.txt",
+  "created_at": "2026-12-23T17:06:56.173557+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "BHP",
-      "short": "BHP — BHP Group (NYSE:BHP) Stock Sees Heavy Put Option Buying - MarketBeat",
-      "detail": "BHP\n重點：新聞\n標題：BHP Group (NYSE:BHP) Stock Sees Heavy Put Option Buying - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPRjhwV3BWVGEyTWZBNF9nZDNRd2RHbkFMT0NlMjFDcUtuZ3ZCOXJXRnBhRkJydzJYMjFCcUtrTFl0MjFoSl9tTEdIT0p5ZXhTaXhETmZ2ZXJkX0FUUHNmX2dUSTZaTXRuQUVaWHpRUlREdTNwZnhWOUV6aHktc2V2TVhkeVdnUG9FWXNFUDBQMlQ5a09lLVNISjVzbXotdjhDc1EtSW1keGJYO…\n來源：Google News:BHP",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRjhwV3BWVGEyTWZBNF9nZDNRd2RHbkFMT0NlMjFDcUtuZ3ZCOXJXRnBhRkJydzJYMjFCcUtrTFl0MjFoSl9tTEdIT0p5ZXhTaXhETmZ2ZXJkX0FUUHNmX2dUSTZaTXRuQUVaWHpRUlREdTNwZnhWOUV6aHktc2V2TVhkeVdnUG9FWXNFUDBQMlQ5a09lLVNISjVzbXotdjhDc1EtSW1keGJYOVkzczFpMmNyOTFIdw?oc=5",
-      "source": "Google News:BHP",
+      "symbol": "MRK",
+      "short": "MRK — FDA Accepts Merck, Moderna's Filing for Personalized Cancer Therapy",
+      "detail": "MRK\n重點：新聞\n標題：FDA Accepts Merck, Moderna's Filing for Personalized Cancer Therapy\n摘要：MRK and MRNA's personalized cancer therapy could become the first mRNA-based cancer treatment approved by the FDA.\n來源：Yahoo Finance:MRK\n其他：MRK vs. PFE: Which Drugmaker Holds an Edge Amid Soft 2027 O…",
+      "url": "https://finance.yahoo.com/healthcare/articles/fda-accepts-merck-modernas-filing-151900633.html?.tsrc=rss",
+      "source": "Yahoo Finance:MRK",
       "kind": "news"
     },
     {
       "n": 2,
+      "symbol": "BDX",
+      "short": "BDX — BD Deepens WuXi Biologics Partnership to Advance Drug Delivery",
+      "detail": "BDX\n重點：新聞\n標題：BD Deepens WuXi Biologics Partnership to Advance Drug Delivery\n摘要：BDX expands its WuXi Biologics partnership to advance drug delivery innovation and help biopharma companies bring products to market faster.\n來源：Yahoo Finance:BDX",
+      "url": "https://finance.yahoo.com/healthcare/articles/bd-deepens-wuxi-biologics-partnership-141300940.html?.tsrc=rss",
+      "source": "Yahoo Finance:BDX",
+      "kind": "news"
+    },
+    {
+      "n": 3,
       "symbol": "GPC",
       "short": "GPC — 業績／指引：Genuine Parts (GPC) Stock Still Looks Undervalued After A 7% Slide",
       "detail": "GPC\n重點：業績／指引\n標題：Genuine Parts (GPC) Stock Still Looks Undervalued After A 7% Slide\n摘要：Genuine Parts has seen its share price drift over the past few years, and that uneven path puts the focus squarely on what investors are paying for its sales today. With the stock recently around US$116.67, the question is whether that valuation lines up with the revenue the bus…\n來源：Yahoo Finance:GPC",
@@ -23,30 +32,48 @@
       "kind": "news"
     },
     {
-      "n": 3,
-      "symbol": "HCA",
-      "short": "HCA — HCA Healthcare (NYSE:HCA) Stock Purchase Disclosed by Rep. Jared Moskowitz - MarketBeat",
-      "detail": "HCA\n重點：新聞\n標題：HCA Healthcare (NYSE:HCA) Stock Purchase Disclosed by Rep. Jared Moskowitz - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNbUVOQ25hLVdTUWlyamFFM2ItU2dydjRvMm9oV1drSW5xUXcwRURLT2c4aXRVSVUyZ2w5QXBqVjNKVWJxcl9pQ1dRZkVBREZFUEd3WFFUU25SemtfeW5Za1ZPVDlwRzJRaFZyXy05dTdnREVQTVFTS3FHWm9UeHlTeWsyM21BU0ZPd1NpSldqWWFEVzJmTDVlR2JxVGJWSU1kQ2tIOVEyT2xKY…\n來源：Google News:HCA",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbUVOQ25hLVdTUWlyamFFM2ItU2dydjRvMm9oV1drSW5xUXcwRURLT2c4aXRVSVUyZ2w5QXBqVjNKVWJxcl9pQ1dRZkVBREZFUEd3WFFUU25SemtfeW5Za1ZPVDlwRzJRaFZyXy05dTdnREVQTVFTS3FHWm9UeHlTeWsyM21BU0ZPd1NpSldqWWFEVzJmTDVlR2JxVGJWSU1kQ2tIOVEyT2xKYm4wVHhuUFZ3cDlvYVFVQU0tZE96WFc4QzNscE1wQWFlYlVjbDA?oc=5",
-      "source": "Google News:HCA",
-      "kind": "news"
-    },
-    {
       "n": 4,
-      "symbol": "LULU",
-      "short": "LULU — AI相關：Stacy London Says Investors Are Missing The Consumer Opportunity While Chasing AI And S…",
-      "detail": "LULU\n重點：AI相關\n標題：Stacy London Says Investors Are Missing The Consumer Opportunity While Chasing AI And Space: (NASDAQ: REAL) (NYSE: ANF) (NASDAQ: LULU) - Foreign Policy Journal\n摘要：<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxOakJ3MUVZZk94N0tiWDJCR1lWbS1JekZ3U2JVY1dyN21vTmtTSDdlLTBXSmkwSW1pcmhfQ2U5YjFWUWJLdEJ5dy1DWHA0eVBLNWJhU295ek5WRmZIRDNyT0hyVEczcWpvMDYtbXRQV2lHTWxLWDBIUXhnRE5NZWFXd2VIMElCY0ZjNmNMYlp5cnpab01tNHJqelItSFV1MFNjTkxWTEx1LU1UN…\n來源：Google News:LULU",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOakJ3MUVZZk94N0tiWDJCR1lWbS1JekZ3U2JVY1dyN21vTmtTSDdlLTBXSmkwSW1pcmhfQ2U5YjFWUWJLdEJ5dy1DWHA0eVBLNWJhU295ek5WRmZIRDNyT0hyVEczcWpvMDYtbXRQV2lHTWxLWDBIUXhnRE5NZWFXd2VIMElCY0ZjNmNMYlp5cnpab01tNHJqelItSFV1MFNjTkxWTEx1LU1UN0FyTXMyVEdBYkx4b2VPZlRLTjAwM21LTXE3djU2Nk1VbnUwUlEwWGZqZDF0c19aQWZNaFlRRUJFNnBaTzlqamVfWHFMRlRvUHM0VW9yNEJiaFZFMV9GbktN?oc=5",
-      "source": "Google News:LULU",
+      "symbol": "NOG",
+      "short": "NOG — 業績／指引：NOG Stock Declines 13% in 3 Months: What Should Investors Do?",
+      "detail": "NOG\n重點：業績／指引\n標題：NOG Stock Declines 13% in 3 Months: What Should Investors Do?\n摘要：Northern Oil and Gas' record output and steady cash generation meet softer earnings expectations and a costly portfolio shift.\n來源：Yahoo Finance:PR",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nog-stock-declines-13-3-124000661.html?.tsrc=rss",
+      "source": "Yahoo Finance:PR",
       "kind": "news"
     },
     {
       "n": 5,
-      "symbol": "MRK",
-      "short": "MRK — S&P 500 Stock in Focus: Merck (NYSE:MRK) Receives FDA Priority Review for a Personalize…",
-      "detail": "MRK\n重點：新聞\n標題：S&P 500 Stock in Focus: Merck (NYSE:MRK) Receives FDA Priority Review for a Personalized mRNA Melanoma Therapy - Kalkine Media\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU1FEemtzU3RsMkpXM2dLZU5xNzU1aTlYWXc2Qkh3WU9Kc05ySS1VWGExSXpRZFpqSVM4a21HWXFMTW1Cc1ZqZjlpWC1HVmpldmFvTEVZb0NuUE1FSGlyRWZDMWJMS0lWVjVBdk9uT3hUcGlzMC1sRzJ1NzNwWjE0bjU0NjZ1OFFGQWFXaUZpWFE4Q1hvY253eU9KcmZKbjBsTnYtOVptSXJpS…\n來源：Google News:MRK",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU1FEemtzU3RsMkpXM2dLZU5xNzU1aTlYWXc2Qkh3WU9Kc05ySS1VWGExSXpRZFpqSVM4a21HWXFMTW1Cc1ZqZjlpWC1HVmpldmFvTEVZb0NuUE1FSGlyRWZDMWJMS0lWVjVBdk9uT3hUcGlzMC1sRzJ1NzNwWjE0bjU0NjZ1OFFGQWFXaUZpWFE4Q1hvY253eU9KcmZKbjBsTnYtOVptSXJpSW5NaFlyY3lscHJYQ0I3VzIyTnJmb09wVEpoT3FhQlYwOGRmRVJEanpRcThxM0YycGk2MGkxODd5RQ?oc=5",
-      "source": "Google News:MRK",
+      "symbol": "OBDC",
+      "short": "OBDC — 業績／指引：Are Investors Undervaluing Blue Owl Capital Corporation (OBDC) Right Now?",
+      "detail": "OBDC\n重點：業績／指引\n標題：Are Investors Undervaluing Blue Owl Capital Corporation (OBDC) Right Now?\n摘要：Here at Zacks, our focus is on the proven Zacks Rank system, which emphasizes earnings estimates and estimate revisions to find great stocks. Nevertheless, we are always paying attention to the latest value, growth, and momentum trends to underscore strong picks.\n來源：Yahoo Finance:OBDC",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-undervaluing-blue-owl-capital-134003859.html?.tsrc=rss",
+      "source": "Yahoo Finance:OBDC",
+      "kind": "news"
+    },
+    {
+      "n": 6,
+      "symbol": "OKTA",
+      "short": "OKTA — AI相關：Okta (OKTA) Stock Could Be 19% Overvalued Despite Post Quantum Security Push",
+      "detail": "OKTA\n重點：AI相關\n標題：Okta (OKTA) Stock Could Be 19% Overvalued Despite Post Quantum Security Push\n摘要：Okta has surged year to date, and with investor attention now fixed on cybersecurity and identity in an AI heavy world, the open question is whether the current share price lines up with the cash the company is expected to generate. With the stock at US$225.95 at the last close,…\n來源：Yahoo Finance:OKTA",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/okta-okta-stock-could-19-150912793.html?.tsrc=rss",
+      "source": "Yahoo Finance:OKTA",
+      "kind": "news"
+    },
+    {
+      "n": 7,
+      "symbol": "RITM",
+      "short": "RITM — UBS Group Has Lowered Expectations for Rithm Capital (NYSE:RITM) Stock Price - MarketBe…",
+      "detail": "RITM\n重點：新聞\n標題：UBS Group Has Lowered Expectations for Rithm Capital (NYSE:RITM) Stock Price - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOemZWZDBKUE5JVkRDN1l6a0dBbHFKUW9BRjhINy1TRXNHQjhDeTZLQkx3UXNJZFFaY1BaWnlNQm9DbmJMczZvcXZhY0RScXBJV3BfUk1Xa3d1S09jamxCcEswTnVyMzFwdW5xUUdfamszVjZ1Sk1NaHVLWlFzVHliQ3h3RjRjdGt6czNfSldxXzhKcjFNbHBQSU9oNm5BV3VUd1YxMWdHd0Rwb…\n來源：Google News:RITM",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOemZWZDBKUE5JVkRDN1l6a0dBbHFKUW9BRjhINy1TRXNHQjhDeTZLQkx3UXNJZFFaY1BaWnlNQm9DbmJMczZvcXZhY0RScXBJV3BfUk1Xa3d1S09jamxCcEswTnVyMzFwdW5xUUdfamszVjZ1Sk1NaHVLWlFzVHliQ3h3RjRjdGt6czNfSldxXzhKcjFNbHBQSU9oNm5BV3VUd1YxMWdHd0Rwb1NlczZacUFXd3NkRUFTSWs2MFd3TkUwSHdhMG4yeXhuelhrMjFDMmc?oc=5",
+      "source": "Google News:RITM",
+      "kind": "news"
+    },
+    {
+      "n": 8,
+      "symbol": "TTE",
+      "short": "TTE — TotalEnergies (NYSE:TTE) Downgraded by Zacks Research to \"Hold\" - MarketBeat",
+      "detail": "TTE\n重點：新聞\n標題：TotalEnergies (NYSE:TTE) Downgraded by Zacks Research to \"Hold\" - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPRjJMZmJsVTlZT1JDZC1iRlFyemFiOE1hWmRNTDRienlGZlVIM1UzRjVTbnpnbVEtUHFsd0JaSVg3VkZsYWQ2THg1eDdIUnpvazZYX0N0dDFVQWlsbzVocHlWWDZ4dVM2Nm83V3pZRUxnWUxsRFVFelV4ZkNTdHNTTFIzS183M3RySm5hN1Yyc21LNTNwMFVwdkswa0loRjk5X0FWWkliZVJye…\n來源：Google News:TTE",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRjJMZmJsVTlZT1JDZC1iRlFyemFiOE1hWmRNTDRienlGZlVIM1UzRjVTbnpnbVEtUHFsd0JaSVg3VkZsYWQ2THg1eDdIUnpvazZYX0N0dDFVQWlsbzVocHlWWDZ4dVM2Nm83V3pZRUxnWUxsRFVFelV4ZkNTdHNTTFIzS183M3RySm5hN1Yyc21LNTNwMFVwdkswa0loRjk5X0FWWkliZVJyem1qWjd0bk10a2ZLSWZTUEVtdmdR?oc=5",
+      "source": "Google News:TTE",
       "kind": "news"
     }
   ]
