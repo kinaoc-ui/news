@@ -1,25 +1,16 @@
 {
-  "title": "FS新聞 12-25 11:55",
-  "list_name": "FirstScreen_2026-12-25_115550_comma.txt",
-  "created_at": "2026-12-25T11:55:56.479104+00:00",
+  "title": "FS新聞 12-25 17:08",
+  "list_name": "FirstScreen_2026-12-25_170847_comma.txt",
+  "created_at": "2026-12-25T17:08:53.483309+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "STRC",
-      "short": "STRC — MEXC Cash Dividend Settlement for AMT and STRC Stock Futures - https://www.mexc.co/",
-      "detail": "STRC\n重點：新聞\n標題：MEXC Cash Dividend Settlement for AMT and STRC Stock Futures - https://www.mexc.co/\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb0tuT0FzWEZYSTlEM3JqZWhabDM1Y3hfbVdhSGV2a3FncDdvNnlKZnQ0a2dxM3M4dWNMZDRBZDlmV2gzWDV2Xzk3TmE5eVdGcFN4OTNOT3ltem9tNmpnbElWLXowem95ekxEVzFpcEh6aE96Nno1eUtsaVFpcVB2MHk3bHpFOXZucGEtQTd4WlFhNllVQUVFUTQ5LWp4RWxtT2RpYV96bU5yN…\n來源：Google News:STRC",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb0tuT0FzWEZYSTlEM3JqZWhabDM1Y3hfbVdhSGV2a3FncDdvNnlKZnQ0a2dxM3M4dWNMZDRBZDlmV2gzWDV2Xzk3TmE5eVdGcFN4OTNOT3ltem9tNmpnbElWLXowem95ekxEVzFpcEh6aE96Nno1eUtsaVFpcVB2MHk3bHpFOXZucGEtQTd4WlFhNllVQUVFUTQ5LWp4RWxtT2RpYV96bU5yN2Zidm8yX2FaVzFEVlUwQ2ExT01rYjc?oc=5",
-      "source": "Google News:STRC",
-      "kind": "news"
-    },
-    {
-      "n": 2,
-      "symbol": "STT",
-      "short": "STT — State Street (STT) Stock May Be 29% Undervalued After ETF Launches",
-      "detail": "STT\n重點：新聞\n標題：State Street (STT) Stock May Be 29% Undervalued After ETF Launches\n摘要：State Street has delivered a 121.6% share price gain over the past three years, putting fresh attention on what investors are paying for the returns it earns on its capital. With the stock recently closing at US$158.82 and the business pushing further into active ETFs and potent…\n來源：Yahoo Finance:STT",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/state-street-stt-stock-may-042129824.html?.tsrc=rss",
-      "source": "Yahoo Finance:STT",
+      "symbol": "EL",
+      "short": "EL — 業績／指引：Raised Outlook Could Be A Big Moment For Estée Lauder Stock (EL)",
+      "detail": "EL\n重點：業績／指引\n標題：Raised Outlook Could Be A Big Moment For Estée Lauder Stock (EL)\n摘要：Estée Lauder Companies recently reported a 7% sales increase for the quarter ended September and raised its sales and earnings outlook, with management pointing to holiday demand as a key support for the improved guidance. The return of Estée Lauder to a select \"Best Stocks\" lis…\n來源：Yahoo Finance:EL\n其他：Estée Lauder (EL) Stock May Be Fully Priced On Future Cash …",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/raised-outlook-could-big-moment-140558910.html?.tsrc=rss",
+      "source": "Yahoo Finance:EL",
       "kind": "news"
     }
   ]
