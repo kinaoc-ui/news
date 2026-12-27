@@ -1,16 +1,25 @@
 {
-  "title": "FS新聞 12-27 06:09",
-  "list_name": "FirstScreen_2026-12-27_060913_comma.txt",
-  "created_at": "2026-12-27T06:09:20.952087+00:00",
+  "title": "FS新聞 12-27 11:35",
+  "list_name": "FirstScreen_2026-12-27_113527_comma.txt",
+  "created_at": "2026-12-27T11:35:36.383837+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
       "symbol": "MRK",
-      "short": "MRK — Merck (MRK) Stock Looks Like A Bargain On Cash Flow",
-      "detail": "MRK\n重點：新聞\n標題：Merck (MRK) Stock Looks Like A Bargain On Cash Flow\n摘要：Merck has ridden a powerful five year share price run and a stream of high profile drug updates, which naturally raises the question of whether its current market value is still grounded in the cash it can generate. With the stock recently closing at US$138.86, the key issue is …\n來源：Yahoo Finance:MRK\n其他：Could Merck (MRK) Be Near The First FDA Approved Personaliz…",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/merck-mrk-stock-looks-bargain-040829000.html?.tsrc=rss",
-      "source": "Yahoo Finance:MRK",
+      "short": "MRK — Is Merck (MRK) Undervalued On FDA Priority Review For Intismeran? - Simply Wall St",
+      "detail": "MRK\n重點：新聞\n標題：Is Merck (MRK) Undervalued On FDA Priority Review For Intismeran? - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZjJZVUdUYVlxUDF6RFo0aW1BX3FjOU5fU0J6TWNTdlZjb2R5NmJLWXQzdFFyVVhFV2hZU1VXRFJEZWZmMG9Zejh3MjlvLXljVXZyRUczQjk2Y29WZXRzRXU4U0Q0QTJmS24yNnBwSVFvQWdtV1EwR0hrNFF5N2dBY2pIYmRYYUdkY2k4YWlEUVlMakk3TERZTGxJVmN3MUNxRldWbnhHYlJ4R…\n來源：Google News:MRK\n其他：Merck (MRK) Stock Looks Like A Bargain On Cash Flow",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZjJZVUdUYVlxUDF6RFo0aW1BX3FjOU5fU0J6TWNTdlZjb2R5NmJLWXQzdFFyVVhFV2hZU1VXRFJEZWZmMG9Zejh3MjlvLXljVXZyRUczQjk2Y29WZXRzRXU4U0Q0QTJmS24yNnBwSVFvQWdtV1EwR0hrNFF5N2dBY2pIYmRYYUdkY2k4YWlEUVlMakk3TERZTGxJVmN3MUNxRldWbnhHYlJ4RlM3WTFETUxJeU84a19PcUVyVEt3VkNxQWtUaUZuaThxclRuUHVLQXfSAdcBQVVfeXFMTTNtdWplRXJjMk5sSVVoVVNFZ2NOcTlFdktCTVJ0Y3RsTDc0WXJCQVl4YVlnS0tQVWhpMEFiUkV5Q3F6dkc3ZF9WZ0V4TGdiUkpjR1hCc01vNE1fTDB3OGtJeU4xS3lOcjhQc24tdVVKT0xVTEFhUmpqS0hvRXVfM0Jud2Noaks4ZFlnMW9FbWRuY1JsNmpWM2lhR0NVcVRVQjNocDVCT1ZhU3hwcEhXWko2NDV2Q2Q3czJHeV8zUndTcklqSEM4NDQtQWwxbV9BVHZrVVd0eDA?oc=5",
+      "source": "Google News:MRK",
+      "kind": "news"
+    },
+    {
+      "n": 2,
+      "symbol": "PDD",
+      "short": "PDD — PDD (NASDAQ:PDD) Stock Rating Cut to \"Hold\" at Wall Street Zen - MarketBeat",
+      "detail": "PDD\n重點：新聞\n標題：PDD (NASDAQ:PDD) Stock Rating Cut to \"Hold\" at Wall Street Zen - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPZXJzQi15WEJ3dXhocU9ZQmQydkZmNldSNmVWaGxCZnF1U2FXcEdhbk5MVllNcEoxd0FLSVAtLXRBeDhjVlR1ZGlBVnlRbnlUSVZfdVBpZW9vQTNTYmxab2pRRkZDXy1NeFUwUk1kV2V1dDNUaWNsNGprWS1SVi1CYU5Zc0l2TlpSUmxXdVBzMnlmT200VVRVNkw2NTFBRWJpRnZWa20yZTJ3c…\n來源：Google News:PDD",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZXJzQi15WEJ3dXhocU9ZQmQydkZmNldSNmVWaGxCZnF1U2FXcEdhbk5MVllNcEoxd0FLSVAtLXRBeDhjVlR1ZGlBVnlRbnlUSVZfdVBpZW9vQTNTYmxab2pRRkZDXy1NeFUwUk1kV2V1dDNUaWNsNGprWS1SVi1CYU5Zc0l2TlpSUmxXdVBzMnlmT200VVRVNkw2NTFBRWJpRnZWa20yZTJ3cmVKV0ZXVTlQWS1zZGxLdzdyeQ?oc=5",
+      "source": "Google News:PDD",
       "kind": "news"
     }
   ]
