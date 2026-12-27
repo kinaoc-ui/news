@@ -1,16 +1,16 @@
 {
-  "title": "FS新聞 12-26 16:07",
-  "list_name": "FirstScreen_2026-12-26_160655_comma.txt",
-  "created_at": "2026-12-26T16:07:03.380866+00:00",
+  "title": "FS新聞 12-27 06:09",
+  "list_name": "FirstScreen_2026-12-27_060913_comma.txt",
+  "created_at": "2026-12-27T06:09:20.952087+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "OKTA",
-      "short": "OKTA — 業績／指引：Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for…",
-      "detail": "OKTA\n重點：業績／指引\n標題：Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?\n摘要：Okta has swung from net losses to net income, while Palantir's revenue grew about 87%, so which software stock deserves your portfolio in 2027?\n來源：Yahoo Finance:OKTA",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/26/okta-vs-palantir-technologies-which-infrastructure-software-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "source": "Yahoo Finance:OKTA",
+      "symbol": "MRK",
+      "short": "MRK — Merck (MRK) Stock Looks Like A Bargain On Cash Flow",
+      "detail": "MRK\n重點：新聞\n標題：Merck (MRK) Stock Looks Like A Bargain On Cash Flow\n摘要：Merck has ridden a powerful five year share price run and a stream of high profile drug updates, which naturally raises the question of whether its current market value is still grounded in the cash it can generate. With the stock recently closing at US$138.86, the key issue is …\n來源：Yahoo Finance:MRK\n其他：Could Merck (MRK) Be Near The First FDA Approved Personaliz…",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/merck-mrk-stock-looks-bargain-040829000.html?.tsrc=rss",
+      "source": "Yahoo Finance:MRK",
       "kind": "news"
     }
   ]
