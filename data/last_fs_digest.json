@@ -1,115 +1,25 @@
 {
-  "title": "FS新聞 12-29 17:48",
-  "list_name": "FirstScreen_2026-12-29_174814_comma.txt",
-  "created_at": "2026-12-29T17:48:23.055153+00:00",
+  "title": "FS新聞 12-30 06:55",
+  "list_name": "FirstScreen_2026-12-30_065548_comma.txt",
+  "created_at": "2026-12-30T06:55:54.636986+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "VLTO",
-      "short": "VLTO — A 15% Dividend Raise Sets Up Veralto (NYSE:VLTO) for a USD 0.15 Ex-Date on December 31 …",
-      "detail": "VLTO\n重點：新聞\n標題：A 15% Dividend Raise Sets Up Veralto (NYSE:VLTO) for a USD 0.15 Ex-Date on December 31 - kalkine.ca\n摘要：<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ1BNcGw5MzhxTnVWOWtFczc3XzJ4NmlXQW5QLWtVUnZ6WDNjaHFjdDdPTFJqXzZWeHpXa1pZX0toRndtWEliWTJYLXFfUEZVeVJNaEI2WVl5YWI0ZDVwYWNaNjROX0I0aFozVDZNOVBGR25BbnNUdE02SmNwNE9BWmYyWjloVms3QzlDSVBxQ1RDaW02V1JzLTZVa1dSYWFTVFcwVEhvcUNEe…\n來源：Google News:VLTO\n其他：Following Its 15% Dividend Hike, Veralto (NYSE:VLTO) Trades…",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ1BNcGw5MzhxTnVWOWtFczc3XzJ4NmlXQW5QLWtVUnZ6WDNjaHFjdDdPTFJqXzZWeHpXa1pZX0toRndtWEliWTJYLXFfUEZVeVJNaEI2WVl5YWI0ZDVwYWNaNjROX0I0aFozVDZNOVBGR25BbnNUdE02SmNwNE9BWmYyWjloVms3QzlDSVBxQ1RDaW02V1JzLTZVa1dSYWFTVFcwVEhvcUNEeHYyOG9kS0Y4dFBoN3hscDFJbXNR?oc=5",
-      "source": "Google News:VLTO",
+      "symbol": "FTNT",
+      "short": "FTNT — 宏觀：Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RB…",
+      "detail": "FTNT\n重點：宏觀\n標題：Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus\n摘要：Investors will be watching for the Federal Reserve’s latest minutes from its December meeting.\n來源：Yahoo Finance:FTNT",
+      "url": "https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-cuba-iran-santa-rally-fed-minutes-year-enddow-sp500-nasdaq-futures-today-cuba-iran-santa-rally-fed-minutes-year-end/cNdyNLuRaf8?.tsrc=rss",
+      "source": "Yahoo Finance:FTNT",
       "kind": "news"
     },
     {
       "n": 2,
-      "symbol": "BHP",
-      "short": "BHP — 業績／指引：Which ETFs Give You The Most BHP As Copper Swings?",
-      "detail": "BHP\n重點：業績／指引\n標題：Which ETFs Give You The Most BHP As Copper Swings?\n摘要：You can own BHP Group outright or hold it inside a fund. Holding a single stock means carrying company specific issues on your own, such as what Simply Wall St calls an unstable dividend track record or the risk that project delays could squeeze future profit margins. A fund tha…\n來源：Yahoo Finance:BHP",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/etfs-most-bhp-copper-swings-120740036.html?.tsrc=rss",
-      "source": "Yahoo Finance:BHP",
-      "kind": "news"
-    },
-    {
-      "n": 3,
-      "symbol": "CRM",
-      "short": "CRM — AI相關、併購／交易：Salesforce (CRM) Closes $3.6 Billion Fin Deal As Software Pricing Gets Rewritten",
-      "detail": "CRM\n重點：AI相關、併購／交易\n標題：Salesforce (CRM) Closes $3.6 Billion Fin Deal As Software Pricing Gets Rewritten\n摘要：Salesforce (NYSE:CRM) has completed its US$3.6b acquisition of AI workflow firm Fin as it revamps software pricing. Post-deal, Salesforce is shifting parts of its portfolio away from per seat licenses toward usage and outcome based pricing structures. Management is using Fin's p…\n來源：Yahoo Finance:CRM",
-      "url": "https://finance.yahoo.com/technology/ai/articles/salesforce-crm-closes-3-6-140628413.html?.tsrc=rss",
-      "source": "Yahoo Finance:CRM",
-      "kind": "news"
-    },
-    {
-      "n": 4,
-      "symbol": "DEO",
-      "short": "DEO — Zacks Industry Outlook Highlights Anheuser-Busch InBev, Diageo, Constellation Brands, B…",
-      "detail": "DEO\n重點：新聞\n標題：Zacks Industry Outlook Highlights Anheuser-Busch InBev, Diageo, Constellation Brands, Brown-Forman and The Boston Beer Company\n摘要：BUD, DEO, STZ, BF.B and SAM pursue growth through premiumization, product innovation and portfolio diversification amid tariff and demand headwinds.\n來源：Yahoo Finance:DEO",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-anheuser-130400519.html?.tsrc=rss",
-      "source": "Yahoo Finance:DEO",
-      "kind": "news"
-    },
-    {
-      "n": 5,
-      "symbol": "ECL",
-      "short": "ECL — 業績／指引：Ecolab (ECL) Upgraded to Buy: Here's Why",
-      "detail": "ECL\n重點：業績／指引\n標題：Ecolab (ECL) Upgraded to Buy: Here's Why\n摘要：Ecolab (ECL) has been upgraded to a Zacks Rank #2 (Buy), reflecting growing optimism about the company's earnings prospects. This might drive the stock higher in the near term.\n來源：Yahoo Finance:ECL",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ecolab-ecl-upgraded-buy-heres-160005857.html?.tsrc=rss",
-      "source": "Yahoo Finance:ECL",
-      "kind": "news"
-    },
-    {
-      "n": 6,
-      "symbol": "MDT",
-      "short": "MDT — Medtronic (NYSE:MDT) Offers Dividend Investors a Durable 3.5% Yield Backed by Top-Tier …",
-      "detail": "MDT\n重點：新聞\n標題：Medtronic (NYSE:MDT) Offers Dividend Investors a Durable 3.5% Yield Backed by Top-Tier Profitability - ChartMill\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb3ZVa1otY3g3MnQ1VTdGU1NSNlhZenZKQVNOM2daTVctenBDY2ZJenA0Vktmdm96bHlUZzBJQ2JMYXdCVmhxQ2U3T0h2M3BUS0xMNHdBdy01bGVaQUh5WU5zZWdtZGhqUTc3UU5JWGZRZGpIejRVWGdzY083WUFSMlJCTlN6U1JxT1FJSUNwNVhYODFtLUtjeVNpRjdvZVVLSDcwRzZFeWk1N…\n來源：Google News:MDT",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb3ZVa1otY3g3MnQ1VTdGU1NSNlhZenZKQVNOM2daTVctenBDY2ZJenA0Vktmdm96bHlUZzBJQ2JMYXdCVmhxQ2U3T0h2M3BUS0xMNHdBdy01bGVaQUh5WU5zZWdtZGhqUTc3UU5JWGZRZGpIejRVWGdzY083WUFSMlJCTlN6U1JxT1FJSUNwNVhYODFtLUtjeVNpRjdvZVVLSDcwRzZFeWk1NkxGZTJnN0QtNUdZMHFPMlY3alhmUFExR3pjREVROWVUSlFxdHBLTVVwZUtjaENXODlFck9v?oc=5",
-      "source": "Google News:MDT",
-      "kind": "news"
-    },
-    {
-      "n": 7,
-      "symbol": "NOG",
-      "short": "NOG — Why Is Northern Oil and Gas (NYSE:NOG) Paying USD 0.45 When the Stock Goes Ex on Decemb…",
-      "detail": "NOG\n重點：新聞\n標題：Why Is Northern Oil and Gas (NYSE:NOG) Paying USD 0.45 When the Stock Goes Ex on December 30? - kalkine.ca\n摘要：<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQeVg0NFlLR3Z4UVEtX1RLOW5aUGU5WElWd2RmU0RNX3d0YmctbEh2T3JxVWdIekR3RG9RaHRzVHMycjh3N1IyNGVYWTV0c014SG5ZaHVVRWFPTkUtYzBhZmc3TVVBbTdYeVhTYzVsODB1TzFTU0JsNjZuX1BFRHB0anJrVlZzNXZjbjdTcDNkZDlVNTNEeEcwcFRTcG95ZjJUX1lJT2p2RWVoR…\n來源：Google News:NOG",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeVg0NFlLR3Z4UVEtX1RLOW5aUGU5WElWd2RmU0RNX3d0YmctbEh2T3JxVWdIekR3RG9RaHRzVHMycjh3N1IyNGVYWTV0c014SG5ZaHVVRWFPTkUtYzBhZmc3TVVBbTdYeVhTYzVsODB1TzFTU0JsNjZuX1BFRHB0anJrVlZzNXZjbjdTcDNkZDlVNTNEeEcwcFRTcG95ZjJUX1lJT2p2RWVoRlNiekZmdVJSOFdaTnJHVGdXQTF0TkFzYVVxTlpR?oc=5",
-      "source": "Google News:NOG",
-      "kind": "news"
-    },
-    {
-      "n": 8,
-      "symbol": "OBDC",
-      "short": "OBDC — OBDC's Low Non-Accrual Ratio: Does It Tell the Full Credit Story?",
-      "detail": "OBDC\n重點：新聞\n標題：OBDC's Low Non-Accrual Ratio: Does It Tell the Full Credit Story?\n摘要：Blue Owl's 0.8% non-accrual ratio offers reassurance, but loan markdowns and a thin dividend cushion put borrower recoveries in focus.\n來源：Yahoo Finance:OBDC",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/obdcs-low-non-accrual-ratio-110000194.html?.tsrc=rss",
-      "source": "Yahoo Finance:OBDC",
-      "kind": "news"
-    },
-    {
-      "n": 9,
-      "symbol": "OKTA",
-      "short": "OKTA — AI相關：What Is Lifting Okta (NASDAQ:OKTA) to USD 240.88 as AI Agents Heighten Identity Demands…",
-      "detail": "OKTA\n重點：AI相關\n標題：What Is Lifting Okta (NASDAQ:OKTA) to USD 240.88 as AI Agents Heighten Identity Demands? - Kalkine\n摘要：<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPaW9Nd2MydjFGT0d3bTdoVTJuSTROYVpWOUxjWUdYcGNBOUxDdkZ4TUlWVlI5ZUhCTEswdHVkT2pnSklKMGtQMDUxWE9VcjZsdVlJcEFuSC15VUVrZmsteUJLWWlpNmVQdkVFZENHWW1QckFaSmJjRzl0OS03ZllQbTYyZkNJS2ZhMFJpeXZfeDNRNUI0d1ozbjUwVnZjSFlmR2NxWTBQVDF1U…\n來源：Google News:OKTA",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaW9Nd2MydjFGT0d3bTdoVTJuSTROYVpWOUxjWUdYcGNBOUxDdkZ4TUlWVlI5ZUhCTEswdHVkT2pnSklKMGtQMDUxWE9VcjZsdVlJcEFuSC15VUVrZmsteUJLWWlpNmVQdkVFZENHWW1QckFaSmJjRzl0OS03ZllQbTYyZkNJS2ZhMFJpeXZfeDNRNUI0d1ozbjUwVnZjSFlmR2NxWTBQVDF1UUJXVml3N2w1a1RGV2dka1JJMWtCRQ?oc=5",
-      "source": "Google News:OKTA",
-      "kind": "news"
-    },
-    {
-      "n": 10,
-      "symbol": "RITM",
-      "short": "RITM — 業績／指引：Do Third Quarter Earnings Cover Rithm Capital's (NYSE:RITM) USD 0.25 Dividend Going Ex …",
-      "detail": "RITM\n重點：業績／指引\n標題：Do Third Quarter Earnings Cover Rithm Capital's (NYSE:RITM) USD 0.25 Dividend Going Ex on December 31? - Kalkine\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcUV2QnQtcjU4RmVTdl8wUzBUTDBoeDBWbmVjREZkREhQZTVtazB5TnNkU2dHVGFCWVJ0YnJ3ejE0Yk13UWVJRHI4MXRUelhUYjBZVUZ6Z0RjWjRmNGpNN2VCT0lxdi1IZlU1M3NXMTJNVFBRa2UyVDRMeUlGS0U4Y2U3c2owS2t2aTVaNlRWMUVBLXNDQjlIUGFDVDlNWU0ycl9lM09fSmxFQ…\n來源：Google News:RITM",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcUV2QnQtcjU4RmVTdl8wUzBUTDBoeDBWbmVjREZkREhQZTVtazB5TnNkU2dHVGFCWVJ0YnJ3ejE0Yk13UWVJRHI4MXRUelhUYjBZVUZ6Z0RjWjRmNGpNN2VCT0lxdi1IZlU1M3NXMTJNVFBRa2UyVDRMeUlGS0U4Y2U3c2owS2t2aTVaNlRWMUVBLXNDQjlIUGFDVDlNWU0ycl9lM09fSmxFQ2xwa0RZWk9SWUFMaS0wVXU1Q3lROFI3YTJMWXFtY0NfUWNaazUwT3o2V0RUUQ?oc=5",
-      "source": "Google News:RITM",
-      "kind": "news"
-    },
-    {
-      "n": 11,
-      "symbol": "SLG",
-      "short": "SLG — Can SL Green (NYSE:SLG) Cover Its USD 0.6175 Dividend, Going Ex December 31, From 2027 …",
-      "detail": "SLG\n重點：新聞\n標題：Can SL Green (NYSE:SLG) Cover Its USD 0.6175 Dividend, Going Ex December 31, From 2027 FFO Guided at USD 5.65 up to USD 5.95? - Kalkine\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbkd0emNRcGx0RnZxQTVHUGtBcW82VUYwZ3BvUFFNc3FLOUdTVE80ZTNFRWg0cThJSTFQYUlRdjNaOEpRUDJ0Q2FETEdPcmw1YTZPcTBHMVdHb0hYRERNb0ZIblA0UUVraUJrNHQxUUVDLXFLNzVCdkxBQnJaSXJvdlhJdWlWTVBYM015eUp3RmEzWS02UXJqOXBkSEljRkZUMFN1UUtnRmg1T…\n來源：Google News:SLG",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbkd0emNRcGx0RnZxQTVHUGtBcW82VUYwZ3BvUFFNc3FLOUdTVE80ZTNFRWg0cThJSTFQYUlRdjNaOEpRUDJ0Q2FETEdPcmw1YTZPcTBHMVdHb0hYRERNb0ZIblA0UUVraUJrNHQxUUVDLXFLNzVCdkxBQnJaSXJvdlhJdWlWTVBYM015eUp3RmEzWS02UXJqOXBkSEljRkZUMFN1UUtnRmg1TURsMFdPS1l5TVdKZkJfd2dxUnVDWFZVWnJHRkdfYXh6Q2NBd3ZTMjVmUF9qa0Zub2JTYWxrQVdWVjk5UGtaYW0xcWJTTVVWUQ?oc=5",
-      "source": "Google News:SLG",
-      "kind": "news"
-    },
-    {
-      "n": 12,
-      "symbol": "TTE",
-      "short": "TTE — TotalEnergies SE Sponsored ADR (NYSE:TTE) Shares Will Pay Quarterly Dividend of €0.90 -…",
-      "detail": "TTE\n重點：新聞\n標題：TotalEnergies SE Sponsored ADR (NYSE:TTE) Shares Will Pay Quarterly Dividend of €0.90 - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSk81d25qdWtsWE5OUllXUlMtZ3I4cVBwcWdKZFN4RjVSem83d1Y1Tkt0NllRMmxSOFljcmkxcG1wVEhGSjFLRUdqNElEdUdIZVJZanhtQ3VKVFNSYUl3bVpONy1ZS2syNDhfN19BM2tFQmE0S2paYV90bklqREZHSy1IcWNiSUc0ZlZJRkhGM1c3Zm9aNUY0TWE3UUpiUkdfYmVVd3h1Wi1FT…\n來源：Google News:TTE",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSk81d25qdWtsWE5OUllXUlMtZ3I4cVBwcWdKZFN4RjVSem83d1Y1Tkt0NllRMmxSOFljcmkxcG1wVEhGSjFLRUdqNElEdUdIZVJZanhtQ3VKVFNSYUl3bVpONy1ZS2syNDhfN19BM2tFQmE0S2paYV90bklqREZHSy1IcWNiSUc0ZlZJRkhGM1c3Zm9aNUY0TWE3UUpiUkdfYmVVd3h1Wi1FTDNFdDF5bjE3NHNSVlRFaWktMGFCVElqYnFabUNnMnA2aWVqc3dqWUlleE9DWkRnNkVY?oc=5",
-      "source": "Google News:TTE",
+      "symbol": "GSAT",
+      "short": "GSAT — Globalstar (NASDAQ:GSAT) Stock: Insider Rebecca Clary Sells 282 Shares - MarketBeat",
+      "detail": "GSAT\n重點：新聞\n標題：Globalstar (NASDAQ:GSAT) Stock: Insider Rebecca Clary Sells 282 Shares - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa0RkdDlVLWxyVjVBSGhmenlWdU1xdTVCZEhCWF9QNExiODRtM2xnV3JDUVhOTUNVdXJVWEtIeEFpcEoxMUsxaEFQMEpjSjkxVzctMEluc01DNC01ZjMyZnRPRllXRjlPZ2l1Qml5bXVaU18weWkxWXVrcndZWjNZX2luY1dmbVExdGFzZlU5LU05Q090TnIwcUd0NVdGQzNlMERSSE5zajZzM…\n來源：Google News:GSAT",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa0RkdDlVLWxyVjVBSGhmenlWdU1xdTVCZEhCWF9QNExiODRtM2xnV3JDUVhOTUNVdXJVWEtIeEFpcEoxMUsxaEFQMEpjSjkxVzctMEluc01DNC01ZjMyZnRPRllXRjlPZ2l1Qml5bXVaU18weWkxWXVrcndZWjNZX2luY1dmbVExdGFzZlU5LU05Q090TnIwcUd0NVdGQzNlMERSSE5zajZzM1d2b1pOYTJJME1WWHVmRGFxLTBiUndDYy1oZ0p3Sg?oc=5",
+      "source": "Google News:GSAT",
       "kind": "news"
     }
   ]
