@@ -1,97 +1,34 @@
 {
-  "title": "FS新聞 12-30 17:31",
-  "list_name": "FirstScreen_2026-12-30_173120_comma.txt",
-  "created_at": "2026-12-30T17:31:27.704652+00:00",
+  "title": "FS新聞 12-31 06:58",
+  "list_name": "FirstScreen_2026-12-31_065758_comma.txt",
+  "created_at": "2026-12-31T06:58:04.716462+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "ROST",
-      "short": "ROST — AI相關、業績／指引：Accelerating Store Openings Underpin Ross Stores’ (ROST) Growth Trajectory",
-      "detail": "ROST\n重點：AI相關、業績／指引\n標題：Accelerating Store Openings Underpin Ross Stores’ (ROST) Growth Trajectory\n摘要：Fenimore Asset Management, an investment management company, released its Q3 2026 investor letter. The letter can be downloaded here. U.S. equity markets exhibited mixed performance in the quarter, with the S&amp;P 500 Index rising 2.30%, while mid- and small-cap benchmarks decl…\n來源：Yahoo Finance:ROST\n其他：Five Below vs. Ross Stores: Which Discount Stock is a Bette…",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/accelerating-store-openings-underpin-ross-163416755.html?.tsrc=rss",
-      "source": "Yahoo Finance:ROST",
+      "symbol": "BNY",
+      "short": "BNY — AI相關：Is Bank of New York Mellon Corporation (BNY) Undervalued Or Is Its Digital Push Priced …",
+      "detail": "BNY\n重點：AI相關\n標題：Is Bank of New York Mellon Corporation (BNY) Undervalued Or Is Its Digital Push Priced In?\n摘要：Bank of New York Mellon Corporation (BNY) has stepped into a new crypto security role as a member of the Post Quantum Institutional Alliance, a consortium focused on securing Ethereum against quantum and AI driven cryptographic attacks. Recent trading tells a mixed story. The sh…\n來源：Yahoo Finance:BNY",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-york-mellon-corporation-bny-041946999.html?.tsrc=rss",
+      "source": "Yahoo Finance:BNY",
       "kind": "news"
     },
     {
       "n": 2,
-      "symbol": "A",
-      "short": "A — Kering Takes a Stock-Market Hit After CEO’s Derogatory Comments About Customers - Modaes",
-      "detail": "A\n重點：新聞\n標題：Kering Takes a Stock-Market Hit After CEO’s Derogatory Comments About Customers - Modaes\n摘要：<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQWk12QXRxVURnN1VZTGN0cXNSYzUxaThfZWxEV3NsS1VyNTIxd0ZJcy1nSjJ2d0dTN0VIaC1GX0gydmJvQ3VVUFRaZ0xMUnBpdjhBS0tucnVKOThNUk9idHEzZVRlNmt4Q2k3aEFQZEVMSHl4T0phS0hubjVWYm5EWWNJV3lyU0VKbGdEYmluX0F2QmdESEdxY2tBX0lzaFdST1YtUzlaM1k3e…\n來源：Google News:A",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWk12QXRxVURnN1VZTGN0cXNSYzUxaThfZWxEV3NsS1VyNTIxd0ZJcy1nSjJ2d0dTN0VIaC1GX0gydmJvQ3VVUFRaZ0xMUnBpdjhBS0tucnVKOThNUk9idHEzZVRlNmt4Q2k3aEFQZEVMSHl4T0phS0hubjVWYm5EWWNJV3lyU0VKbGdEYmluX0F2QmdESEdxY2tBX0lzaFdST1YtUzlaM1k3eFRBREhIUmV3?oc=5",
-      "source": "Google News:A",
+      "symbol": "FTNT",
+      "short": "FTNT — AI相關：Fortinet (FTNT) Unveiled FortiAgent For AI Driven Security Operations",
+      "detail": "FTNT\n重點：AI相關\n標題：Fortinet (FTNT) Unveiled FortiAgent For AI Driven Security Operations\n摘要：Fortinet (NasdaqGS:FTNT) introduced FortiAgent, a new agentic AI workspace, as part of its AI-Native Security Fabric. FortiAgent is designed to unify network and security operations for customers within a single AI driven console. The new workspace targets automated security pos…\n來源：Yahoo Finance:FTNT",
+      "url": "https://finance.yahoo.com/technology/ai/articles/fortinet-ftnt-unveiled-fortiagent-ai-231232024.html?.tsrc=rss",
+      "source": "Yahoo Finance:FTNT",
       "kind": "news"
     },
     {
       "n": 3,
-      "symbol": "ARCC",
-      "short": "ARCC — Ares Capital Is Down 10% in 2026 While Main Street Is Flat: Which BDC Dividend Is the B…",
-      "detail": "ARCC\n重點：新聞\n標題：Ares Capital Is Down 10% in 2026 While Main Street Is Flat: Which BDC Dividend Is the Better Buy?\n摘要：Key TakeawaysAres Capital (ARCC) fell 9. 8% in 2026 through December 29 and offers a 10.\n來源：Yahoo Finance:ARCC",
-      "url": "https://www.tikr.com/blog/ares-capital-is-down-10-in-2026-while-main-street-is-flat-which-bdc-dividend-is-the-better-buy?ref=yahoofinancedividend&tlnk=yf-261230-gg8mv5p2&.tsrc=rss",
-      "source": "Yahoo Finance:ARCC",
-      "kind": "news"
-    },
-    {
-      "n": 4,
-      "symbol": "CRM",
-      "short": "CRM — AI相關、業績／指引：Salesforce (CRM) Faces AI Agent Pressure, Is It Still A Bargain?",
-      "detail": "CRM\n重點：AI相關、業績／指引\n標題：Salesforce (CRM) Faces AI Agent Pressure, Is It Still A Bargain?\n摘要：Recent commentary about a possible \"SaaSpocalypse\" in enterprise software has put Salesforce (CRM) under a bright spotlight, as AI agents challenge traditional seat based licenses and expose slowing sales guidance. Recent AI headlines have collided with a weak tape for Salesforc…\n來源：Yahoo Finance:CRM",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-faces-ai-agent-130939778.html?.tsrc=rss",
-      "source": "Yahoo Finance:CRM",
-      "kind": "news"
-    },
-    {
-      "n": 5,
-      "symbol": "HCA",
-      "short": "HCA — HCA Healthcare: Decreasing Political Risk Is Now Priced In (Rating Downgrade) (NYSE:HCA…",
-      "detail": "HCA\n重點：新聞\n標題：HCA Healthcare: Decreasing Political Risk Is Now Priced In (Rating Downgrade) (NYSE:HCA) - Seeking Alpha\n摘要：<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNMnNUT1hnbTVHRFY1ZWtSSHdPdzFlaXdueUNBYTAybjBRVFp2eTh2SzR4WXl1czJLRXdIUV9RV0k2MGhsa2xDTVdWdEJKZFF3R0YyNms3X0FGME1IS2xrc2dULWg0cTRkNHlCX3RhRnBOMXZSS3VFOEo0SWZjakpucDVVTFFGcjllTXZVM2NWMGJ6V3hWakxQRWx1VjYyNDdHUUMzSUh6bWZlL…\n來源：Google News:HCA",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMnNUT1hnbTVHRFY1ZWtSSHdPdzFlaXdueUNBYTAybjBRVFp2eTh2SzR4WXl1czJLRXdIUV9RV0k2MGhsa2xDTVdWdEJKZFF3R0YyNms3X0FGME1IS2xrc2dULWg0cTRkNHlCX3RhRnBOMXZSS3VFOEo0SWZjakpucDVVTFFGcjllTXZVM2NWMGJ6V3hWakxQRWx1VjYyNDdHUUMzSUh6bWZlLVU4?oc=5",
-      "source": "Google News:HCA",
-      "kind": "news"
-    },
-    {
-      "n": 6,
-      "symbol": "INTU",
-      "short": "INTU — Intuit Boosts Buybacks to $1.5B: Will Returns Improve?",
-      "detail": "INTU\n重點：新聞\n標題：Intuit Boosts Buybacks to $1.5B: Will Returns Improve?\n摘要：INTU pairs higher profits and dividend growth with a major buyback push, including proceeds from its Mailchimp sale.\n來源：Yahoo Finance:INTU",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/intuit-boosts-buybacks-1-5b-133600529.html?.tsrc=rss",
-      "source": "Yahoo Finance:INTU",
-      "kind": "news"
-    },
-    {
-      "n": 7,
-      "symbol": "MRK",
-      "short": "MRK — 業績／指引：Merck (MRK) Lifts Dividend As Key 2028 Patent Cliff Tests Future Payouts",
-      "detail": "MRK\n重點：業績／指引\n標題：Merck (MRK) Lifts Dividend As Key 2028 Patent Cliff Tests Future Payouts\n摘要：Merck (NYSE:MRK) announced a dividend increase while highlighting that Keytruda faces a major 2028 patent cliff. Management said nearly half of the pharmaceutical segment's revenue is linked to products that lose exclusivity around that timeframe. The company pointed to new prod…\n來源：Yahoo Finance:MRK",
-      "url": "https://finance.yahoo.com/healthcare/articles/merck-mrk-lifts-dividend-key-151048179.html?.tsrc=rss",
-      "source": "Yahoo Finance:MRK",
-      "kind": "news"
-    },
-    {
-      "n": 8,
-      "symbol": "NESR",
-      "short": "NESR — 併購／交易：NESR completes majority stake acquisition in Salttech Holding - grafa.com",
-      "detail": "NESR\n重點：併購／交易\n標題：NESR completes majority stake acquisition in Salttech Holding - grafa.com\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWmZ1YU5jTWgtOGk4ZWszUFN4SS1PdFZpdG1sd2JZN0tQSmlkRUlNVnhqanBobTNXMTZIUFo1Q2NFUVgzWnpFUjZpQk96N2ItZVhEczFQemJwcmRHYmdsREh3dnRLWER6VlgtWUNadHk0THg0eTBUUXB4NTRHamtINWh2b0gtRGYtLTNTcFQ3RXlkaGdTM2d1bTBpWllVVW5yWlNXcC1RN1B3U…\n來源：Google News:NESR",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWmZ1YU5jTWgtOGk4ZWszUFN4SS1PdFZpdG1sd2JZN0tQSmlkRUlNVnhqanBobTNXMTZIUFo1Q2NFUVgzWnpFUjZpQk96N2ItZVhEczFQemJwcmRHYmdsREh3dnRLWER6VlgtWUNadHk0THg0eTBUUXB4NTRHamtINWh2b0gtRGYtLTNTcFQ3RXlkaGdTM2d1bTBpWllVVW5yWlNXcC1RN1B3UHVUcUlvTHByOXRvY25KMEdMbXczVEJYVkQ1aFhxeGt1VlY1Q2JmcWRrdkZxeFN6QWd4SWU1MmlB?oc=5",
-      "source": "Google News:NESR",
-      "kind": "news"
-    },
-    {
-      "n": 9,
       "symbol": "OKTA",
-      "short": "OKTA — 業績／指引：Okta Stock Is Having the Best Year in Its History, Up 180%",
-      "detail": "OKTA\n重點：業績／指引\n標題：Okta Stock Is Having the Best Year in Its History, Up 180%\n摘要：A Google breach and a state-level cyberattack sent Okta soaring to a four-year high, yet the company itself said nothing and its growth is slowing. Is the market pricing in a boom that the guidance does not show?\n來源：Yahoo Finance:OKTA",
-      "url": "https://247wallst.com/investing/2026/12/30/okta-stock-is-having-the-best-year-in-its-history-up-180/?.tsrc=rss",
+      "short": "OKTA — 業績／指引：Okta Stock And 2 Identity Plays In The Digital Safety Compliance Shift",
+      "detail": "OKTA\n重點：業績／指引\n標題：Okta Stock And 2 Identity Plays In The Digital Safety Compliance Shift\n摘要：Social media just received a legal shock, and it did not come from a product launch or an earnings call. Snap’s child safety settlement has pushed online safety, identity checks, and compliance tech from the sidelines into the spotlight. That pressure can create fresh demand for…\n來源：Yahoo Finance:OKTA",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/okta-stock-2-identity-plays-231440037.html?.tsrc=rss",
       "source": "Yahoo Finance:OKTA",
-      "kind": "news"
-    },
-    {
-      "n": 10,
-      "symbol": "RITM",
-      "short": "RITM — 業績／指引：Will RITM's Diversified Business Model Support Revenue Growth in 2027?",
-      "detail": "RITM\n重點：業績／指引\n標題：Will RITM's Diversified Business Model Support Revenue Growth in 2027?\n摘要：Can Rithm Capital's expanding asset management platform and technology savings offset mortgage volatility and support 2027 revenue growth? Let us find out.\n來源：Yahoo Finance:RITM",
-      "url": "https://finance.yahoo.com/real-estate/articles/ritms-diversified-business-model-support-120400340.html?.tsrc=rss",
-      "source": "Yahoo Finance:RITM",
       "kind": "news"
     }
   ]
