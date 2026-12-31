@@ -1,34 +1,34 @@
 {
-  "title": "FS新聞 12-31 06:58",
-  "list_name": "FirstScreen_2026-12-31_065758_comma.txt",
-  "created_at": "2026-12-31T06:58:04.716462+00:00",
+  "title": "FS新聞 12-31 12:52",
+  "list_name": "FirstScreen_2026-12-31_125200_comma.txt",
+  "created_at": "2026-12-31T12:52:07.713785+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "BNY",
-      "short": "BNY — AI相關：Is Bank of New York Mellon Corporation (BNY) Undervalued Or Is Its Digital Push Priced …",
-      "detail": "BNY\n重點：AI相關\n標題：Is Bank of New York Mellon Corporation (BNY) Undervalued Or Is Its Digital Push Priced In?\n摘要：Bank of New York Mellon Corporation (BNY) has stepped into a new crypto security role as a member of the Post Quantum Institutional Alliance, a consortium focused on securing Ethereum against quantum and AI driven cryptographic attacks. Recent trading tells a mixed story. The sh…\n來源：Yahoo Finance:BNY",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-york-mellon-corporation-bny-041946999.html?.tsrc=rss",
-      "source": "Yahoo Finance:BNY",
+      "symbol": "GEN",
+      "short": "GEN — Is Gen Digital Stock Still Saying The Same Thing?",
+      "detail": "GEN\n重點：新聞\n標題：Is Gen Digital Stock Still Saying The Same Thing?\n摘要：Shares of Gen Digital, the company behind Norton security software and the MoneyLion personal finance app, returned 59% between the closes of September 30 and December 30, 2026. Most of the run came after an October report in which Gen's finance business was still growing far fa…\n來源：Yahoo Finance:GEN",
+      "url": "https://www.trefis.com/stock/gen/articles/640621/is-gen-digital-stock-still-saying-the-same-thing/2026-12-31?.tsrc=rss",
+      "source": "Yahoo Finance:GEN",
       "kind": "news"
     },
     {
       "n": 2,
-      "symbol": "FTNT",
-      "short": "FTNT — AI相關：Fortinet (FTNT) Unveiled FortiAgent For AI Driven Security Operations",
-      "detail": "FTNT\n重點：AI相關\n標題：Fortinet (FTNT) Unveiled FortiAgent For AI Driven Security Operations\n摘要：Fortinet (NasdaqGS:FTNT) introduced FortiAgent, a new agentic AI workspace, as part of its AI-Native Security Fabric. FortiAgent is designed to unify network and security operations for customers within a single AI driven console. The new workspace targets automated security pos…\n來源：Yahoo Finance:FTNT",
-      "url": "https://finance.yahoo.com/technology/ai/articles/fortinet-ftnt-unveiled-fortiagent-ai-231232024.html?.tsrc=rss",
-      "source": "Yahoo Finance:FTNT",
+      "symbol": "NESR",
+      "short": "NESR — National Energy Services Reunited (NASDAQ:NESR) Stock Gets Downgrade from Zacks Researc…",
+      "detail": "NESR\n重點：新聞\n標題：National Energy Services Reunited (NASDAQ:NESR) Stock Gets Downgrade from Zacks Research - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNmdjbnBaZUhMTk9wMi1idVhyLUV0U291bmdDT0hQTV9QT3diYkhiV3Y2bzhrTWlFdXdYYllsNExTVTE5X2dIY01tMzNmQzRobXhkbUR3dW9QaWdPQVkzRkxpOWg2T1BQazlxUDFvMU1icnZlOEQzZm5QajR4V0pheFllRzFyRUNPVFd1YUJmZllRSFJsRzRYWTZ1am1udHpIOUg2WFU1aGM0b…\n來源：Google News:NESR",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNmdjbnBaZUhMTk9wMi1idVhyLUV0U291bmdDT0hQTV9QT3diYkhiV3Y2bzhrTWlFdXdYYllsNExTVTE5X2dIY01tMzNmQzRobXhkbUR3dW9QaWdPQVkzRkxpOWg2T1BQazlxUDFvMU1icnZlOEQzZm5QajR4V0pheFllRzFyRUNPVFd1YUJmZllRSFJsRzRYWTZ1am1udHpIOUg2WFU1aGM0bXlxS0Eya3BzbW45aENfWGJWaXB4N0J3RjU0eDVxRkswTUNHSXV4Qjl5Vzl2azlXRjBjckpQalRB?oc=5",
+      "source": "Google News:NESR",
       "kind": "news"
     },
     {
       "n": 3,
       "symbol": "OKTA",
-      "short": "OKTA — 業績／指引：Okta Stock And 2 Identity Plays In The Digital Safety Compliance Shift",
-      "detail": "OKTA\n重點：業績／指引\n標題：Okta Stock And 2 Identity Plays In The Digital Safety Compliance Shift\n摘要：Social media just received a legal shock, and it did not come from a product launch or an earnings call. Snap’s child safety settlement has pushed online safety, identity checks, and compliance tech from the sidelines into the spotlight. That pressure can create fresh demand for…\n來源：Yahoo Finance:OKTA",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/okta-stock-2-identity-plays-231440037.html?.tsrc=rss",
-      "source": "Yahoo Finance:OKTA",
+      "short": "OKTA — AI相關：Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches cou…",
+      "detail": "OKTA\n重點：AI相關\n標題：Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’\n摘要：Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected\n來源：MarketWatch",
+      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
       "kind": "news"
     }
   ]
