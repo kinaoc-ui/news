@@ -1,20 +1,47 @@
 {
-  "title": "FS新聞 01-01 07:22",
-  "list_name": "FirstScreen_2027-01-01_072203_comma.txt",
-  "created_at": "2027-01-01T07:22:12.211941+00:00",
+  "title": "FS新聞 01-01 13:24",
+  "list_name": "FirstScreen_2027-01-01_132356_comma.txt",
+  "created_at": "2027-01-01T13:24:04.213785+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "STRC",
-      "short": "STRC — MicroStrategy's New Financial Experiment Puts MSTR Stock on the Line",
-      "detail": "STRC\n重點：新聞\n標題：MicroStrategy's New Financial Experiment Puts MSTR Stock on the Line\n摘要：MicroStrategy starts daily dividends on STRF, STRK, and STRD in 2027. New MSTR share sales are funding STRC buybacks.\n來源：Yahoo Finance:STRC",
-      "url": "https://beincrypto.com/microstrategy-daily-dividends-2027-mstr-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "source": "Yahoo Finance:STRC",
+      "symbol": "BHP",
+      "short": "BHP — 業績／指引：BHP (ASX:BHP) Shares Look Rich After Their 110% Five Year Run",
+      "detail": "BHP\n重點：業績／指引\n標題：BHP (ASX:BHP) Shares Look Rich After Their 110% Five Year Run\n摘要：BHP Group has delivered a strong multi year share price run and picked up fresh headlines in copper, which puts a sharper spotlight on whether today's valuation still lines up with what the business earns. With the stock now in focus again, the live question for investors is how…\n來源：Yahoo Finance:BHP",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bhp-asx-bhp-shares-look-110717166.html?.tsrc=rss",
+      "source": "Yahoo Finance:BHP",
       "kind": "news"
     },
     {
       "n": 2,
+      "symbol": "FDX",
+      "short": "FDX — FedEx (FDX) Stock Could Be 34% Undervalued After Santa Rally Focus",
+      "detail": "FDX\n重點：新聞\n標題：FedEx (FDX) Stock Could Be 34% Undervalued After Santa Rally Focus\n摘要：FedEx has delivered a strong share price run in recent years, and that kind of move naturally raises the question of whether the current US$308.42 level is still grounded in the cash flows the business can generate. After a period where the stock has pulled back modestly in rece…\n來源：Yahoo Finance:FDX",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fedex-fdx-stock-could-34-070514235.html?.tsrc=rss",
+      "source": "Yahoo Finance:FDX",
+      "kind": "news"
+    },
+    {
+      "n": 3,
+      "symbol": "OBDC",
+      "short": "OBDC — Blue Owl Capital Corporation (NYSE: OBDC) Dividend History, DPS & Yield - grafa.com",
+      "detail": "OBDC\n重點：新聞\n標題：Blue Owl Capital Corporation (NYSE: OBDC) Dividend History, DPS & Yield - grafa.com\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BaER3R1d3ODJkXzlURk1BcERrWDRrWlItU3dSN2Y4YnZyZHlJOTd0V19BX2VITjRkZjJvb2ZQM0ZwQkV2VzZUZ19zWlVmSDdaeUNSOWxlVHM5dw?oc=5\" target=\"_blank\">Blue Owl Capital Corporation (NYSE: OBDC) Dividend History, DPS & Yield</a>&nbsp;&nb…\n來源：Google News:OBDC",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BaER3R1d3ODJkXzlURk1BcERrWDRrWlItU3dSN2Y4YnZyZHlJOTd0V19BX2VITjRkZjJvb2ZQM0ZwQkV2VzZUZ19zWlVmSDdaeUNSOWxlVHM5dw?oc=5",
+      "source": "Google News:OBDC",
+      "kind": "news"
+    },
+    {
+      "n": 4,
+      "symbol": "PYPL",
+      "short": "PYPL — 業績／指引：PayPal Holdings (PYPL) Could Be 18% Overvalued Following Its Latest Valuation Check",
+      "detail": "PYPL\n重點：業績／指引\n標題：PayPal Holdings (PYPL) Could Be 18% Overvalued Following Its Latest Valuation Check\n摘要：PayPal Holdings (PYPL) heads into its next earnings report after its stock fell more than the broader market in the latest session and lagged both the Business Services sector and the S&amp;P 500 over the past month. Over the past year, PayPal Holdings has seen its share price u…\n來源：Yahoo Finance:PYPL",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/paypal-holdings-pypl-could-18-081028958.html?.tsrc=rss",
+      "source": "Yahoo Finance:PYPL",
+      "kind": "news"
+    },
+    {
+      "n": 5,
       "symbol": "TARS",
       "short": "TARS — 業績／指引：Tarsus Pharmaceuticals (TARS) Stock Looks Below Fair Value After Its 272% Run",
       "detail": "TARS\n重點：業績／指引\n標題：Tarsus Pharmaceuticals (TARS) Stock Looks Below Fair Value After Its 272% Run\n摘要：Tarsus Pharmaceuticals has delivered a very strong return over the past few years, yet the recent pullback raises a straightforward question for investors who focus on fundamentals. Is the current share price around its recent US$73.43 close well supported by its sales profile, …\n來源：Yahoo Finance:TARS",
