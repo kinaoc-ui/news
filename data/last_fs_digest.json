@@ -1,11 +1,20 @@
 {
-  "title": "FS新聞 01-01 13:24",
-  "list_name": "FirstScreen_2027-01-01_132356_comma.txt",
-  "created_at": "2027-01-01T13:24:04.213785+00:00",
+  "title": "FS新聞 01-01 17:59",
+  "list_name": "FirstScreen_2027-01-01_175934_comma.txt",
+  "created_at": "2027-01-01T17:59:42.689006+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
+      "symbol": "AEO",
+      "short": "AEO — 業績／指引：American Eagle (AEO) Down 6.8% Since Last Earnings Report: Can It Rebound?",
+      "detail": "AEO\n重點：業績／指引\n標題：American Eagle (AEO) Down 6.8% Since Last Earnings Report: Can It Rebound?\n摘要：American Eagle (AEO) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.\n來源：Yahoo Finance:AEO",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/american-eagle-aeo-down-6-153002072.html?.tsrc=rss",
+      "source": "Yahoo Finance:AEO",
+      "kind": "news"
+    },
+    {
+      "n": 2,
       "symbol": "BHP",
       "short": "BHP — 業績／指引：BHP (ASX:BHP) Shares Look Rich After Their 110% Five Year Run",
       "detail": "BHP\n重點：業績／指引\n標題：BHP (ASX:BHP) Shares Look Rich After Their 110% Five Year Run\n摘要：BHP Group has delivered a strong multi year share price run and picked up fresh headlines in copper, which puts a sharper spotlight on whether today's valuation still lines up with what the business earns. With the stock now in focus again, the live question for investors is how…\n來源：Yahoo Finance:BHP",
@@ -14,39 +23,39 @@
       "kind": "news"
     },
     {
-      "n": 2,
-      "symbol": "FDX",
-      "short": "FDX — FedEx (FDX) Stock Could Be 34% Undervalued After Santa Rally Focus",
-      "detail": "FDX\n重點：新聞\n標題：FedEx (FDX) Stock Could Be 34% Undervalued After Santa Rally Focus\n摘要：FedEx has delivered a strong share price run in recent years, and that kind of move naturally raises the question of whether the current US$308.42 level is still grounded in the cash flows the business can generate. After a period where the stock has pulled back modestly in rece…\n來源：Yahoo Finance:FDX",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/fedex-fdx-stock-could-34-070514235.html?.tsrc=rss",
-      "source": "Yahoo Finance:FDX",
-      "kind": "news"
-    },
-    {
       "n": 3,
-      "symbol": "OBDC",
-      "short": "OBDC — Blue Owl Capital Corporation (NYSE: OBDC) Dividend History, DPS & Yield - grafa.com",
-      "detail": "OBDC\n重點：新聞\n標題：Blue Owl Capital Corporation (NYSE: OBDC) Dividend History, DPS & Yield - grafa.com\n摘要：<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BaER3R1d3ODJkXzlURk1BcERrWDRrWlItU3dSN2Y4YnZyZHlJOTd0V19BX2VITjRkZjJvb2ZQM0ZwQkV2VzZUZ19zWlVmSDdaeUNSOWxlVHM5dw?oc=5\" target=\"_blank\">Blue Owl Capital Corporation (NYSE: OBDC) Dividend History, DPS & Yield</a>&nbsp;&nb…\n來源：Google News:OBDC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BaER3R1d3ODJkXzlURk1BcERrWDRrWlItU3dSN2Y4YnZyZHlJOTd0V19BX2VITjRkZjJvb2ZQM0ZwQkV2VzZUZ19zWlVmSDdaeUNSOWxlVHM5dw?oc=5",
-      "source": "Google News:OBDC",
+      "symbol": "LNG",
+      "short": "LNG — 業績／指引：3 ETFs For Owning Cheniere As Energy Security Reshapes LNG",
+      "detail": "LNG\n重點：業績／指引\n標題：3 ETFs For Owning Cheniere As Energy Security Reshapes LNG\n摘要：Owning Cheniere Energy directly means your results lean heavily on what happens to this one exporter, including issues Simply Wall St flags such as its high level of debt and profit margins that are lower than last year. Holding it through a fund that also owns other businesses …\n來源：Yahoo Finance:LNG",
+      "url": "https://finance.yahoo.com/energy/articles/3-etfs-owning-cheniere-energy-170813806.html?.tsrc=rss",
+      "source": "Yahoo Finance:LNG",
       "kind": "news"
     },
     {
       "n": 4,
-      "symbol": "PYPL",
-      "short": "PYPL — 業績／指引：PayPal Holdings (PYPL) Could Be 18% Overvalued Following Its Latest Valuation Check",
-      "detail": "PYPL\n重點：業績／指引\n標題：PayPal Holdings (PYPL) Could Be 18% Overvalued Following Its Latest Valuation Check\n摘要：PayPal Holdings (PYPL) heads into its next earnings report after its stock fell more than the broader market in the latest session and lagged both the Business Services sector and the S&amp;P 500 over the past month. Over the past year, PayPal Holdings has seen its share price u…\n來源：Yahoo Finance:PYPL",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/paypal-holdings-pypl-could-18-081028958.html?.tsrc=rss",
-      "source": "Yahoo Finance:PYPL",
+      "symbol": "LW",
+      "short": "LW — 業績／指引：Stay Ahead of the Game With Lamb Weston (LW) Q2 Earnings: Wall Street's Insights on Key…",
+      "detail": "LW\n重點：業績／指引\n標題：Stay Ahead of the Game With Lamb Weston (LW) Q2 Earnings: Wall Street's Insights on Key Metrics\n摘要：Get a deeper insight into the potential performance of Lamb Weston (LW) for the quarter ended November 2026 by going beyond Wall Street's top-and-bottom-line estimates and examining the estimates for some of its key metrics.\n來源：Yahoo Finance:LW",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stay-ahead-game-lamb-weston-131501473.html?.tsrc=rss",
+      "source": "Yahoo Finance:LW",
       "kind": "news"
     },
     {
       "n": 5,
-      "symbol": "TARS",
-      "short": "TARS — 業績／指引：Tarsus Pharmaceuticals (TARS) Stock Looks Below Fair Value After Its 272% Run",
-      "detail": "TARS\n重點：業績／指引\n標題：Tarsus Pharmaceuticals (TARS) Stock Looks Below Fair Value After Its 272% Run\n摘要：Tarsus Pharmaceuticals has delivered a very strong return over the past few years, yet the recent pullback raises a straightforward question for investors who focus on fundamentals. Is the current share price around its recent US$73.43 close well supported by its sales profile, …\n來源：Yahoo Finance:TARS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tarsus-pharmaceuticals-tars-stock-looks-060605297.html?.tsrc=rss",
-      "source": "Yahoo Finance:TARS",
+      "symbol": "OKTA",
+      "short": "OKTA — AI相關：Okta: Agentic AI Hype Has Outrun The Fundamentals, Reiterate Sell (NASDAQ:OKTA) - Seeki…",
+      "detail": "OKTA\n重點：AI相關\n標題：Okta: Agentic AI Hype Has Outrun The Fundamentals, Reiterate Sell (NASDAQ:OKTA) - Seeking Alpha\n摘要：<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNT0U1VXZicmV4M1FVLThsX1JSVVRGeW1CM0psSHhtTE5TRW1DU0dod1pMbGJ1eDBxNzRnOF9HM19FZUNfRXgzVEs1WXhGd0hzOG1nanI3SnRpbkR4S0Y4U1pTYmJmcm1NWnpNRjZHc0tQRkVRM1lpTXJDMnJLS2J1dURyU1c1dG1WOXZIcTQweUJYRnlqejJvN1hqSEU?oc=5\" target=\"_bl…\n來源：Google News:OKTA",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT0U1VXZicmV4M1FVLThsX1JSVVRGeW1CM0psSHhtTE5TRW1DU0dod1pMbGJ1eDBxNzRnOF9HM19FZUNfRXgzVEs1WXhGd0hzOG1nanI3SnRpbkR4S0Y4U1pTYmJmcm1NWnpNRjZHc0tQRkVRM1lpTXJDMnJLS2J1dURyU1c1dG1WOXZIcTQweUJYRnlqejJvN1hqSEU?oc=5",
+      "source": "Google News:OKTA",
+      "kind": "news"
+    },
+    {
+      "n": 6,
+      "symbol": "PYPL",
+      "short": "PYPL — 業績／指引：PayPal (PYPL) Stock May Look Reasonable As Earnings Face Scrutiny - Simply Wall St",
+      "detail": "PYPL\n重點：業績／指引\n標題：PayPal (PYPL) Stock May Look Reasonable As Earnings Face Scrutiny - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZjFzcDJDSkJuNEotSVkxN0pEYzBDSUhoeXo5V2ZGNE1JbGNXQWtKTHZxRThHVEZfclJ6U2ZBYmtDSkNzTTcyRTJmS2RMREp6WS0yWHNQc0xDY2RrRFlkMnduejFLVmlzMkZ6R1Nqem00b09RQVdmdmV1TDdfWWgyalNkQjcwRTN4UmxrUVRJdGQzNmpnQW9VRmF3SHZkM1Zqa0Q5TUFuTzVHd…\n來源：Google News:PYPL",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZjFzcDJDSkJuNEotSVkxN0pEYzBDSUhoeXo5V2ZGNE1JbGNXQWtKTHZxRThHVEZfclJ6U2ZBYmtDSkNzTTcyRTJmS2RMREp6WS0yWHNQc0xDY2RrRFlkMnduejFLVmlzMkZ6R1Nqem00b09RQVdmdmV1TDdfWWgyalNkQjcwRTN4UmxrUVRJdGQzNmpnQW9VRmF3SHZkM1Zqa0Q5TUFuTzVHdDc4VklpZEpibFZFbGVHRW5XdVZwWjlIeThtLTcxbVVJWlh5cDFRdnFCVi00Y1l1VHVCVFJLeEtR0gHnAUFVX3lxTFBScGd2cnJibm1RMWlDVmNYUEpuanlQOWQtS2ZUYzFxYnZaS0Y1TmxNRmVPaDJpMHdFSkdQZERDWWotWk9ZOWlSM2gxVFBDUXhLNkQyRHFzWjViNmg2VGJyQ0EtakRlVThpcUp3RXBtaXk4a2V3ODktUGdVSXB3UGxrMUYxdjJNbTY5TGZlcm1CXzN1TEM3elRfOTJrTmZUUWZNSTVYS19JUHoyRllyZ250Q1daaXgyS0c4V195OGIydmM3T0twWFVudEt4QVV6NG9FcGhzSm5QUXdIS2xyVWNqQW42NlJLNA?oc=5",
+      "source": "Google News:PYPL",
       "kind": "news"
     }
   ]
