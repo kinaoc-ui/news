@@ -1,106 +1,25 @@
 {
-  "title": "FS新聞 12-31 17:45",
-  "list_name": "FirstScreen_2026-12-31_174550_comma.txt",
-  "created_at": "2026-12-31T17:45:58.272939+00:00",
+  "title": "FS新聞 01-01 07:22",
+  "list_name": "FirstScreen_2027-01-01_072203_comma.txt",
+  "created_at": "2027-01-01T07:22:12.211941+00:00",
   "x_note": "",
   "items": [
     {
       "n": 1,
-      "symbol": "A",
-      "short": "A — 業績／指引：5 Interesting Learnings from Figma at $1.5 Billion in Revenue: 43% Growth, 131% NRR, an…",
-      "detail": "A\n重點：業績／指引\n標題：5 Interesting Learnings from Figma at $1.5 Billion in Revenue: 43% Growth, 131% NRR, and a Stock Below Its $33 IPO Price - www.saastr.com\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQWZWejN6clBkWEt4Rzd2RFhzd2FhOEE4dGRUTHdQbUM1aEV6c05tOEs3cWFrbnUzNThHY2FXdTlmZndxVEI5RnF3UjBnc0xlRi1FZXVLVmJweGd5bW9wbmlYMGFCRm9lczhlSzlacEFaX01xWDdKcUktSTRGQ1NHNEptVk42dXhwMnQzUl9pb2ZJczdwaWZLU3hNQ2pWLWZ3REpxZjBzbmlMT…\n來源：Google News:A",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQWZWejN6clBkWEt4Rzd2RFhzd2FhOEE4dGRUTHdQbUM1aEV6c05tOEs3cWFrbnUzNThHY2FXdTlmZndxVEI5RnF3UjBnc0xlRi1FZXVLVmJweGd5bW9wbmlYMGFCRm9lczhlSzlacEFaX01xWDdKcUktSTRGQ1NHNEptVk42dXhwMnQzUl9pb2ZJczdwaWZLU3hNQ2pWLWZ3REpxZjBzbmlMTGpXX3VYTkNvczd2MjFaeEdBc05jUXVBbk90cnRac21tMzF3ckFQSHFJ?oc=5",
-      "source": "Google News:A",
+      "symbol": "STRC",
+      "short": "STRC — MicroStrategy's New Financial Experiment Puts MSTR Stock on the Line",
+      "detail": "STRC\n重點：新聞\n標題：MicroStrategy's New Financial Experiment Puts MSTR Stock on the Line\n摘要：MicroStrategy starts daily dividends on STRF, STRK, and STRD in 2027. New MSTR share sales are funding STRC buybacks.\n來源：Yahoo Finance:STRC",
+      "url": "https://beincrypto.com/microstrategy-daily-dividends-2027-mstr-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "source": "Yahoo Finance:STRC",
       "kind": "news"
     },
     {
       "n": 2,
-      "symbol": "BXSL",
-      "short": "BXSL — Blackstone Secured Lending Fund (NYSE:BXSL) Hits New 1-Year Low - Should You Sell? - Ma…",
-      "detail": "BXSL\n重點：新聞\n標題：Blackstone Secured Lending Fund (NYSE:BXSL) Hits New 1-Year Low - Should You Sell? - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcUt3THozMUJmNVNKQlVnbGw5bUsxYTQzQUwyNHMwbUV6MHFNcVVUdGY3WEZ6LW11aGxxenZ3djgtZkJDbFRDR3dGVTJmU3hWYl84XzE3MVZvc2hDNTZfbGtlNFV6ck5RSjNLQVZBYlJMczJEbHFPVVVZNXAyN25iVlJYYjhxdTRicFMzZmMtQm1LNm1nVW5RazV2TEZxbVJWNTRFcnhpbUVLW…\n來源：Google News:BXSL",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcUt3THozMUJmNVNKQlVnbGw5bUsxYTQzQUwyNHMwbUV6MHFNcVVUdGY3WEZ6LW11aGxxenZ3djgtZkJDbFRDR3dGVTJmU3hWYl84XzE3MVZvc2hDNTZfbGtlNFV6ck5RSjNLQVZBYlJMczJEbHFPVVVZNXAyN25iVlJYYjhxdTRicFMzZmMtQm1LNm1nVW5RazV2TEZxbVJWNTRFcnhpbUVLWDZmR1RZcUc3d3loQ1NjdDFZbV9PSnlKNUNjYV9oenM5WGdVNGVfcjRr?oc=5",
-      "source": "Google News:BXSL",
-      "kind": "news"
-    },
-    {
-      "n": 3,
-      "symbol": "CRM",
-      "short": "CRM — AI相關：Salesforce (CRM) Stock Gets Fair Value Trim As Analysts Question FY28 Growth Story",
-      "detail": "CRM\n重點：AI相關\n標題：Salesforce (CRM) Stock Gets Fair Value Trim As Analysts Question FY28 Growth Story\n摘要：Salesforce is back in focus after its Fair Value estimate was trimmed from about US$249.08 to about US$240.59, signaling a modest reset in how analysts frame the stock’s upside. That change lines up with recent Street commentary, where solid Q3 results sit alongside fresh questi…\n來源：Yahoo Finance:CRM",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-stock-gets-fair-171043551.html?.tsrc=rss",
-      "source": "Yahoo Finance:CRM",
-      "kind": "news"
-    },
-    {
-      "n": 4,
-      "symbol": "FTNT",
-      "short": "FTNT — AI相關、業績／指引：Missed Fortinet (FTNT)'s 176% Run? Here Is What Holders Saw",
-      "detail": "FTNT\n重點：AI相關、業績／指引\n標題：Missed Fortinet (FTNT)'s 176% Run? Here Is What Holders Saw\n摘要：Fortinet’s launch of its FortiAIGate partnership with NVIDIA put a concrete product in front of boards that were suddenly worrying about how to secure AI workloads, not just office networks. Holding Fortinet from the start of the year would have returned 175.8%, including divide…\n來源：Yahoo Finance:FTNT",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/missed-fortinet-ftnt-176-run-130840205.html?.tsrc=rss",
-      "source": "Yahoo Finance:FTNT",
-      "kind": "news"
-    },
-    {
-      "n": 5,
-      "symbol": "GEN",
-      "short": "GEN — Is Gen Digital Stock Still Saying The Same Thing?",
-      "detail": "GEN\n重點：新聞\n標題：Is Gen Digital Stock Still Saying The Same Thing?\n摘要：Shares of Gen Digital, the company behind Norton security software and the MoneyLion personal finance app, returned 59% between the closes of September 30 and December 30, 2026. Most of the run came after an October report in which Gen's finance business was still growing far fa…\n來源：Yahoo Finance:GEN",
-      "url": "https://www.trefis.com/stock/gen/articles/640621/is-gen-digital-stock-still-saying-the-same-thing/2026-12-31?.tsrc=rss",
-      "source": "Yahoo Finance:GEN",
-      "kind": "news"
-    },
-    {
-      "n": 6,
-      "symbol": "LULU",
-      "short": "LULU — 宏觀：Here’s Why GreensKeeper Asset Management Exited lululemon athletica (LULU)",
-      "detail": "LULU\n重點：宏觀\n標題：Here’s Why GreensKeeper Asset Management Exited lululemon athletica (LULU)\n摘要：GreensKeeper Asset Management’s Q3 2026 scorecard reports that the Value Fund declined 0.9% in Q3, bringing the year-to-date return to 1.0%. A copy of the letter can be downloaded here. Despite stable headline equity indices, the broader market shows significant strain as bond y…\n來源：Yahoo Finance:LULU",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-greenskeeper-asset-management-exited-170300421.html?.tsrc=rss",
-      "source": "Yahoo Finance:LULU",
-      "kind": "news"
-    },
-    {
-      "n": 7,
-      "symbol": "MRK",
-      "short": "MRK — Can Merck's New Drugs Offer a Growth Cushion Ahead of Keytruda LOE?",
-      "detail": "MRK\n重點：新聞\n標題：Can Merck's New Drugs Offer a Growth Cushion Ahead of Keytruda LOE?\n摘要：MRK is building its next wave of growth as newer drugs, acquisitions and pipeline progress take center stage ahead of Keytruda's LOE.\n來源：Yahoo Finance:MRK",
-      "url": "https://finance.yahoo.com/healthcare/articles/mercks-drugs-offer-growth-cushion-122200627.html?.tsrc=rss",
-      "source": "Yahoo Finance:MRK",
-      "kind": "news"
-    },
-    {
-      "n": 8,
-      "symbol": "NESR",
-      "short": "NESR — National Energy Services Reunited (NASDAQ:NESR) Stock Gets Downgrade from Zacks Researc…",
-      "detail": "NESR\n重點：新聞\n標題：National Energy Services Reunited (NASDAQ:NESR) Stock Gets Downgrade from Zacks Research - MarketBeat\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNmdjbnBaZUhMTk9wMi1idVhyLUV0U291bmdDT0hQTV9QT3diYkhiV3Y2bzhrTWlFdXdYYllsNExTVTE5X2dIY01tMzNmQzRobXhkbUR3dW9QaWdPQVkzRkxpOWg2T1BQazlxUDFvMU1icnZlOEQzZm5QajR4V0pheFllRzFyRUNPVFd1YUJmZllRSFJsRzRYWTZ1am1udHpIOUg2WFU1aGM0b…\n來源：Google News:NESR",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNmdjbnBaZUhMTk9wMi1idVhyLUV0U291bmdDT0hQTV9QT3diYkhiV3Y2bzhrTWlFdXdYYllsNExTVTE5X2dIY01tMzNmQzRobXhkbUR3dW9QaWdPQVkzRkxpOWg2T1BQazlxUDFvMU1icnZlOEQzZm5QajR4V0pheFllRzFyRUNPVFd1YUJmZllRSFJsRzRYWTZ1am1udHpIOUg2WFU1aGM0bXlxS0Eya3BzbW45aENfWGJWaXB4N0J3RjU0eDVxRkswTUNHSXV4Qjl5Vzl2azlXRjBjckpQalRB?oc=5",
-      "source": "Google News:NESR",
-      "kind": "news"
-    },
-    {
-      "n": 9,
-      "symbol": "OKTA",
-      "short": "OKTA — 業績／指引：Why Is Okta (OKTA) Up 20.8% Since Last Earnings Report?",
-      "detail": "OKTA\n重點：業績／指引\n標題：Why Is Okta (OKTA) Up 20.8% Since Last Earnings Report?\n摘要：Okta (OKTA) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.\n來源：Yahoo Finance:OKTA",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-okta-okta-20-8-153004399.html?.tsrc=rss",
-      "source": "Yahoo Finance:OKTA",
-      "kind": "news"
-    },
-    {
-      "n": 10,
-      "symbol": "STT",
-      "short": "STT — January 4 Ex-Dividend Date: State Street (NYSE:STT) Declares USD 0.92 After Third Quart…",
-      "detail": "STT\n重點：新聞\n標題：January 4 Ex-Dividend Date: State Street (NYSE:STT) Declares USD 0.92 After Third Quarter EPS of USD 3.69 - kalkine.com\n摘要：<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOMmgtQzZZTWtOaE5FTEZtRkZVNkRVVlZwNFlxcmRneU5Rc2ZLVkhBdVJYSVJPdHc2QlhPMEk4RXdmaG0zU1BiSEJGVmsxYzB1bVZvUm80SnhuRF9MYkhOTWdMRFVkNUROS3R0WHJfOUMtOXA0X1hDWFdRa3NNSWRjaE1kX3VHdW9ibVI5Y2lMUWw2S3lxeVhTc2JZM2VrQ1VxSE5Yd2RPbEJjV…\n來源：Google News:STT",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMmgtQzZZTWtOaE5FTEZtRkZVNkRVVlZwNFlxcmRneU5Rc2ZLVkhBdVJYSVJPdHc2QlhPMEk4RXdmaG0zU1BiSEJGVmsxYzB1bVZvUm80SnhuRF9MYkhOTWdMRFVkNUROS3R0WHJfOUMtOXA0X1hDWFdRa3NNSWRjaE1kX3VHdW9ibVI5Y2lMUWw2S3lxeVhTc2JZM2VrQ1VxSE5Yd2RPbEJjVlFGWVdSOFdLQjIwUHU4blhWdXdvbmF5QWpIa3Jvb0VadHJxZw?oc=5",
-      "source": "Google News:STT",
-      "kind": "news"
-    },
-    {
-      "n": 11,
-      "symbol": "TGT",
-      "short": "TGT — AI相關、業績／指引：Does Earnings Beat Change The Bull Case For Target (TGT)?",
-      "detail": "TGT\n重點：AI相關、業績／指引\n標題：Does Earnings Beat Change The Bull Case For Target (TGT)?\n摘要：Target reported stronger recent quarters with higher revenue, improved profitability and record net margin of 4.5%, supported by merchandising changes, AI tools and private brand work. Management lifted sales and earnings guidance while keeping a consistent dividend track record…\n來源：Yahoo Finance:TGT",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/does-earnings-beat-change-bull-140933073.html?.tsrc=rss",
-      "source": "Yahoo Finance:TGT",
+      "symbol": "TARS",
+      "short": "TARS — 業績／指引：Tarsus Pharmaceuticals (TARS) Stock Looks Below Fair Value After Its 272% Run",
+      "detail": "TARS\n重點：業績／指引\n標題：Tarsus Pharmaceuticals (TARS) Stock Looks Below Fair Value After Its 272% Run\n摘要：Tarsus Pharmaceuticals has delivered a very strong return over the past few years, yet the recent pullback raises a straightforward question for investors who focus on fundamentals. Is the current share price around its recent US$73.43 close well supported by its sales profile, …\n來源：Yahoo Finance:TARS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tarsus-pharmaceuticals-tars-stock-looks-060605297.html?.tsrc=rss",
+      "source": "Yahoo Finance:TARS",
       "kind": "news"
     }
   ]
