@@ -1,62 +1,7 @@
 {
-  "title": "FS新聞 01-01 17:59",
-  "list_name": "FirstScreen_2027-01-01_175934_comma.txt",
-  "created_at": "2027-01-01T17:59:42.689006+00:00",
+  "title": "FS新聞 01-02 06:52",
+  "list_name": "FirstScreen_2027-01-02_065236_comma.txt",
+  "created_at": "2027-01-02T06:52:44.409620+00:00",
   "x_note": "",
-  "items": [
-    {
-      "n": 1,
-      "symbol": "AEO",
-      "short": "AEO — 業績／指引：American Eagle (AEO) Down 6.8% Since Last Earnings Report: Can It Rebound?",
-      "detail": "AEO\n重點：業績／指引\n標題：American Eagle (AEO) Down 6.8% Since Last Earnings Report: Can It Rebound?\n摘要：American Eagle (AEO) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.\n來源：Yahoo Finance:AEO",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/american-eagle-aeo-down-6-153002072.html?.tsrc=rss",
-      "source": "Yahoo Finance:AEO",
-      "kind": "news"
-    },
-    {
-      "n": 2,
-      "symbol": "BHP",
-      "short": "BHP — 業績／指引：BHP (ASX:BHP) Shares Look Rich After Their 110% Five Year Run",
-      "detail": "BHP\n重點：業績／指引\n標題：BHP (ASX:BHP) Shares Look Rich After Their 110% Five Year Run\n摘要：BHP Group has delivered a strong multi year share price run and picked up fresh headlines in copper, which puts a sharper spotlight on whether today's valuation still lines up with what the business earns. With the stock now in focus again, the live question for investors is how…\n來源：Yahoo Finance:BHP",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bhp-asx-bhp-shares-look-110717166.html?.tsrc=rss",
-      "source": "Yahoo Finance:BHP",
-      "kind": "news"
-    },
-    {
-      "n": 3,
-      "symbol": "LNG",
-      "short": "LNG — 業績／指引：3 ETFs For Owning Cheniere As Energy Security Reshapes LNG",
-      "detail": "LNG\n重點：業績／指引\n標題：3 ETFs For Owning Cheniere As Energy Security Reshapes LNG\n摘要：Owning Cheniere Energy directly means your results lean heavily on what happens to this one exporter, including issues Simply Wall St flags such as its high level of debt and profit margins that are lower than last year. Holding it through a fund that also owns other businesses …\n來源：Yahoo Finance:LNG",
-      "url": "https://finance.yahoo.com/energy/articles/3-etfs-owning-cheniere-energy-170813806.html?.tsrc=rss",
-      "source": "Yahoo Finance:LNG",
-      "kind": "news"
-    },
-    {
-      "n": 4,
-      "symbol": "LW",
-      "short": "LW — 業績／指引：Stay Ahead of the Game With Lamb Weston (LW) Q2 Earnings: Wall Street's Insights on Key…",
-      "detail": "LW\n重點：業績／指引\n標題：Stay Ahead of the Game With Lamb Weston (LW) Q2 Earnings: Wall Street's Insights on Key Metrics\n摘要：Get a deeper insight into the potential performance of Lamb Weston (LW) for the quarter ended November 2026 by going beyond Wall Street's top-and-bottom-line estimates and examining the estimates for some of its key metrics.\n來源：Yahoo Finance:LW",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stay-ahead-game-lamb-weston-131501473.html?.tsrc=rss",
-      "source": "Yahoo Finance:LW",
-      "kind": "news"
-    },
-    {
-      "n": 5,
-      "symbol": "OKTA",
-      "short": "OKTA — AI相關：Okta: Agentic AI Hype Has Outrun The Fundamentals, Reiterate Sell (NASDAQ:OKTA) - Seeki…",
-      "detail": "OKTA\n重點：AI相關\n標題：Okta: Agentic AI Hype Has Outrun The Fundamentals, Reiterate Sell (NASDAQ:OKTA) - Seeking Alpha\n摘要：<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNT0U1VXZicmV4M1FVLThsX1JSVVRGeW1CM0psSHhtTE5TRW1DU0dod1pMbGJ1eDBxNzRnOF9HM19FZUNfRXgzVEs1WXhGd0hzOG1nanI3SnRpbkR4S0Y4U1pTYmJmcm1NWnpNRjZHc0tQRkVRM1lpTXJDMnJLS2J1dURyU1c1dG1WOXZIcTQweUJYRnlqejJvN1hqSEU?oc=5\" target=\"_bl…\n來源：Google News:OKTA",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT0U1VXZicmV4M1FVLThsX1JSVVRGeW1CM0psSHhtTE5TRW1DU0dod1pMbGJ1eDBxNzRnOF9HM19FZUNfRXgzVEs1WXhGd0hzOG1nanI3SnRpbkR4S0Y4U1pTYmJmcm1NWnpNRjZHc0tQRkVRM1lpTXJDMnJLS2J1dURyU1c1dG1WOXZIcTQweUJYRnlqejJvN1hqSEU?oc=5",
-      "source": "Google News:OKTA",
-      "kind": "news"
-    },
-    {
-      "n": 6,
-      "symbol": "PYPL",
-      "short": "PYPL — 業績／指引：PayPal (PYPL) Stock May Look Reasonable As Earnings Face Scrutiny - Simply Wall St",
-      "detail": "PYPL\n重點：業績／指引\n標題：PayPal (PYPL) Stock May Look Reasonable As Earnings Face Scrutiny - Simply Wall St\n摘要：<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZjFzcDJDSkJuNEotSVkxN0pEYzBDSUhoeXo5V2ZGNE1JbGNXQWtKTHZxRThHVEZfclJ6U2ZBYmtDSkNzTTcyRTJmS2RMREp6WS0yWHNQc0xDY2RrRFlkMnduejFLVmlzMkZ6R1Nqem00b09RQVdmdmV1TDdfWWgyalNkQjcwRTN4UmxrUVRJdGQzNmpnQW9VRmF3SHZkM1Zqa0Q5TUFuTzVHd…\n來源：Google News:PYPL",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZjFzcDJDSkJuNEotSVkxN0pEYzBDSUhoeXo5V2ZGNE1JbGNXQWtKTHZxRThHVEZfclJ6U2ZBYmtDSkNzTTcyRTJmS2RMREp6WS0yWHNQc0xDY2RrRFlkMnduejFLVmlzMkZ6R1Nqem00b09RQVdmdmV1TDdfWWgyalNkQjcwRTN4UmxrUVRJdGQzNmpnQW9VRmF3SHZkM1Zqa0Q5TUFuTzVHdDc4VklpZEpibFZFbGVHRW5XdVZwWjlIeThtLTcxbVVJWlh5cDFRdnFCVi00Y1l1VHVCVFJLeEtR0gHnAUFVX3lxTFBScGd2cnJibm1RMWlDVmNYUEpuanlQOWQtS2ZUYzFxYnZaS0Y1TmxNRmVPaDJpMHdFSkdQZERDWWotWk9ZOWlSM2gxVFBDUXhLNkQyRHFzWjViNmg2VGJyQ0EtakRlVThpcUp3RXBtaXk4a2V3ODktUGdVSXB3UGxrMUYxdjJNbTY5TGZlcm1CXzN1TEM3elRfOTJrTmZUUWZNSTVYS19JUHoyRllyZ250Q1daaXgyS0c4V195OGIydmM3T0twWFVudEt4QVV6NG9FcGhzSm5QUXdIS2xyVWNqQW42NlJLNA?oc=5",
-      "source": "Google News:PYPL",
-      "kind": "news"
-    }
-  ]
+  "items": []
 }
